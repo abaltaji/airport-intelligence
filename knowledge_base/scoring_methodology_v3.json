@@ -1,0 +1,28 @@
+{
+  "version": "3.0",
+  "journey_efficiency": {
+    "weight": 0.6,
+    "formula": "mean(min(100,45/total_mandatory_journey_minutes*100))",
+    "total_time_components": [
+      "movement",
+      "circulation delay",
+      "active processing",
+      "queue waiting"
+    ],
+    "excluded": [
+      "dwell",
+      "distance penalties"
+    ],
+    "coverage": "Do not use unverified or incomplete routes as zero or as passing. Equal weighted route mean plus passenger-weighted diagnostic.",
+    "movement_detail": "Free-flow movement + separate circulation slowdown and bottleneck queue; displayed average movement includes both circulation components. Checkpoint queue time distinct. Each delay added once."
+  },
+  "spatial_comfort": {
+    "weight": 0.4,
+    "formula": "mean(worst applicable facility score per subsystem), facility score=min(100,provided_area/required_area*100)",
+    "occupancy": "Rolling hall/holdroom arrivals, greater of fixed dwell or modeled queue+service occupancy for processing",
+    "scope": "Area accommodation only; not environmental comfort"
+  },
+  "composite": "0.60*J+0.40*S only with complete applicable coverage; partial diagnostic composite separately labeled",
+  "no_demand": "not applicable",
+  "distance_policy": "descriptive only"
+}

@@ -1,0 +1,93 @@
+{
+  "source": "departure_test(1).ifc",
+  "method": "IFC SWEPT SOLID footprint + IFC local placement + mapped door opening + two nearby space boundaries (<=0.251m): candidate geometry evidence only",
+  "footprint_count": 12,
+  "door_count": 11,
+  "door_paired_count": 11,
+  "door_ambiguous_count": 0,
+  "ifc_space_boundary_relationships": 0,
+  "legacy_topology_pair_count": 11,
+  "geometric_pair_count": 11,
+  "legacy_pairs_supported_by_doors": [
+    [
+      "CAFE",
+      "POSTSEC"
+    ],
+    [
+      "CHECK",
+      "HALL"
+    ],
+    [
+      "ENT",
+      "HALL"
+    ],
+    [
+      "GATE",
+      "PIER"
+    ],
+    [
+      "HALL",
+      "PRESEC"
+    ],
+    [
+      "LOUNGE",
+      "PASS"
+    ],
+    [
+      "PASS",
+      "PIER"
+    ],
+    [
+      "PASS",
+      "POSTSEC"
+    ],
+    [
+      "POSTSEC",
+      "SEC"
+    ],
+    [
+      "PRESEC",
+      "SEC"
+    ],
+    [
+      "PRESEC",
+      "WC"
+    ]
+  ],
+  "legacy_pairs_not_supported_by_door_evidence": [],
+  "geometric_pairs_not_in_legacy": [],
+  "geometric_pair_graph_route": [
+    "ENT",
+    "HALL",
+    "PRESEC",
+    "SEC",
+    "POSTSEC",
+    "PASS",
+    "PIER",
+    "GATE"
+  ],
+  "route_hops": 7,
+  "optional_amenity_terminal_branches": [
+    "CHECK",
+    "WC",
+    "CAFE",
+    "LOUNGE"
+  ],
+  "checkin_on_entrance_gate_route": false,
+  "route_status": "TOPOLOGICALLY_PLAUSIBLE_UNDER_ASSUMED_BIDIRECTIONAL_DOOR_PASSAGE_NOT_PERMISSION_VERIFIED",
+  "actual_walkable_route_length_m": null,
+  "actual_walking_time_s": null,
+  "effective_clear_width_m": null,
+  "permission_status": "NOT_VERIFIED",
+  "accessibility_status": "NOT_EVALUATED",
+  "visibility_status": "NOT_VERIFIED",
+  "notes": [
+    "Room footprints and door origins originate from IFC geometry, not legacy assumed adjacency.",
+    "Door origin touching two space boundaries supports a plausible interface but is not a full free-path/door-swing verification.",
+    "All 11 geometric door pairs agree with the 11 unique legacy provisional pairs. This agreement does not verify the former assumed direction or passenger access.",
+    "Check-in is a side branch, not on shortest topological Entrance-to-Gate path. Mandatory check-in requires specific enforcement; possible bypass must be investigated.",
+    "Only door position near room boundaries is demonstrated. Walkable path length cannot be determined without interior obstacle/path routing.",
+    "All doors report nominal overall width 3.1m in IFC; clearance is not established.",
+    "Zero IfcRelSpaceBoundary relationships; geometry is used as proxy for door-side spaces."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "entrance_to_gate_max_walking_min": 7.0,
+  "walking_speed_mps": 1.1,
+  "source_type": "PROVISIONAL_PROJECT_TARGET",
+  "source_id": "PHASE1_PROVISIONAL_7MIN",
+  "notes": "Illustrative conceptual-stage project target; not a published IATA, FAA, or ACRP entrance-to-gate standard. Walking only: excludes queues, processing, stops, congestion and accessibility verification."
+}

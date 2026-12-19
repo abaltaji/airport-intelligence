@@ -1,0 +1,20 @@
+{
+  "key": {
+    "revision": "0.9.7",
+    "geometry": "480ce5d2ca0ed01c4a082d91ecdb7bba15185ccfc14799ea598ccb91ec3151e8",
+    "portals": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "blockers": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "routes": "047375435883a73b3a7867c145d328ffa47fa7688d3529834595d6561e91714a",
+    "wall": {},
+    "step": [
+      1.5,
+      2.75
+    ]
+  },
+  "result": {
+    "status": "NO_GEOMETRY",
+    "reason": "No eligible floor polygons",
+    "nodes": [],
+    "demand_memberships": {}
+  }
+}

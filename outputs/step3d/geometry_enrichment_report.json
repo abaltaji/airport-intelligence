@@ -1,0 +1,268 @@
+{
+  "status": "GEOMETRIC_PROXY_ONLY",
+  "ifc_sha256": "cb9bdbf0d082b2fab848fd80635045b93e63ce4154e43166b78a562055d13ee4",
+  "space_count": 12,
+  "door_connections": 11,
+  "waypoint_count": 34,
+  "proxy_edge_count": 47,
+  "topologic_status": "LIVE_TOPOLOGIC_GRAPH_PAIRS_MATCH",
+  "routes": {
+    "non_checkin_example": {
+      "status": "ESTIMATED_GEOMETRIC_PROXY",
+      "ordered_stops": [
+        "ENT",
+        "HALL",
+        "PRESEC",
+        "SEC",
+        "POSTSEC",
+        "PASS",
+        "PIER",
+        "GATE"
+      ],
+      "length_m": 118.825,
+      "estimated_minutes_at_1_1_mps": 1.8,
+      "edge_path": [
+        {
+          "source": "ANCHOR_S_ENT",
+          "target": "DOOR_1661_S_ENT",
+          "edge_id": "ROOM_S_ENT_ANCHOR_S_ENT_DOOR_1661_S_ENT"
+        },
+        {
+          "source": "DOOR_1661_S_ENT",
+          "target": "DOOR_1661_S_HALL",
+          "edge_id": "CROSS_1661"
+        },
+        {
+          "source": "DOOR_1661_S_HALL",
+          "target": "ANCHOR_S_HALL",
+          "edge_id": "ROOM_S_HALL_ANCHOR_S_HALL_DOOR_1661_S_HALL"
+        },
+        {
+          "source": "ANCHOR_S_HALL",
+          "target": "DOOR_1773_S_HALL",
+          "edge_id": "ROOM_S_HALL_ANCHOR_S_HALL_DOOR_1773_S_HALL"
+        },
+        {
+          "source": "DOOR_1773_S_HALL",
+          "target": "DOOR_1773_S_PRESEC",
+          "edge_id": "CROSS_1773"
+        },
+        {
+          "source": "DOOR_1773_S_PRESEC",
+          "target": "ANCHOR_S_PRESEC",
+          "edge_id": "ROOM_S_PRESEC_ANCHOR_S_PRESEC_DOOR_1773_S_PRESEC"
+        },
+        {
+          "source": "ANCHOR_S_PRESEC",
+          "target": "DOOR_1846_S_PRESEC",
+          "edge_id": "ROOM_S_PRESEC_ANCHOR_S_PRESEC_DOOR_1846_S_PRESEC"
+        },
+        {
+          "source": "DOOR_1846_S_PRESEC",
+          "target": "DOOR_1846_S_SEC",
+          "edge_id": "CROSS_1846"
+        },
+        {
+          "source": "DOOR_1846_S_SEC",
+          "target": "ANCHOR_S_SEC",
+          "edge_id": "ROOM_S_SEC_ANCHOR_S_SEC_DOOR_1846_S_SEC"
+        },
+        {
+          "source": "ANCHOR_S_SEC",
+          "target": "DOOR_1883_S_SEC",
+          "edge_id": "ROOM_S_SEC_ANCHOR_S_SEC_DOOR_1883_S_SEC"
+        },
+        {
+          "source": "DOOR_1883_S_SEC",
+          "target": "DOOR_1883_S_POSTSEC",
+          "edge_id": "CROSS_1883"
+        },
+        {
+          "source": "DOOR_1883_S_POSTSEC",
+          "target": "ANCHOR_S_POSTSEC",
+          "edge_id": "ROOM_S_POSTSEC_ANCHOR_S_POSTSEC_DOOR_1883_S_POSTSEC"
+        },
+        {
+          "source": "ANCHOR_S_POSTSEC",
+          "target": "DOOR_1956_S_POSTSEC",
+          "edge_id": "ROOM_S_POSTSEC_ANCHOR_S_POSTSEC_DOOR_1956_S_POSTSEC"
+        },
+        {
+          "source": "DOOR_1956_S_POSTSEC",
+          "target": "DOOR_1956_S_PASS",
+          "edge_id": "CROSS_1956"
+        },
+        {
+          "source": "DOOR_1956_S_PASS",
+          "target": "ANCHOR_S_PASS",
+          "edge_id": "ROOM_S_PASS_ANCHOR_S_PASS_DOOR_1956_S_PASS"
+        },
+        {
+          "source": "ANCHOR_S_PASS",
+          "target": "DOOR_2030_S_PASS",
+          "edge_id": "ROOM_S_PASS_ANCHOR_S_PASS_DOOR_2030_S_PASS"
+        },
+        {
+          "source": "DOOR_2030_S_PASS",
+          "target": "DOOR_2030_S_PIER",
+          "edge_id": "CROSS_2030"
+        },
+        {
+          "source": "DOOR_2030_S_PIER",
+          "target": "ANCHOR_S_PIER",
+          "edge_id": "ROOM_S_PIER_ANCHOR_S_PIER_DOOR_2030_S_PIER"
+        },
+        {
+          "source": "ANCHOR_S_PIER",
+          "target": "DOOR_2067_S_PIER",
+          "edge_id": "ROOM_S_PIER_ANCHOR_S_PIER_DOOR_2067_S_PIER"
+        },
+        {
+          "source": "DOOR_2067_S_PIER",
+          "target": "DOOR_2067_S_GATE",
+          "edge_id": "CROSS_2067"
+        },
+        {
+          "source": "DOOR_2067_S_GATE",
+          "target": "ANCHOR_S_GATE",
+          "edge_id": "ROOM_S_GATE_ANCHOR_S_GATE_DOOR_2067_S_GATE"
+        }
+      ],
+      "score_eligible": false,
+      "passenger_permission_status": "NOT_VERIFIED",
+      "free_space_obstacle_validation": "NOT_VERIFIED",
+      "note": "Estimated distance through IFC footprint straight-line connections; includes hypothetical space centroid start/end points. NOT a measured walkable path."
+    },
+    "checkin_required_example": {
+      "status": "ESTIMATED_GEOMETRIC_PROXY",
+      "ordered_stops": [
+        "ENT",
+        "CHECK",
+        "SEC",
+        "PASS",
+        "GATE"
+      ],
+      "length_m": 140.045,
+      "estimated_minutes_at_1_1_mps": 2.122,
+      "edge_path": [
+        {
+          "source": "ANCHOR_S_ENT",
+          "target": "DOOR_1661_S_ENT",
+          "edge_id": "ROOM_S_ENT_ANCHOR_S_ENT_DOOR_1661_S_ENT"
+        },
+        {
+          "source": "DOOR_1661_S_ENT",
+          "target": "DOOR_1661_S_HALL",
+          "edge_id": "CROSS_1661"
+        },
+        {
+          "source": "DOOR_1661_S_HALL",
+          "target": "DOOR_1736_S_HALL",
+          "edge_id": "ROOM_S_HALL_DOOR_1661_S_HALL_DOOR_1736_S_HALL"
+        },
+        {
+          "source": "DOOR_1736_S_HALL",
+          "target": "DOOR_1736_S_CHECK",
+          "edge_id": "CROSS_1736"
+        },
+        {
+          "source": "DOOR_1736_S_CHECK",
+          "target": "ANCHOR_S_CHECK",
+          "edge_id": "ROOM_S_CHECK_ANCHOR_S_CHECK_DOOR_1736_S_CHECK"
+        },
+        {
+          "source": "ANCHOR_S_CHECK",
+          "target": "DOOR_1736_S_CHECK",
+          "edge_id": "ROOM_S_CHECK_ANCHOR_S_CHECK_DOOR_1736_S_CHECK"
+        },
+        {
+          "source": "DOOR_1736_S_CHECK",
+          "target": "DOOR_1736_S_HALL",
+          "edge_id": "CROSS_1736"
+        },
+        {
+          "source": "DOOR_1736_S_HALL",
+          "target": "DOOR_1773_S_HALL",
+          "edge_id": "ROOM_S_HALL_DOOR_1736_S_HALL_DOOR_1773_S_HALL"
+        },
+        {
+          "source": "DOOR_1773_S_HALL",
+          "target": "DOOR_1773_S_PRESEC",
+          "edge_id": "CROSS_1773"
+        },
+        {
+          "source": "DOOR_1773_S_PRESEC",
+          "target": "DOOR_1846_S_PRESEC",
+          "edge_id": "ROOM_S_PRESEC_DOOR_1773_S_PRESEC_DOOR_1846_S_PRESEC"
+        },
+        {
+          "source": "DOOR_1846_S_PRESEC",
+          "target": "DOOR_1846_S_SEC",
+          "edge_id": "CROSS_1846"
+        },
+        {
+          "source": "DOOR_1846_S_SEC",
+          "target": "ANCHOR_S_SEC",
+          "edge_id": "ROOM_S_SEC_ANCHOR_S_SEC_DOOR_1846_S_SEC"
+        },
+        {
+          "source": "ANCHOR_S_SEC",
+          "target": "DOOR_1883_S_SEC",
+          "edge_id": "ROOM_S_SEC_ANCHOR_S_SEC_DOOR_1883_S_SEC"
+        },
+        {
+          "source": "DOOR_1883_S_SEC",
+          "target": "DOOR_1883_S_POSTSEC",
+          "edge_id": "CROSS_1883"
+        },
+        {
+          "source": "DOOR_1883_S_POSTSEC",
+          "target": "DOOR_1956_S_POSTSEC",
+          "edge_id": "ROOM_S_POSTSEC_DOOR_1883_S_POSTSEC_DOOR_1956_S_POSTSEC"
+        },
+        {
+          "source": "DOOR_1956_S_POSTSEC",
+          "target": "DOOR_1956_S_PASS",
+          "edge_id": "CROSS_1956"
+        },
+        {
+          "source": "DOOR_1956_S_PASS",
+          "target": "ANCHOR_S_PASS",
+          "edge_id": "ROOM_S_PASS_ANCHOR_S_PASS_DOOR_1956_S_PASS"
+        },
+        {
+          "source": "ANCHOR_S_PASS",
+          "target": "DOOR_2030_S_PASS",
+          "edge_id": "ROOM_S_PASS_ANCHOR_S_PASS_DOOR_2030_S_PASS"
+        },
+        {
+          "source": "DOOR_2030_S_PASS",
+          "target": "DOOR_2030_S_PIER",
+          "edge_id": "CROSS_2030"
+        },
+        {
+          "source": "DOOR_2030_S_PIER",
+          "target": "DOOR_2067_S_PIER",
+          "edge_id": "ROOM_S_PIER_DOOR_2030_S_PIER_DOOR_2067_S_PIER"
+        },
+        {
+          "source": "DOOR_2067_S_PIER",
+          "target": "DOOR_2067_S_GATE",
+          "edge_id": "CROSS_2067"
+        },
+        {
+          "source": "DOOR_2067_S_GATE",
+          "target": "ANCHOR_S_GATE",
+          "edge_id": "ROOM_S_GATE_ANCHOR_S_GATE_DOOR_2067_S_GATE"
+        }
+      ],
+      "score_eligible": false,
+      "passenger_permission_status": "NOT_VERIFIED",
+      "free_space_obstacle_validation": "NOT_VERIFIED",
+      "note": "Estimated distance through IFC footprint straight-line connections; includes hypothetical space centroid start/end points. NOT a measured walkable path."
+    }
+  },
+  "measured_width_status": "NOT_VERIFIED",
+  "passenger_permissions": "NOT_VERIFIED",
+  "benchmark_score_allowed": false
+}

@@ -1,0 +1,16 @@
+{
+  "key": {
+    "version": 7,
+    "geometry": "480ce5d2ca0ed01c4a082d91ecdb7bba15185ccfc14799ea598ccb91ec3151e8",
+    "eye_height_m": 1.6,
+    "spacing_m": [
+      1.5,
+      2.75
+    ],
+    "max_points": 300
+  },
+  "result": {
+    "status": "UNVERIFIED",
+    "reason": "No usable passenger-floor footprints found."
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "source": "/mnt/data/dea9f5c18877_analysis_v08.json",
+  "space_count": 123,
+  "connection_count": 107,
+  "component_count": 19,
+  "component_sizes": [
+    93,
+    4,
+    4,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "entrance_gate_reachability": {
+    "ENT-01": {
+      "gate_topologically_reachable": 0,
+      "total_gates": 10,
+      "component": 1
+    },
+    "ENT-02": {
+      "gate_topologically_reachable": 10,
+      "total_gates": 10,
+      "component": 0
+    },
+    "ENT-03": {
+      "gate_topologically_reachable": 10,
+      "total_gates": 10,
+      "component": 0
+    },
+    "ENT-04": {
+      "gate_topologically_reachable": 10,
+      "total_gates": 10,
+      "component": 0
+    },
+    "ENT-05": {
+      "gate_topologically_reachable": 0,
+      "total_gates": 10,
+      "component": 2
+    }
+  },
+  "cross_component_near_boundary_candidates": [
+    {
+      "space_a": "CIRCULATION-02",
+      "space_b": "DF-05",
+      "polygon_separation_m": 0.0,
+      "boundary_separation_m": 3.39,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    },
+    {
+      "space_a": "CIRCULATION-04",
+      "space_b": "DF-01",
+      "polygon_separation_m": 0.0,
+      "boundary_separation_m": 1.513,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    },
+    {
+      "space_a": "CIRCULATION-04",
+      "space_b": "DF-02",
+      "polygon_separation_m": 0.0,
+      "boundary_separation_m": 1.513,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    },
+    {
+      "space_a": "CIRCULATION-04",
+      "space_b": "DF-03",
+      "polygon_separation_m": 0.0,
+      "boundary_separation_m": 1.513,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    },
+    {
+      "space_a": "CIRCULATION-04",
+      "space_b": "STAIRS-02",
+      "polygon_separation_m": 0.0,
+      "boundary_separation_m": 2.113,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    },
+    {
+      "space_a": "CIRCULATION-04",
+      "space_b": "ELEV-02",
+      "polygon_separation_m": 0.0,
+      "boundary_separation_m": 2.481,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    },
+    {
+      "space_a": "CIRCULATION-04",
+      "space_b": "DF-15",
+      "polygon_separation_m": 0.0,
+      "boundary_separation_m": 1.513,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    },
+    {
+      "space_a": "CIRCULATION-04",
+      "space_b": "DF-21",
+      "polygon_separation_m": 0.0,
+      "boundary_separation_m": 1.513,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    },
+    {
+      "space_a": "CIRCULATION-04",
+      "space_b": "DF-18",
+      "polygon_separation_m": 0.0,
+      "boundary_separation_m": 1.513,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    },
+    {
+      "space_a": "CIRCULATION-04",
+      "space_b": "DF-19",
+      "polygon_separation_m": 0.0,
+      "boundary_separation_m": 1.513,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    },
+    {
+      "space_a": "CIRCULATION-04",
+      "space_b": "DF-20",
+      "polygon_separation_m": 0.0,
+      "boundary_separation_m": 1.513,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    },
+    {
+      "space_a": "CIRCULATION-04",
+      "space_b": "STAIRS-03",
+      "polygon_separation_m": 0.0,
+      "boundary_separation_m": 2.113,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    },
+    {
+      "space_a": "CIRCULATION-04",
+      "space_b": "ELEV-03",
+      "polygon_separation_m": 0.0,
+      "boundary_separation_m": 2.481,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    },
+    {
+      "space_a": "CIRCULATION-05",
+      "space_b": "SEC-03",
+      "polygon_separation_m": 0.0,
+      "boundary_separation_m": 0.0,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    },
+    {
+      "space_a": "CHECKIN-01",
+      "space_b": "SEC-03",
+      "polygon_separation_m": 0.173,
+      "boundary_separation_m": 0.173,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    },
+    {
+      "space_a": "CIRCULATION-05",
+      "space_b": "SEC-01",
+      "polygon_separation_m": 0.0,
+      "boundary_separation_m": 0.0,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    },
+    {
+      "space_a": "CHECKIN-02",
+      "space_b": "SEC-01",
+      "polygon_separation_m": 0.173,
+      "boundary_separation_m": 0.173,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    },
+    {
+      "space_a": "CIRCULATION-11",
+      "space_b": "DF-31",
+      "polygon_separation_m": 0.0,
+      "boundary_separation_m": 3.39,
+      "status": "CANDIDATE_ONLY_WALL_AND_OPENING_VERIFICATION_REQUIRED"
+    }
+  ],
+  "warning": "A near-boundary candidate is NOT a verified passage. Reimport IFC after upgrading to run real wall-slice checks."
+}

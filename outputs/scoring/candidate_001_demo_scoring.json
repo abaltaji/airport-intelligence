@@ -1,0 +1,240 @@
+{
+  "scoring_version": "1.0",
+  "candidate_id": "departure_test",
+  "evaluation_scope": "PHASE1_CONCEPTUAL_DESIGN",
+  "status": "FAIL",
+  "mandatory_gates": {
+    "result": "PASS",
+    "counts": {
+      "PASS": 5,
+      "FAIL": 0,
+      "WARNING": 0
+    },
+    "tested_checks": 5,
+    "note": "Only present checks evaluated; untested bypass/security permissions are not certified."
+  },
+  "categories": {
+    "journey_efficiency": {
+      "label": "Passenger journey efficiency",
+      "weight": 0.45,
+      "coverage_fraction": 1.0,
+      "score": 100.0,
+      "partial_index": null,
+      "result": "PASS",
+      "indicators": [
+        {
+          "journey_id": "non_checkin",
+          "metric": "distance_m",
+          "weight_in_category": 0.25,
+          "result": "PASS",
+          "value": 118.825,
+          "target": 150,
+          "unit": "m",
+          "operator": "<=",
+          "source_type": "PROJECT_TARGET",
+          "source_id": "ILLUSTRATIVE_PROJECT_TARGET",
+          "index": 100.0
+        },
+        {
+          "journey_id": "non_checkin",
+          "metric": "walking_time_min",
+          "weight_in_category": 0.25,
+          "result": "PASS",
+          "value": 1.8,
+          "target": 3,
+          "unit": "min",
+          "operator": "<=",
+          "source_type": "PROJECT_TARGET",
+          "source_id": "ILLUSTRATIVE_PROJECT_TARGET",
+          "index": 100.0
+        },
+        {
+          "journey_id": "checkin_required",
+          "metric": "distance_m",
+          "weight_in_category": 0.25,
+          "result": "PASS",
+          "value": 140.045,
+          "target": 160,
+          "unit": "m",
+          "operator": "<=",
+          "source_type": "PROJECT_TARGET",
+          "source_id": "ILLUSTRATIVE_PROJECT_TARGET",
+          "index": 100.0
+        },
+        {
+          "journey_id": "checkin_required",
+          "metric": "walking_time_min",
+          "weight_in_category": 0.25,
+          "result": "PASS",
+          "value": 2.122,
+          "target": 3,
+          "unit": "min",
+          "operator": "<=",
+          "source_type": "PROJECT_TARGET",
+          "source_id": "ILLUSTRATIVE_PROJECT_TARGET",
+          "index": 100.0
+        }
+      ]
+    },
+    "spatial_adequacy": {
+      "label": "Spatial adequacy",
+      "weight": 0.35,
+      "coverage_fraction": 1.0,
+      "score": 93.6,
+      "partial_index": null,
+      "result": "FAIL",
+      "indicators": [
+        {
+          "facility_id": "DEMO_HOLDROOM_01",
+          "space_id": "S_LOUNGE",
+          "metric": "usable_area_per_passenger_m2",
+          "weight_in_category": 1.0,
+          "result": "FAIL",
+          "value": 200.0,
+          "target": 213.67699200000004,
+          "unit": "m2",
+          "operator": ">=",
+          "source_type": "PUBLISHED_BENCHMARK",
+          "source_id": "ACRP_25_V1",
+          "index": 93.6
+        }
+      ]
+    },
+    "processing_capacity": {
+      "label": "Processing capacity",
+      "weight": 0.2,
+      "coverage_fraction": 1.0,
+      "score": 93.75,
+      "partial_index": null,
+      "result": "FAIL",
+      "indicators": [
+        {
+          "facility_id": "DEMO_SECURITY_01",
+          "space_id": "S_SEC",
+          "metric": "processing_capacity_passengers_per_hour",
+          "weight_in_category": 1.0,
+          "result": "FAIL",
+          "value": 750.0,
+          "target": 800.0,
+          "unit": "passengers/hour",
+          "operator": ">=",
+          "source_type": "PROJECT_TARGET",
+          "source_id": "DEMO_PROJECT_CAPACITY_TARGET",
+          "index": 93.75
+        }
+      ]
+    }
+  },
+  "numeric_coverage_fraction": 1.0,
+  "numeric_score": 96.51,
+  "overall_score": 96.51,
+  "score_state": "COMPLETE",
+  "reportable_metrics": {
+    "journeys": [
+      {
+        "journey_id": "non_checkin",
+        "journey_scope": "entrance_to_gate",
+        "movement_mode": "walking",
+        "ordered_stops": [
+          "ENT",
+          "HALL",
+          "PRESEC",
+          "SEC",
+          "POSTSEC",
+          "PASS",
+          "PIER",
+          "GATE"
+        ],
+        "distance_m": 118.825,
+        "walking_time_min": 1.8,
+        "route_found": true,
+        "distance_evidence": "IFC-derived geometric proxy approved for Phase 1",
+        "speed_assumption_mps": 1.1,
+        "geometry_screening": "OBSTACLE_AWARE_GEOMETRY_DIAGNOSTIC"
+      },
+      {
+        "journey_id": "checkin_required",
+        "journey_scope": "entrance_to_gate",
+        "movement_mode": "walking",
+        "ordered_stops": [
+          "ENT",
+          "CHECK",
+          "SEC",
+          "PASS",
+          "GATE"
+        ],
+        "distance_m": 140.045,
+        "walking_time_min": 2.122,
+        "route_found": true,
+        "distance_evidence": "IFC-derived geometric proxy approved for Phase 1",
+        "speed_assumption_mps": 1.1,
+        "geometry_screening": "OBSTACLE_AWARE_GEOMETRY_DIAGNOSTIC"
+      }
+    ],
+    "functional_checks": [
+      {
+        "indicator_id": "ROUTE_REACHABILITY_non_checkin",
+        "result": "PASS",
+        "explanation": "A door-based journey path is supplied for this scenario.",
+        "evidence": "IFC-derived waypoint network, design-stage proxy"
+      },
+      {
+        "indicator_id": "CHECKPOINT_ORDER_non_checkin",
+        "result": "PASS",
+        "explanation": "Required checkpoint sequence is represented in the scenario route.",
+        "required": [
+          "ENT",
+          "SEC",
+          "PASS",
+          "GATE"
+        ],
+        "observed": [
+          "ENT",
+          "HALL",
+          "PRESEC",
+          "SEC",
+          "POSTSEC",
+          "PASS",
+          "PIER",
+          "GATE"
+        ],
+        "evidence": "User-adopted design-stage departure sequence; not proof against bypass alternatives"
+      },
+      {
+        "indicator_id": "ROUTE_REACHABILITY_checkin_required",
+        "result": "PASS",
+        "explanation": "A door-based journey path is supplied for this scenario.",
+        "evidence": "IFC-derived waypoint network, design-stage proxy"
+      },
+      {
+        "indicator_id": "CHECKPOINT_ORDER_checkin_required",
+        "result": "PASS",
+        "explanation": "Required checkpoint sequence is represented in the scenario route.",
+        "required": [
+          "ENT",
+          "CHECK",
+          "SEC",
+          "PASS",
+          "GATE"
+        ],
+        "observed": [
+          "ENT",
+          "CHECK",
+          "SEC",
+          "PASS",
+          "GATE"
+        ],
+        "evidence": "User-adopted design-stage departure sequence; not proof against bypass alternatives"
+      },
+      {
+        "indicator_id": "ROUTE_NETWORK_CONNECTIVITY",
+        "result": "PASS",
+        "explanation": "An Entrance-to-Gate path exists in the candidate directed room graph.",
+        "evidence": "Candidate directed adjacency"
+      }
+    ]
+  },
+  "scoring_method": "Threshold-attainment index; researcher-defined category weights and normalized comparison indices.",
+  "assumptions": "Approved design-stage IFC-derived geometric proxies retained without automatic warning.",
+  "published_vs_project": "Published benchmarks applied only to matching journey/facility. Project targets are distinctly sourced."
+}

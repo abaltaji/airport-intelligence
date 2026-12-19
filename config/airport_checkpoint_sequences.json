@@ -1,0 +1,33 @@
+{
+  "default": [
+    "checkin",
+    "security",
+    "passport"
+  ],
+  "by_model_prefix": {
+    "airport_02": [
+      "security",
+      "checkin",
+      "security",
+      "passport"
+    ],
+    "airport_o1": [
+      "checkin",
+      "security",
+      "passport"
+    ]
+  },
+  "note": "Airport 02 uses initial screening (SEC-01/02/03), nearest feasible check-in, SEC-04, passport, gate. Circulation is unrestricted by count; no return to earlier processing stages. Roles are explicit project rules, not inferred access permissions.",
+  "checkpoint_roles_by_model_prefix": {
+    "airport_02": {
+      "entry_screening": [
+        "SEC-01",
+        "SEC-02",
+        "SEC-03"
+      ],
+      "post_checkin_screening": [
+        "SEC-04"
+      ]
+    }
+  }
+}

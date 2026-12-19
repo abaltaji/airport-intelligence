@@ -1,0 +1,55 @@
+{
+  "version": "0.2.0",
+  "reviewed_on": "2026-11-22",
+  "sources": [
+    {
+      "source_id": "FAA_AC_150_5360_13A",
+      "title": "Airport Terminal Planning",
+      "publisher": "Federal Aviation Administration",
+      "edition": "AC 150/5360-13A (2018)",
+      "url": "https://www.faa.gov/airports/resources/advisory_circulars/index.cfm/go/document.current/documentnumber/150_5360-13",
+      "role": "planning_guidance",
+      "jurisdiction": "United States; applicability must be confirmed",
+      "source_verified": "official_title_and_scope",
+      "specific_numeric_thresholds_extracted": false,
+      "notes": "Do not infer specific walking distance, time or area numeric limits from general scope."
+    },
+    {
+      "source_id": "IATA_ADRM_12",
+      "title": "Airport Development Reference Manual",
+      "publisher": "IATA",
+      "edition": "12th edition (2022)",
+      "url": "https://www.iata.org/en/store/publications/manuals-standards-and-regulations/airport-development-reference-manual-adrm__adrm/",
+      "role": "planning_guidance",
+      "jurisdiction": "International industry guidance, applicability to be confirmed",
+      "source_verified": "official_publication_metadata",
+      "specific_numeric_thresholds_extracted": false,
+      "notes": "Review actual edition/clauses before adopting numerical LOS or subsystem targets."
+    },
+    {
+      "source_id": "IATA_LOS_BEST_PRACTICE",
+      "title": "Level of Service (LoS) Best Practice",
+      "publisher": "IATA",
+      "edition": "Publication page available",
+      "url": "https://www.iata.org/en/programs/ops-infra/airport-infrastructure/airport-development/",
+      "role": "level_of_service_framework",
+      "jurisdiction": "International industry guidance",
+      "source_verified": "official_description",
+      "specific_numeric_thresholds_extracted": false,
+      "notes": "Scope is subsystem sizing and level of service, not a universal door-to-gate walking-time cap."
+    },
+    {
+      "source_id": "ACRP_REPORT_25",
+      "title": "Airport Passenger Terminal Planning and Design, Volume 1",
+      "publisher": "Transportation Research Board / ACRP",
+      "edition": "Report 25 (2010)",
+      "url": "https://www.nationalacademies.org/publications/22964",
+      "role": "planning_guidebook",
+      "jurisdiction": "Research guidance; project applicability to be confirmed",
+      "source_verified": "publisher_description",
+      "specific_numeric_thresholds_extracted": false,
+      "notes": "Guidance and planning methods; thresholds require clause-level evidence."
+    }
+  ],
+  "provenance_statement": "The benchmarking methodology is informed by recognized FAA, IATA and ACRP terminal-planning guidance. Published numerical benchmarks must be linked to an exact verified passage and applicability; user-approved project targets are distinct from published standards."
+}

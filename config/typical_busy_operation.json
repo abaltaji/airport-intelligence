@@ -1,0 +1,32 @@
+{
+  "scenario_id": "TYPICAL_BUSY_ALL_COUNTERS_OPERATING",
+  "status": "PROVISIONAL_ASSUMPTIONS_NOT_EXTRACTED_FROM_IFC",
+  "walking_speed_mps": 1.1,
+  "arrival_rate_passengers_per_hour": 80,
+  "queue_model": "MMc_Erlang_C_SHARED_QUEUE_STEADY_STATE",
+  "assume_all_installed_counters_operating": true,
+  "checkpoints": {
+    "checkin": {
+      "installed_service_positions": 6,
+      "mean_service_time_seconds": 180
+    },
+    "security": {
+      "installed_service_positions": 3,
+      "mean_service_time_seconds": 45
+    },
+    "passport": {
+      "installed_service_positions": 4,
+      "mean_service_time_seconds": 60
+    }
+  },
+  "limitations": [
+    "All counter counts, service durations, and passenger arrival rates are illustrative until verified by designer/operator.",
+    "M/M/c requires independent random arrivals, exponential service times, one shared queue and stable demand; no flight-wave simulation.",
+    "A single constant walking speed is a modeling assumption; not real individual behavior.",
+    "Check-in, security and passport service anchors are provisional interior points unless explicit service positions are supplied."
+  ],
+  "space_overrides": {},
+  "notes": "Set a space_overrides key to an IFC GUID (preferred) or room number such as CHECK-01 to override installed_service_positions and mean_service_time_seconds for one space.",
+  "screening_queue_allowance_min": 1.5,
+  "screening_queue_allowance_note": "Project-defined allowance per visited screening checkpoint, covering queue AND service; replaces security screening queue/service calculation (not an industry standard)."
+}

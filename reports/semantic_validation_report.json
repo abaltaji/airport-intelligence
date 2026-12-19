@@ -1,0 +1,106 @@
+{
+  "candidate_id": "departure_test",
+  "spaces_checked": 12,
+  "dictionary_match_count": 2,
+  "classification_warnings": [
+    "S_ENT: classification not independently confirmed",
+    "S_HALL: classification not independently confirmed",
+    "S_CHECK: classification not independently confirmed",
+    "S_PRESEC: classification not independently confirmed",
+    "S_SEC: classification not independently confirmed",
+    "S_POSTSEC: classification not independently confirmed",
+    "S_PASS: classification not independently confirmed",
+    "S_LOUNGE: classification not independently confirmed",
+    "S_PIER: classification not independently confirmed",
+    "S_GATE: classification not independently confirmed",
+    "S_WC: classification not independently confirmed",
+    "S_CAFE: classification not independently confirmed"
+  ],
+  "results": [
+    {
+      "space_id": "S_ENT",
+      "original_name": "Entrance",
+      "stored_type": "entrance",
+      "alias_dictionary_type": null,
+      "status": "PROPOSED"
+    },
+    {
+      "space_id": "S_HALL",
+      "original_name": "Departure Hall",
+      "stored_type": "departure_concourse",
+      "alias_dictionary_type": null,
+      "status": "PROPOSED"
+    },
+    {
+      "space_id": "S_CHECK",
+      "original_name": "Check-in",
+      "stored_type": "checkin_hall",
+      "alias_dictionary_type": null,
+      "status": "PROPOSED"
+    },
+    {
+      "space_id": "S_PRESEC",
+      "original_name": "Pre-Security Circulation",
+      "stored_type": "passenger_corridor",
+      "alias_dictionary_type": null,
+      "status": "PROPOSED"
+    },
+    {
+      "space_id": "S_SEC",
+      "original_name": "Security Screening",
+      "stored_type": "security_screening",
+      "alias_dictionary_type": null,
+      "status": "PROPOSED"
+    },
+    {
+      "space_id": "S_POSTSEC",
+      "original_name": "Post-Security Circulation",
+      "stored_type": "departure_concourse",
+      "alias_dictionary_type": null,
+      "status": "PROPOSED"
+    },
+    {
+      "space_id": "S_PASS",
+      "original_name": "Passport Control",
+      "stored_type": "immigration",
+      "alias_dictionary_type": "immigration",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "space_id": "S_LOUNGE",
+      "original_name": "Departure Lounge",
+      "stored_type": "boarding_lounge",
+      "alias_dictionary_type": null,
+      "status": "PROPOSED"
+    },
+    {
+      "space_id": "S_PIER",
+      "original_name": "Boarding Pier",
+      "stored_type": "departure_concourse",
+      "alias_dictionary_type": null,
+      "status": "PROPOSED"
+    },
+    {
+      "space_id": "S_GATE",
+      "original_name": "Boarding Gate",
+      "stored_type": "boarding_gate",
+      "alias_dictionary_type": "boarding_gate",
+      "status": "PROPOSED"
+    },
+    {
+      "space_id": "S_WC",
+      "original_name": "Passenger Toilets",
+      "stored_type": "toilet",
+      "alias_dictionary_type": null,
+      "status": "PROPOSED"
+    },
+    {
+      "space_id": "S_CAFE",
+      "original_name": "Cafe",
+      "stored_type": "food_beverage",
+      "alias_dictionary_type": null,
+      "status": "PROPOSED"
+    }
+  ],
+  "note": "Known aliases tested only; this does not establish general natural-language semantic accuracy or passenger permissions."
+}

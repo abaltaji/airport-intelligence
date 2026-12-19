@@ -1,0 +1,472 @@
+{
+  "version": "2.0",
+  "metadata": {
+    "directed": true,
+    "kind": "navigation",
+    "reference_type": "independent functional reference",
+    "geometry_available": false
+  },
+  "nodes": [
+    {
+      "id": "ENT",
+      "type": "entrance",
+      "name": "Entrance",
+      "equipment_quantity": null,
+      "equipment_source": "Reference requirement, not installed inventory"
+    },
+    {
+      "id": "HALL",
+      "type": "hall",
+      "name": "Departure hall",
+      "equipment_quantity": null,
+      "equipment_source": "Reference requirement, not installed inventory",
+      "optimum_area_per_passenger_m2": [
+        2,
+        2.3
+      ],
+      "assigned_demand_pax_h": 600,
+      "dwell_minutes": 10,
+      "reference_required_area_m2": 200.0
+    },
+    {
+      "id": "CHECK",
+      "type": "checkin",
+      "assigned_demand_pax_h": 600,
+      "service_seconds": 140,
+      "required_equipment_quantity": 24,
+      "name": "Check-in",
+      "equipment_quantity": null,
+      "equipment_source": "Reference requirement, not installed inventory",
+      "reference_capacity_pax_h": 617.1428571428571,
+      "optimum_area_per_passenger_m2": [
+        1.3,
+        1.8
+      ],
+      "dwell_minutes": 10,
+      "reference_required_area_m2": 130
+    },
+    {
+      "id": "PRESEC",
+      "type": "presecurity",
+      "name": "Pre-security",
+      "equipment_quantity": null,
+      "equipment_source": "Reference requirement, not installed inventory"
+    },
+    {
+      "id": "SEC",
+      "type": "security",
+      "assigned_demand_pax_h": 600,
+      "service_seconds": 22,
+      "required_equipment_quantity": 4,
+      "name": "Security screening",
+      "equipment_quantity": null,
+      "equipment_source": "Reference requirement, not installed inventory",
+      "reference_capacity_pax_h": 654.5454545454545,
+      "optimum_area_per_passenger_m2": [
+        1,
+        1.2
+      ],
+      "dwell_minutes": 10,
+      "reference_required_area_m2": 100.0
+    },
+    {
+      "id": "POSTSEC",
+      "type": "postsecurity",
+      "name": "Post-security",
+      "equipment_quantity": null,
+      "equipment_source": "Reference requirement, not installed inventory"
+    },
+    {
+      "id": "PASS",
+      "type": "passport",
+      "assigned_demand_pax_h": 600,
+      "service_seconds": 60,
+      "required_equipment_quantity": 10,
+      "name": "Passport control",
+      "equipment_quantity": null,
+      "equipment_source": "Reference requirement, not installed inventory",
+      "reference_capacity_pax_h": 600.0,
+      "optimum_area_per_passenger_m2": [
+        1,
+        1.2
+      ],
+      "dwell_minutes": 5,
+      "reference_required_area_m2": 50.0
+    },
+    {
+      "id": "LOUNGE",
+      "type": "holdroom",
+      "name": "Holdroom",
+      "equipment_quantity": null,
+      "equipment_source": "Reference requirement, not installed inventory",
+      "required_area_per_passenger_m2": 1.35,
+      "occupancy_policy": "Equal gate demand \u00d7 45 min / 60"
+    },
+    {
+      "id": "PIER",
+      "type": "pier",
+      "name": "Pier / concourse",
+      "equipment_quantity": null,
+      "equipment_source": "Reference requirement, not installed inventory"
+    },
+    {
+      "id": "GATE",
+      "type": "gate",
+      "demand_policy": "600 / applicable gates",
+      "name": "Gate",
+      "equipment_quantity": null,
+      "equipment_source": "Reference requirement, not installed inventory",
+      "assigned_demand_policy": "600 / applicable departure gates"
+    },
+    {
+      "id": "ENTRYSEC",
+      "type": "security",
+      "name": "Entry screening",
+      "condition": "Required only by active project policy",
+      "assigned_demand_pax_h": 600,
+      "required_equipment_quantity": 4,
+      "service_seconds": 22,
+      "equipment_quantity": null,
+      "equipment_source": "Reference requirement, not installed inventory",
+      "reference_capacity_pax_h": 654.5454545454545,
+      "optimum_area_per_passenger_m2": [
+        1,
+        1.2
+      ],
+      "dwell_minutes": 10,
+      "reference_required_area_m2": 100.0
+    }
+  ],
+  "edges": [
+    {
+      "source": "CHECK",
+      "target": "PRESEC",
+      "conditions": [
+        "traditional_no_bagdrop_domestic_standard",
+        "traditional_no_bagdrop_domestic_entry_screening",
+        "traditional_no_bagdrop_international_standard",
+        "traditional_no_bagdrop_international_entry_screening"
+      ],
+      "length_m": null,
+      "travel_time_min": null,
+      "permissions": "Reference departure flow"
+    },
+    {
+      "source": "ENT",
+      "target": "HALL",
+      "conditions": [
+        "traditional_no_bagdrop_domestic_standard",
+        "traditional_no_bagdrop_domestic_entry_screening",
+        "traditional_no_bagdrop_international_standard",
+        "traditional_no_bagdrop_international_entry_screening",
+        "self_service_no_bagdrop_domestic_standard",
+        "self_service_no_bagdrop_domestic_entry_screening",
+        "self_service_no_bagdrop_international_standard",
+        "self_service_no_bagdrop_international_entry_screening",
+        "self_service_bagdrop_domestic_standard",
+        "self_service_bagdrop_domestic_entry_screening",
+        "self_service_bagdrop_international_standard",
+        "self_service_bagdrop_international_entry_screening",
+        "online_no_bagdrop_domestic_standard",
+        "online_no_bagdrop_domestic_entry_screening",
+        "online_no_bagdrop_international_standard",
+        "online_no_bagdrop_international_entry_screening",
+        "online_bagdrop_domestic_standard",
+        "online_bagdrop_domestic_entry_screening",
+        "online_bagdrop_international_standard",
+        "online_bagdrop_international_entry_screening"
+      ],
+      "length_m": null,
+      "travel_time_min": null,
+      "permissions": "Reference departure flow"
+    },
+    {
+      "source": "ENTRYSEC",
+      "target": "CHECK",
+      "conditions": [
+        "traditional_no_bagdrop_domestic_entry_screening",
+        "traditional_no_bagdrop_international_entry_screening"
+      ],
+      "length_m": null,
+      "travel_time_min": null,
+      "permissions": "Reference departure flow"
+    },
+    {
+      "source": "ENTRYSEC",
+      "target": "PRESEC",
+      "conditions": [
+        "online_no_bagdrop_domestic_entry_screening",
+        "online_no_bagdrop_international_entry_screening"
+      ],
+      "length_m": null,
+      "travel_time_min": null,
+      "permissions": "Reference departure flow"
+    },
+    {
+      "source": "HALL",
+      "target": "CHECK",
+      "conditions": [
+        "traditional_no_bagdrop_domestic_standard",
+        "traditional_no_bagdrop_international_standard"
+      ],
+      "length_m": null,
+      "travel_time_min": null,
+      "permissions": "Reference departure flow"
+    },
+    {
+      "source": "HALL",
+      "target": "ENTRYSEC",
+      "conditions": [
+        "traditional_no_bagdrop_domestic_entry_screening",
+        "traditional_no_bagdrop_international_entry_screening",
+        "self_service_no_bagdrop_domestic_entry_screening",
+        "self_service_no_bagdrop_international_entry_screening",
+        "self_service_bagdrop_domestic_entry_screening",
+        "self_service_bagdrop_international_entry_screening",
+        "online_no_bagdrop_domestic_entry_screening",
+        "online_no_bagdrop_international_entry_screening",
+        "online_bagdrop_domestic_entry_screening",
+        "online_bagdrop_international_entry_screening"
+      ],
+      "length_m": null,
+      "travel_time_min": null,
+      "permissions": "Reference departure flow"
+    },
+    {
+      "source": "HALL",
+      "target": "PRESEC",
+      "conditions": [
+        "online_no_bagdrop_domestic_standard",
+        "online_no_bagdrop_international_standard"
+      ],
+      "length_m": null,
+      "travel_time_min": null,
+      "permissions": "Reference departure flow"
+    },
+    {
+      "source": "LOUNGE",
+      "target": "PIER",
+      "conditions": [
+        "traditional_no_bagdrop_domestic_standard",
+        "traditional_no_bagdrop_domestic_entry_screening",
+        "traditional_no_bagdrop_international_standard",
+        "traditional_no_bagdrop_international_entry_screening",
+        "self_service_no_bagdrop_domestic_standard",
+        "self_service_no_bagdrop_domestic_entry_screening",
+        "self_service_no_bagdrop_international_standard",
+        "self_service_no_bagdrop_international_entry_screening",
+        "self_service_bagdrop_domestic_standard",
+        "self_service_bagdrop_domestic_entry_screening",
+        "self_service_bagdrop_international_standard",
+        "self_service_bagdrop_international_entry_screening",
+        "online_no_bagdrop_domestic_standard",
+        "online_no_bagdrop_domestic_entry_screening",
+        "online_no_bagdrop_international_standard",
+        "online_no_bagdrop_international_entry_screening",
+        "online_bagdrop_domestic_standard",
+        "online_bagdrop_domestic_entry_screening",
+        "online_bagdrop_international_standard",
+        "online_bagdrop_international_entry_screening"
+      ],
+      "length_m": null,
+      "travel_time_min": null,
+      "permissions": "Reference departure flow"
+    },
+    {
+      "source": "PASS",
+      "target": "LOUNGE",
+      "conditions": [
+        "traditional_no_bagdrop_international_standard",
+        "traditional_no_bagdrop_international_entry_screening",
+        "self_service_no_bagdrop_international_standard",
+        "self_service_no_bagdrop_international_entry_screening",
+        "self_service_bagdrop_international_standard",
+        "self_service_bagdrop_international_entry_screening",
+        "online_no_bagdrop_international_standard",
+        "online_no_bagdrop_international_entry_screening",
+        "online_bagdrop_international_standard",
+        "online_bagdrop_international_entry_screening"
+      ],
+      "length_m": null,
+      "travel_time_min": null,
+      "permissions": "Reference departure flow"
+    },
+    {
+      "source": "PIER",
+      "target": "GATE",
+      "conditions": [
+        "traditional_no_bagdrop_domestic_standard",
+        "traditional_no_bagdrop_domestic_entry_screening",
+        "traditional_no_bagdrop_international_standard",
+        "traditional_no_bagdrop_international_entry_screening",
+        "self_service_no_bagdrop_domestic_standard",
+        "self_service_no_bagdrop_domestic_entry_screening",
+        "self_service_no_bagdrop_international_standard",
+        "self_service_no_bagdrop_international_entry_screening",
+        "self_service_bagdrop_domestic_standard",
+        "self_service_bagdrop_domestic_entry_screening",
+        "self_service_bagdrop_international_standard",
+        "self_service_bagdrop_international_entry_screening",
+        "online_no_bagdrop_domestic_standard",
+        "online_no_bagdrop_domestic_entry_screening",
+        "online_no_bagdrop_international_standard",
+        "online_no_bagdrop_international_entry_screening",
+        "online_bagdrop_domestic_standard",
+        "online_bagdrop_domestic_entry_screening",
+        "online_bagdrop_international_standard",
+        "online_bagdrop_international_entry_screening"
+      ],
+      "length_m": null,
+      "travel_time_min": null,
+      "permissions": "Reference departure flow"
+    },
+    {
+      "source": "POSTSEC",
+      "target": "LOUNGE",
+      "conditions": [
+        "traditional_no_bagdrop_domestic_standard",
+        "traditional_no_bagdrop_domestic_entry_screening",
+        "self_service_no_bagdrop_domestic_standard",
+        "self_service_no_bagdrop_domestic_entry_screening",
+        "self_service_bagdrop_domestic_standard",
+        "self_service_bagdrop_domestic_entry_screening",
+        "online_no_bagdrop_domestic_standard",
+        "online_no_bagdrop_domestic_entry_screening",
+        "online_bagdrop_domestic_standard",
+        "online_bagdrop_domestic_entry_screening"
+      ],
+      "length_m": null,
+      "travel_time_min": null,
+      "permissions": "Reference departure flow"
+    },
+    {
+      "source": "POSTSEC",
+      "target": "PASS",
+      "conditions": [
+        "traditional_no_bagdrop_international_standard",
+        "traditional_no_bagdrop_international_entry_screening",
+        "self_service_no_bagdrop_international_standard",
+        "self_service_no_bagdrop_international_entry_screening",
+        "self_service_bagdrop_international_standard",
+        "self_service_bagdrop_international_entry_screening",
+        "online_no_bagdrop_international_standard",
+        "online_no_bagdrop_international_entry_screening",
+        "online_bagdrop_international_standard",
+        "online_bagdrop_international_entry_screening"
+      ],
+      "length_m": null,
+      "travel_time_min": null,
+      "permissions": "Reference departure flow"
+    },
+    {
+      "source": "PRESEC",
+      "target": "SEC",
+      "conditions": [
+        "traditional_no_bagdrop_domestic_standard",
+        "traditional_no_bagdrop_domestic_entry_screening",
+        "traditional_no_bagdrop_international_standard",
+        "traditional_no_bagdrop_international_entry_screening",
+        "self_service_no_bagdrop_domestic_standard",
+        "self_service_no_bagdrop_domestic_entry_screening",
+        "self_service_no_bagdrop_international_standard",
+        "self_service_no_bagdrop_international_entry_screening",
+        "self_service_bagdrop_domestic_standard",
+        "self_service_bagdrop_domestic_entry_screening",
+        "self_service_bagdrop_international_standard",
+        "self_service_bagdrop_international_entry_screening",
+        "online_no_bagdrop_domestic_standard",
+        "online_no_bagdrop_domestic_entry_screening",
+        "online_no_bagdrop_international_standard",
+        "online_no_bagdrop_international_entry_screening",
+        "online_bagdrop_domestic_standard",
+        "online_bagdrop_domestic_entry_screening",
+        "online_bagdrop_international_standard",
+        "online_bagdrop_international_entry_screening"
+      ],
+      "length_m": null,
+      "travel_time_min": null,
+      "permissions": "Reference departure flow"
+    },
+    {
+      "source": "SEC",
+      "target": "POSTSEC",
+      "conditions": [
+        "traditional_no_bagdrop_domestic_standard",
+        "traditional_no_bagdrop_domestic_entry_screening",
+        "traditional_no_bagdrop_international_standard",
+        "traditional_no_bagdrop_international_entry_screening",
+        "self_service_no_bagdrop_domestic_standard",
+        "self_service_no_bagdrop_domestic_entry_screening",
+        "self_service_no_bagdrop_international_standard",
+        "self_service_no_bagdrop_international_entry_screening",
+        "self_service_bagdrop_domestic_standard",
+        "self_service_bagdrop_domestic_entry_screening",
+        "self_service_bagdrop_international_standard",
+        "self_service_bagdrop_international_entry_screening",
+        "online_no_bagdrop_domestic_standard",
+        "online_no_bagdrop_domestic_entry_screening",
+        "online_no_bagdrop_international_standard",
+        "online_no_bagdrop_international_entry_screening",
+        "online_bagdrop_domestic_standard",
+        "online_bagdrop_domestic_entry_screening",
+        "online_bagdrop_international_standard",
+        "online_bagdrop_international_entry_screening"
+      ],
+      "length_m": null,
+      "travel_time_min": null,
+      "permissions": "Reference departure flow"
+    }
+  ],
+  "visibility_requirements": [],
+  "scenario_paths": {
+    "departure_domestic_standard": [
+      "ENT",
+      "HALL",
+      "CHECK",
+      "PRESEC",
+      "SEC",
+      "POSTSEC",
+      "LOUNGE",
+      "PIER",
+      "GATE"
+    ],
+    "departure_domestic_entry_screening": [
+      "ENT",
+      "HALL",
+      "ENTRYSEC",
+      "CHECK",
+      "PRESEC",
+      "SEC",
+      "POSTSEC",
+      "LOUNGE",
+      "PIER",
+      "GATE"
+    ],
+    "departure_international_standard": [
+      "ENT",
+      "HALL",
+      "CHECK",
+      "PRESEC",
+      "SEC",
+      "POSTSEC",
+      "PASS",
+      "LOUNGE",
+      "PIER",
+      "GATE"
+    ],
+    "departure_international_entry_screening": [
+      "ENT",
+      "HALL",
+      "ENTRYSEC",
+      "CHECK",
+      "PRESEC",
+      "SEC",
+      "POSTSEC",
+      "PASS",
+      "LOUNGE",
+      "PIER",
+      "GATE"
+    ]
+  },
+  "note": "Independent functional reference for the active check-in, screening and conditional passport policy; not a physical floor plan."
+}

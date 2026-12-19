@@ -1,0 +1,12 @@
+{
+  "source": "dea9f5c18877_analysis_v08.json",
+  "source_format": "0.8.9.3",
+  "vga_status": "GEOMETRIC_2D",
+  "point_count": 87,
+  "mean_visible_points": 3.82,
+  "topologicpy_graph": "BACKEND_UNAVAILABLE: No module named 'topologicpy'",
+  "eye_height_obstacles_complete": true,
+  "isovist_status": "GEOMETRIC_2D",
+  "isovist_visible_m2": 80.19,
+  "limits": "VGA evaluated with Shapely line-of-sight; TopologicPy graph creation optional, no crowd or signage inference."
+}

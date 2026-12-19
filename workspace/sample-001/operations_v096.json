@@ -1,0 +1,1868 @@
+{
+  "key": {
+    "revision": "0.9.7",
+    "candidate": "9f8e4457b2d777e744cf9403a5ddc3578b52577e9b1fff05d34ae878a6a28e64",
+    "parameters": "1eddafe84f95c5cb7308c2b45565803be4f84eaf10841183897dcd9cce62ae68"
+  },
+  "result": {
+    "version": "0.9.7",
+    "route_geometry": {
+      "S_ENT__S_GATE__International": {
+        "path": [
+          "S_ENT",
+          "S_HALL",
+          "S_PRESEC",
+          "S_SEC",
+          "S_POSTSEC",
+          "S_PASS",
+          "S_PIER",
+          "S_GATE"
+        ],
+        "route_polyline_xy_m": [],
+        "placements": null,
+        "valid": false,
+        "distance_method": "PREVIOUS_IFC_GEOMETRIC_PROXY",
+        "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required."
+      }
+    },
+    "parameters": {
+      "terminal": "International",
+      "peak": 600.0,
+      "entrance_mode": "equal",
+      "gate_mode": "equal",
+      "entrances": {
+        "S_ENT": 1.0
+      },
+      "gates": {
+        "S_GATE": 1.0
+      },
+      "gate_types": {},
+      "flights": [],
+      "equipment": {},
+      "travelators": []
+    },
+    "equipment_assessment": {},
+    "travelator_placements": [],
+    "hours": [
+      {
+        "hour": 0,
+        "demand": 90.0,
+        "unassigned": 90.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 90.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 1,
+        "demand": 60.0,
+        "unassigned": 60.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 60.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 2,
+        "demand": 42.00000000000001,
+        "unassigned": 42.00000000000001,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 42.00000000000001,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 3,
+        "demand": 30.0,
+        "unassigned": 30.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 30.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 4,
+        "demand": 72.0,
+        "unassigned": 72.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 72.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 5,
+        "demand": 240.0,
+        "unassigned": 240.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 240.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 6,
+        "demand": 480.0,
+        "unassigned": 480.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 480.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 7,
+        "demand": 570.0,
+        "unassigned": 570.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 570.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 8,
+        "demand": 600.0,
+        "unassigned": 600.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 600.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 9,
+        "demand": 510.0,
+        "unassigned": 510.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 510.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 10,
+        "demand": 450.0,
+        "unassigned": 450.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 450.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 11,
+        "demand": 390.0,
+        "unassigned": 390.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 390.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 12,
+        "demand": 360.0,
+        "unassigned": 360.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 360.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 13,
+        "demand": 420.0,
+        "unassigned": 420.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 420.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 14,
+        "demand": 468.0,
+        "unassigned": 468.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 468.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 15,
+        "demand": 510.0,
+        "unassigned": 510.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 510.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 16,
+        "demand": 570.0,
+        "unassigned": 570.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 570.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 17,
+        "demand": 540.0,
+        "unassigned": 540.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 540.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 18,
+        "demand": 450.0,
+        "unassigned": 450.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 450.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 19,
+        "demand": 360.0,
+        "unassigned": 360.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 360.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 20,
+        "demand": 270.0,
+        "unassigned": 270.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 270.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 21,
+        "demand": 210.0,
+        "unassigned": 210.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 210.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 22,
+        "demand": 150.0,
+        "unassigned": 150.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 150.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      },
+      {
+        "hour": 23,
+        "demand": 108.0,
+        "unassigned": 108.0,
+        "coverage": [
+          0,
+          1
+        ],
+        "geometry_coverage": [
+          0,
+          1
+        ],
+        "journey_score": null,
+        "weighted_journey_score": null,
+        "comfort_score": null,
+        "overall": null,
+        "partial_overall": null,
+        "missing_reasons": [
+          "Unassigned passenger demand",
+          "Incomplete journey coverage",
+          "Missing spatial groups: hall, holdroom"
+        ],
+        "assumption_notes": [
+          "Some route estimates use midpoint probes"
+        ],
+        "status": "PROVISIONAL_PARTIAL",
+        "average_time": null,
+        "average_movement": null,
+        "average_base_movement": null,
+        "average_circulation": null,
+        "average_processing": null,
+        "average_distance": null,
+        "average_wait": null,
+        "gates_exceeding": 0,
+        "gate_count": 1,
+        "routes": [
+          {
+            "id": "S_ENT__S_GATE__International",
+            "origin_id": "S_ENT",
+            "destination_id": "S_GATE",
+            "terminal": "International",
+            "name": "Entrance → Boarding Gate",
+            "distance_m": null,
+            "valid": false,
+            "assisted_m": null,
+            "movement_min": null,
+            "leg_timing_source": null,
+            "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+            "checkpoint_stages": [
+              "checkin",
+              "security",
+              "passport"
+            ],
+            "checkpoint_ids": [
+              "S_CHECK",
+              "S_SEC",
+              "S_PASS"
+            ],
+            "demand": 108.0,
+            "score": null,
+            "total_min": null,
+            "breakdown": [],
+            "timeline": [],
+            "segments": [],
+            "space_delays": []
+          }
+        ],
+        "facilities": [],
+        "loads": [],
+        "missing_spatial_groups": [
+          "hall",
+          "holdroom"
+        ]
+      }
+    ],
+    "daily_demand": 7950.0,
+    "peak": 600.0,
+    "target": 45.0,
+    "weights": {
+      "journey": 60,
+      "comfort": 40
+    },
+    "simulation": {
+      "seeds": [
+        9401,
+        9402,
+        9403
+      ],
+      "replications": 3,
+      "congestion_pass_relative_changes": [
+        0.0
+      ],
+      "sampled_passengers": [
+        0,
+        0,
+        0
+      ],
+      "completed_passengers": [
+        0,
+        0,
+        0
+      ],
+      "blocked_passengers": [
+        0,
+        0,
+        0
+      ],
+      "unverified_spillover_nodes": [],
+      "daily_overload_nodes": [],
+      "convergence_confirmed": true
+    },
+    "notes": [
+      "FIFO discrete-event admission and completion; three reproducible sampled design days (warm-up, assessed day, following day), then drain. Expected fractional demand rounded stochastically per route; report sample counts.",
+      "Airport-adapted linear v=1.1−0.40975ρ; stable branch, shared corridor FIFO admissions. Local flow iteratively estimated from actual segment arrival bins; convergence not guaranteed.",
+      "Queue spillover affects widths only with declared mapped queue geometry; otherwise uncertain. No full physical pedestrian simulation.",
+      "Fixed process durations 2/8.75/2/3 min, screening pipelines with 60/120 pax/h. Equipment defaults are recommendations where no actual quantity available.",
+      "No distance benchmark; 45 min journey target, 60/40 score. Internal process boundary and local width fallbacks are provisional."
+    ]
+  }
+}

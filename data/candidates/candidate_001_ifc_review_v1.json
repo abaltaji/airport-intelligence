@@ -1,0 +1,918 @@
+{
+  "schema_version": "1.0",
+  "candidate_id": "departure_test",
+  "candidate_name": "departure_test — IFC-grounded spaces, provisional legacy topology",
+  "model_revision": "IFC_REVIEW_2026_11_22",
+  "units": {
+    "length": "m",
+    "area": "m2",
+    "time": "s",
+    "coordinate_reference": "IFC shared coordinates; millimetre source units; origin not verified"
+  },
+  "benchmark_set_id": null,
+  "levels": [
+    {
+      "level_id": "L_37",
+      "name": "l0 departure",
+      "elevation_m": 0.0
+    },
+    {
+      "level_id": "L_41",
+      "name": "L2",
+      "elevation_m": 3.6000000000000005
+    }
+  ],
+  "spaces": [
+    {
+      "space_id": "S_ENT",
+      "original_name": "Entrance",
+      "classification": {
+        "canonical_space_type": "entrance",
+        "status": "PROPOSED",
+        "method": "exact_alias",
+        "matched_alias": "Entrance",
+        "evidence": [
+          "IFCSPACE:#74",
+          "IFC GlobalId:29PUZarBH75xXf4BQuTsIS",
+          "IFC room role code:ENT"
+        ]
+      },
+      "functional_category": "passenger_circulation",
+      "level_id": "L_37",
+      "access_zone": "landside_public",
+      "geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTsIS",
+      "gross_area_m2": 400.0,
+      "measurements": {
+        "gross_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.GrossFloorArea; IFC SI area unit square metre"
+        },
+        "net_floor_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.NetFloorArea (recorded in extraction report; not necessarily usable capacity area)"
+        }
+      }
+    },
+    {
+      "space_id": "S_HALL",
+      "original_name": "Departure Hall",
+      "classification": {
+        "canonical_space_type": "departure_concourse",
+        "status": "PROPOSED",
+        "method": "exact_alias",
+        "matched_alias": "Departure Hall",
+        "evidence": [
+          "IFCSPACE:#145",
+          "IFC GlobalId:29PUZarBH75xXf4BQuTsIV",
+          "IFC room role code:HALL"
+        ]
+      },
+      "functional_category": "passenger_circulation",
+      "level_id": "L_37",
+      "access_zone": "landside_public",
+      "geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTsIV",
+      "gross_area_m2": 316.0,
+      "measurements": {
+        "gross_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.GrossFloorArea; IFC SI area unit square metre"
+        },
+        "net_floor_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.NetFloorArea (recorded in extraction report; not necessarily usable capacity area)"
+        }
+      }
+    },
+    {
+      "space_id": "S_CHECK",
+      "original_name": "Check-in",
+      "classification": {
+        "canonical_space_type": "checkin_hall",
+        "status": "PROPOSED",
+        "method": "exact_alias",
+        "matched_alias": "Check-in",
+        "evidence": [
+          "IFCSPACE:#419",
+          "IFC GlobalId:29PUZarBH75xXf4BQuTs6v",
+          "IFC room role code:CHECK"
+        ]
+      },
+      "functional_category": "passenger_processing",
+      "level_id": "L_37",
+      "access_zone": "landside_public",
+      "geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTs6v",
+      "gross_area_m2": 344.44,
+      "measurements": {
+        "gross_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.GrossFloorArea; IFC SI area unit square metre"
+        },
+        "net_floor_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.NetFloorArea (recorded in extraction report; not necessarily usable capacity area)"
+        }
+      }
+    },
+    {
+      "space_id": "S_PRESEC",
+      "original_name": "Pre-Security Circulation",
+      "classification": {
+        "canonical_space_type": "passenger_corridor",
+        "status": "PROPOSED",
+        "method": "exact_alias",
+        "matched_alias": "Pre-Security Circulation",
+        "evidence": [
+          "IFCSPACE:#190",
+          "IFC GlobalId:29PUZarBH75xXf4BQuTsHY",
+          "IFC room role code:PRESEC"
+        ]
+      },
+      "functional_category": "passenger_circulation",
+      "level_id": "L_37",
+      "access_zone": "landside_public",
+      "geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTsHY",
+      "gross_area_m2": 256.0,
+      "measurements": {
+        "gross_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.GrossFloorArea; IFC SI area unit square metre"
+        },
+        "net_floor_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.NetFloorArea (recorded in extraction report; not necessarily usable capacity area)"
+        }
+      }
+    },
+    {
+      "space_id": "S_SEC",
+      "original_name": "Security Screening",
+      "classification": {
+        "canonical_space_type": "security_screening",
+        "status": "PROPOSED",
+        "method": "exact_alias",
+        "matched_alias": "Security Screening",
+        "evidence": [
+          "IFCSPACE:#235",
+          "IFC GlobalId:29PUZarBH75xXf4BQuTsHb",
+          "IFC room role code:SEC"
+        ]
+      },
+      "functional_category": "passenger_processing",
+      "level_id": "L_37",
+      "access_zone": "controlled",
+      "geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTsHb",
+      "gross_area_m2": 276.0,
+      "measurements": {
+        "gross_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.GrossFloorArea; IFC SI area unit square metre"
+        },
+        "net_floor_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.NetFloorArea (recorded in extraction report; not necessarily usable capacity area)"
+        }
+      }
+    },
+    {
+      "space_id": "S_POSTSEC",
+      "original_name": "Post-Security Circulation",
+      "classification": {
+        "canonical_space_type": "departure_concourse",
+        "status": "PROPOSED",
+        "method": "exact_alias",
+        "matched_alias": "Post-Security Circulation",
+        "evidence": [
+          "IFCSPACE:#280",
+          "IFC GlobalId:29PUZarBH75xXf4BQuTsHe",
+          "IFC room role code:POSTSEC"
+        ]
+      },
+      "functional_category": "passenger_circulation",
+      "level_id": "L_37",
+      "access_zone": "airside_departure",
+      "geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTsHe",
+      "gross_area_m2": 316.0,
+      "measurements": {
+        "gross_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.GrossFloorArea; IFC SI area unit square metre"
+        },
+        "net_floor_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.NetFloorArea (recorded in extraction report; not necessarily usable capacity area)"
+        }
+      }
+    },
+    {
+      "space_id": "S_PASS",
+      "original_name": "Passport Control",
+      "classification": {
+        "canonical_space_type": "immigration",
+        "status": "NEEDS_REVIEW",
+        "method": "semantic_context",
+        "matched_alias": "Passport Control",
+        "evidence": [
+          "IFCSPACE:#325",
+          "IFC GlobalId:29PUZarBH75xXf4BQuTsHh",
+          "IFC room role code:PASS",
+          "Passport Control could represent different immigration workflows"
+        ]
+      },
+      "functional_category": "passenger_processing",
+      "level_id": "L_37",
+      "access_zone": "controlled",
+      "geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTsHh",
+      "gross_area_m2": 356.0,
+      "measurements": {
+        "gross_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.GrossFloorArea; IFC SI area unit square metre"
+        },
+        "net_floor_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.NetFloorArea (recorded in extraction report; not necessarily usable capacity area)"
+        }
+      }
+    },
+    {
+      "space_id": "S_LOUNGE",
+      "original_name": "Departure Lounge",
+      "classification": {
+        "canonical_space_type": "boarding_lounge",
+        "status": "PROPOSED",
+        "method": "exact_alias",
+        "matched_alias": "Departure Lounge",
+        "evidence": [
+          "IFCSPACE:#370",
+          "IFC GlobalId:29PUZarBH75xXf4BQuTsHk",
+          "IFC room role code:LOUNGE"
+        ]
+      },
+      "functional_category": "passenger_amenity",
+      "level_id": "L_37",
+      "access_zone": "airside_departure",
+      "geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTsHk",
+      "gross_area_m2": 376.0,
+      "measurements": {
+        "gross_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.GrossFloorArea; IFC SI area unit square metre"
+        },
+        "net_floor_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.NetFloorArea (recorded in extraction report; not necessarily usable capacity area)"
+        }
+      }
+    },
+    {
+      "space_id": "S_PIER",
+      "original_name": "Boarding Pier",
+      "classification": {
+        "canonical_space_type": "departure_concourse",
+        "status": "PROPOSED",
+        "method": "exact_alias",
+        "matched_alias": "Boarding Pier",
+        "evidence": [
+          "IFCSPACE:#554",
+          "IFC GlobalId:29PUZarBH75xXf4BQuTs6L",
+          "IFC room role code:PIER"
+        ]
+      },
+      "functional_category": "passenger_circulation",
+      "level_id": "L_37",
+      "access_zone": "airside_departure",
+      "geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTs6L",
+      "gross_area_m2": 370.24,
+      "measurements": {
+        "gross_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.GrossFloorArea; IFC SI area unit square metre"
+        },
+        "net_floor_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.NetFloorArea (recorded in extraction report; not necessarily usable capacity area)"
+        }
+      }
+    },
+    {
+      "space_id": "S_GATE",
+      "original_name": "Boarding Gate",
+      "classification": {
+        "canonical_space_type": "boarding_gate",
+        "status": "PROPOSED",
+        "method": "exact_alias",
+        "matched_alias": "Boarding Gate",
+        "evidence": [
+          "IFCSPACE:#599",
+          "IFC GlobalId:29PUZarBH75xXf4BQuTs6T",
+          "IFC room role code:GATE"
+        ]
+      },
+      "functional_category": "passenger_processing",
+      "level_id": "L_37",
+      "access_zone": "airside_departure",
+      "geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTs6T",
+      "gross_area_m2": 391.04,
+      "measurements": {
+        "gross_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.GrossFloorArea; IFC SI area unit square metre"
+        },
+        "net_floor_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.NetFloorArea (recorded in extraction report; not necessarily usable capacity area)"
+        }
+      }
+    },
+    {
+      "space_id": "S_WC",
+      "original_name": "Passenger Toilets",
+      "classification": {
+        "canonical_space_type": "toilet",
+        "status": "PROPOSED",
+        "method": "exact_alias",
+        "matched_alias": "Passenger Toilets",
+        "evidence": [
+          "IFCSPACE:#464",
+          "IFC GlobalId:29PUZarBH75xXf4BQuTs61",
+          "IFC room role code:WC"
+        ]
+      },
+      "functional_category": "passenger_amenity",
+      "level_id": "L_37",
+      "access_zone": "landside_public",
+      "geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTs61",
+      "gross_area_m2": 279.04,
+      "measurements": {
+        "gross_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.GrossFloorArea; IFC SI area unit square metre"
+        },
+        "net_floor_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.NetFloorArea (recorded in extraction report; not necessarily usable capacity area)"
+        }
+      }
+    },
+    {
+      "space_id": "S_CAFE",
+      "original_name": "Cafe",
+      "classification": {
+        "canonical_space_type": "food_beverage",
+        "status": "PROPOSED",
+        "method": "exact_alias",
+        "matched_alias": "Cafe",
+        "evidence": [
+          "IFCSPACE:#509",
+          "IFC GlobalId:29PUZarBH75xXf4BQuTs6B",
+          "IFC room role code:CAFE"
+        ]
+      },
+      "functional_category": "passenger_amenity",
+      "level_id": "L_37",
+      "access_zone": "airside_departure",
+      "geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTs6B",
+      "gross_area_m2": 344.44,
+      "measurements": {
+        "gross_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.GrossFloorArea; IFC SI area unit square metre"
+        },
+        "net_floor_area_m2": {
+          "status": "DOCUMENTED",
+          "source_id": "IFC_SOURCE",
+          "method": "IFC Qto_SpaceBaseQuantities.NetFloorArea (recorded in extraction report; not necessarily usable capacity area)"
+        }
+      }
+    }
+  ],
+  "navigation_nodes": [
+    {
+      "node_id": "N_ENT",
+      "node_type": "origin",
+      "space_id": "S_ENT",
+      "level_id": "L_37",
+      "geometry_status": "NOT_AVAILABLE",
+      "source_geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTsIS"
+    },
+    {
+      "node_id": "N_HALL",
+      "node_type": "waypoint",
+      "space_id": "S_HALL",
+      "level_id": "L_37",
+      "geometry_status": "NOT_AVAILABLE",
+      "source_geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTsIV"
+    },
+    {
+      "node_id": "N_CHECK",
+      "node_type": "waypoint",
+      "space_id": "S_CHECK",
+      "level_id": "L_37",
+      "geometry_status": "NOT_AVAILABLE",
+      "checkpoint_type": "checkin",
+      "source_geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTs6v"
+    },
+    {
+      "node_id": "N_PRESEC",
+      "node_type": "waypoint",
+      "space_id": "S_PRESEC",
+      "level_id": "L_37",
+      "geometry_status": "NOT_AVAILABLE",
+      "source_geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTsHY"
+    },
+    {
+      "node_id": "N_SEC",
+      "node_type": "waypoint",
+      "space_id": "S_SEC",
+      "level_id": "L_37",
+      "geometry_status": "NOT_AVAILABLE",
+      "checkpoint_type": "security",
+      "source_geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTsHb"
+    },
+    {
+      "node_id": "N_POSTSEC",
+      "node_type": "waypoint",
+      "space_id": "S_POSTSEC",
+      "level_id": "L_37",
+      "geometry_status": "NOT_AVAILABLE",
+      "source_geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTsHe"
+    },
+    {
+      "node_id": "N_PASS",
+      "node_type": "waypoint",
+      "space_id": "S_PASS",
+      "level_id": "L_37",
+      "geometry_status": "NOT_AVAILABLE",
+      "checkpoint_type": "exit_immigration",
+      "source_geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTsHh"
+    },
+    {
+      "node_id": "N_LOUNGE",
+      "node_type": "waypoint",
+      "space_id": "S_LOUNGE",
+      "level_id": "L_37",
+      "geometry_status": "NOT_AVAILABLE",
+      "source_geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTsHk"
+    },
+    {
+      "node_id": "N_PIER",
+      "node_type": "waypoint",
+      "space_id": "S_PIER",
+      "level_id": "L_37",
+      "geometry_status": "NOT_AVAILABLE",
+      "source_geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTs6L"
+    },
+    {
+      "node_id": "N_GATE",
+      "node_type": "destination",
+      "space_id": "S_GATE",
+      "level_id": "L_37",
+      "geometry_status": "NOT_AVAILABLE",
+      "checkpoint_type": "boarding",
+      "source_geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTs6T"
+    },
+    {
+      "node_id": "N_WC",
+      "node_type": "waypoint",
+      "space_id": "S_WC",
+      "level_id": "L_37",
+      "geometry_status": "NOT_AVAILABLE",
+      "source_geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTs61"
+    },
+    {
+      "node_id": "N_CAFE",
+      "node_type": "waypoint",
+      "space_id": "S_CAFE",
+      "level_id": "L_37",
+      "geometry_status": "NOT_AVAILABLE",
+      "source_geometry_ref": "IFCSPACE_GUID:29PUZarBH75xXf4BQuTs6B"
+    }
+  ],
+  "navigation_edges": [
+    {
+      "edge_id": "E_ENT_HALL",
+      "from_node": "N_ENT",
+      "to_node": "N_HALL",
+      "connection_type": "passage",
+      "movement_mode": "walking",
+      "direction": "forward_only",
+      "access_policy": {
+        "allowed_profiles": [],
+        "permission_status": "UNKNOWN"
+      },
+      "length_m": null,
+      "effective_width_m": null,
+      "measurements": {
+        "length_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "Legacy illustrative connection; no IFC verified walkable path length"
+        },
+        "effective_width_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "No verified clear width for this connection"
+        }
+      }
+    },
+    {
+      "edge_id": "E_HALL_PRESEC",
+      "from_node": "N_HALL",
+      "to_node": "N_PRESEC",
+      "connection_type": "passage",
+      "movement_mode": "walking",
+      "direction": "forward_only",
+      "access_policy": {
+        "allowed_profiles": [],
+        "permission_status": "UNKNOWN"
+      },
+      "length_m": null,
+      "effective_width_m": null,
+      "measurements": {
+        "length_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "Legacy illustrative connection; no IFC verified walkable path length"
+        },
+        "effective_width_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "No verified clear width for this connection"
+        }
+      }
+    },
+    {
+      "edge_id": "E_PRESEC_SEC",
+      "from_node": "N_PRESEC",
+      "to_node": "N_SEC",
+      "connection_type": "passage",
+      "movement_mode": "walking",
+      "direction": "forward_only",
+      "access_policy": {
+        "allowed_profiles": [],
+        "permission_status": "UNKNOWN"
+      },
+      "length_m": null,
+      "effective_width_m": null,
+      "measurements": {
+        "length_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "Legacy illustrative connection; no IFC verified walkable path length"
+        },
+        "effective_width_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "No verified clear width for this connection"
+        }
+      }
+    },
+    {
+      "edge_id": "E_SEC_POSTSEC",
+      "from_node": "N_SEC",
+      "to_node": "N_POSTSEC",
+      "connection_type": "passage",
+      "movement_mode": "walking",
+      "direction": "forward_only",
+      "access_policy": {
+        "allowed_profiles": [],
+        "permission_status": "UNKNOWN"
+      },
+      "length_m": null,
+      "effective_width_m": null,
+      "measurements": {
+        "length_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "Legacy illustrative connection; no IFC verified walkable path length"
+        },
+        "effective_width_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "No verified clear width for this connection"
+        }
+      }
+    },
+    {
+      "edge_id": "E_POSTSEC_PASS",
+      "from_node": "N_POSTSEC",
+      "to_node": "N_PASS",
+      "connection_type": "passage",
+      "movement_mode": "walking",
+      "direction": "forward_only",
+      "access_policy": {
+        "allowed_profiles": [],
+        "permission_status": "UNKNOWN"
+      },
+      "length_m": null,
+      "effective_width_m": null,
+      "measurements": {
+        "length_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "Legacy illustrative connection; no IFC verified walkable path length"
+        },
+        "effective_width_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "No verified clear width for this connection"
+        }
+      }
+    },
+    {
+      "edge_id": "E_PASS_PIER",
+      "from_node": "N_PASS",
+      "to_node": "N_PIER",
+      "connection_type": "passage",
+      "movement_mode": "walking",
+      "direction": "forward_only",
+      "access_policy": {
+        "allowed_profiles": [],
+        "permission_status": "UNKNOWN"
+      },
+      "length_m": null,
+      "effective_width_m": null,
+      "measurements": {
+        "length_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "Legacy illustrative connection; no IFC verified walkable path length"
+        },
+        "effective_width_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "No verified clear width for this connection"
+        }
+      }
+    },
+    {
+      "edge_id": "E_PIER_GATE",
+      "from_node": "N_PIER",
+      "to_node": "N_GATE",
+      "connection_type": "passage",
+      "movement_mode": "walking",
+      "direction": "forward_only",
+      "access_policy": {
+        "allowed_profiles": [],
+        "permission_status": "UNKNOWN"
+      },
+      "length_m": null,
+      "effective_width_m": null,
+      "measurements": {
+        "length_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "Legacy illustrative connection; no IFC verified walkable path length"
+        },
+        "effective_width_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "No verified clear width for this connection"
+        }
+      }
+    },
+    {
+      "edge_id": "E_HALL_CHECK",
+      "from_node": "N_HALL",
+      "to_node": "N_CHECK",
+      "connection_type": "passage",
+      "movement_mode": "walking",
+      "direction": "forward_only",
+      "access_policy": {
+        "allowed_profiles": [],
+        "permission_status": "UNKNOWN"
+      },
+      "length_m": null,
+      "effective_width_m": null,
+      "measurements": {
+        "length_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "Legacy illustrative connection; no IFC verified walkable path length"
+        },
+        "effective_width_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "No verified clear width for this connection"
+        }
+      }
+    },
+    {
+      "edge_id": "E_CHECK_HALL",
+      "from_node": "N_CHECK",
+      "to_node": "N_HALL",
+      "connection_type": "passage",
+      "movement_mode": "walking",
+      "direction": "forward_only",
+      "access_policy": {
+        "allowed_profiles": [],
+        "permission_status": "UNKNOWN"
+      },
+      "length_m": null,
+      "effective_width_m": null,
+      "measurements": {
+        "length_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "Legacy illustrative connection; no IFC verified walkable path length"
+        },
+        "effective_width_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "No verified clear width for this connection"
+        }
+      }
+    },
+    {
+      "edge_id": "E_PRESEC_WC",
+      "from_node": "N_PRESEC",
+      "to_node": "N_WC",
+      "connection_type": "passage",
+      "movement_mode": "walking",
+      "direction": "forward_only",
+      "access_policy": {
+        "allowed_profiles": [],
+        "permission_status": "UNKNOWN"
+      },
+      "length_m": null,
+      "effective_width_m": null,
+      "measurements": {
+        "length_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "Legacy illustrative connection; no IFC verified walkable path length"
+        },
+        "effective_width_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "No verified clear width for this connection"
+        }
+      }
+    },
+    {
+      "edge_id": "E_WC_PRESEC",
+      "from_node": "N_WC",
+      "to_node": "N_PRESEC",
+      "connection_type": "passage",
+      "movement_mode": "walking",
+      "direction": "forward_only",
+      "access_policy": {
+        "allowed_profiles": [],
+        "permission_status": "UNKNOWN"
+      },
+      "length_m": null,
+      "effective_width_m": null,
+      "measurements": {
+        "length_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "Legacy illustrative connection; no IFC verified walkable path length"
+        },
+        "effective_width_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "No verified clear width for this connection"
+        }
+      }
+    },
+    {
+      "edge_id": "E_POSTSEC_CAFE",
+      "from_node": "N_POSTSEC",
+      "to_node": "N_CAFE",
+      "connection_type": "passage",
+      "movement_mode": "walking",
+      "direction": "forward_only",
+      "access_policy": {
+        "allowed_profiles": [],
+        "permission_status": "UNKNOWN"
+      },
+      "length_m": null,
+      "effective_width_m": null,
+      "measurements": {
+        "length_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "Legacy illustrative connection; no IFC verified walkable path length"
+        },
+        "effective_width_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "No verified clear width for this connection"
+        }
+      }
+    },
+    {
+      "edge_id": "E_CAFE_POSTSEC",
+      "from_node": "N_CAFE",
+      "to_node": "N_POSTSEC",
+      "connection_type": "passage",
+      "movement_mode": "walking",
+      "direction": "forward_only",
+      "access_policy": {
+        "allowed_profiles": [],
+        "permission_status": "UNKNOWN"
+      },
+      "length_m": null,
+      "effective_width_m": null,
+      "measurements": {
+        "length_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "Legacy illustrative connection; no IFC verified walkable path length"
+        },
+        "effective_width_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "No verified clear width for this connection"
+        }
+      }
+    },
+    {
+      "edge_id": "E_PASS_LOUNGE",
+      "from_node": "N_PASS",
+      "to_node": "N_LOUNGE",
+      "connection_type": "passage",
+      "movement_mode": "walking",
+      "direction": "forward_only",
+      "access_policy": {
+        "allowed_profiles": [],
+        "permission_status": "UNKNOWN"
+      },
+      "length_m": null,
+      "effective_width_m": null,
+      "measurements": {
+        "length_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "Legacy illustrative connection; no IFC verified walkable path length"
+        },
+        "effective_width_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "No verified clear width for this connection"
+        }
+      }
+    },
+    {
+      "edge_id": "E_LOUNGE_PASS",
+      "from_node": "N_LOUNGE",
+      "to_node": "N_PASS",
+      "connection_type": "passage",
+      "movement_mode": "walking",
+      "direction": "forward_only",
+      "access_policy": {
+        "allowed_profiles": [],
+        "permission_status": "UNKNOWN"
+      },
+      "length_m": null,
+      "effective_width_m": null,
+      "measurements": {
+        "length_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "Legacy illustrative connection; no IFC verified walkable path length"
+        },
+        "effective_width_m": {
+          "status": "NOT_AVAILABLE",
+          "notes": "No verified clear width for this connection"
+        }
+      }
+    }
+  ],
+  "journey_scenarios": [
+    {
+      "scenario_id": "LEGACY_DEPARTURE",
+      "name": "Provisional departure Entrance to Gate",
+      "passenger_profile": "departing_international",
+      "origin_node": "N_ENT",
+      "destination_node": "N_GATE",
+      "required_process_sequence": [
+        "security",
+        "exit_immigration",
+        "boarding"
+      ],
+      "optional_space_types": [
+        "toilet",
+        "retail",
+        "food_beverage",
+        "boarding_lounge"
+      ],
+      "peak_demand_pax_per_hour": null,
+      "peak_interval_minutes": 15,
+      "notes": "Provisional departure scenario retained from prior migration. Required check-in and security/immigration sequence require operator confirmation. Legacy edges not verified IFC access paths."
+    }
+  ],
+  "visibility": {
+    "status": "NOT_VERIFIED",
+    "graph_ref": null,
+    "wayfinding_assumption": "ASSUMED_ADEQUATE",
+    "assumption_note": "Legacy report provisional assumption; sampled sightlines are not verified."
+  },
+  "sources": [
+    {
+      "source_id": "IFC_SOURCE",
+      "source_type": "ifc",
+      "reference": "departure_test(1).ifc",
+      "revision": "cb9bdbf0d082b2fab848fd80635045b93e63ce4154e43166b78a562055d13ee4"
+    },
+    {
+      "source_id": "LEGACY_POLICY",
+      "source_type": "assumption",
+      "reference": "Previous v0.7.1 provisional room-level navigation policy, not corroborated by IFC openings"
+    }
+  ]
+}

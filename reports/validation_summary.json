@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "candidate_schema_and_references": "PASS",
+    "space_semantics": "PASS"
+  },
+  "limitations": [
+    "Passing schema validation does not certify geometric connectivity or passenger permissions.",
+    "Library smoke test does not verify collision-free walking routes, distances, widths, or accessibility.",
+    "Original v0.7.1 navigation script is provisional and separately executable."
+  ]
+}

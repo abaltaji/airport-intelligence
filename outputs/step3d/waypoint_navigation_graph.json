@@ -1,0 +1,1153 @@
+{
+  "candidate_id": "departure_test",
+  "ifc_sha256": "cb9bdbf0d082b2fab848fd80635045b93e63ce4154e43166b78a562055d13ee4",
+  "graph_type": "PORTAL_AND_ROOM_INTERIOR_PROXY",
+  "evidence_status": "UNVERIFIED_WALKABLE_PATH",
+  "nodes": [
+    {
+      "node_id": "ANCHOR_S_ENT",
+      "kind": "SPACE_ANCHOR",
+      "space_id": "S_ENT",
+      "xy_m": [
+        -5.392,
+        0.691
+      ],
+      "evidence": "IFC_FOOTPRINT_CENTROID",
+      "origin": "EXTRACTED_POLYGON"
+    },
+    {
+      "node_id": "ANCHOR_S_HALL",
+      "kind": "SPACE_ANCHOR",
+      "space_id": "S_HALL",
+      "xy_m": [
+        12.708,
+        0.691
+      ],
+      "evidence": "IFC_FOOTPRINT_CENTROID",
+      "origin": "EXTRACTED_POLYGON"
+    },
+    {
+      "node_id": "ANCHOR_S_PRESEC",
+      "kind": "SPACE_ANCHOR",
+      "space_id": "S_PRESEC",
+      "xy_m": [
+        27.208,
+        0.691
+      ],
+      "evidence": "IFC_FOOTPRINT_CENTROID",
+      "origin": "EXTRACTED_POLYGON"
+    },
+    {
+      "node_id": "ANCHOR_S_SEC",
+      "kind": "SPACE_ANCHOR",
+      "space_id": "S_SEC",
+      "xy_m": [
+        40.708,
+        0.691
+      ],
+      "evidence": "IFC_FOOTPRINT_CENTROID",
+      "origin": "EXTRACTED_POLYGON"
+    },
+    {
+      "node_id": "ANCHOR_S_POSTSEC",
+      "kind": "SPACE_ANCHOR",
+      "space_id": "S_POSTSEC",
+      "xy_m": [
+        55.708,
+        0.691
+      ],
+      "evidence": "IFC_FOOTPRINT_CENTROID",
+      "origin": "EXTRACTED_POLYGON"
+    },
+    {
+      "node_id": "ANCHOR_S_PASS",
+      "kind": "SPACE_ANCHOR",
+      "space_id": "S_PASS",
+      "xy_m": [
+        72.708,
+        0.691
+      ],
+      "evidence": "IFC_FOOTPRINT_CENTROID",
+      "origin": "EXTRACTED_POLYGON"
+    },
+    {
+      "node_id": "ANCHOR_S_LOUNGE",
+      "kind": "SPACE_ANCHOR",
+      "space_id": "S_LOUNGE",
+      "xy_m": [
+        91.208,
+        0.691
+      ],
+      "evidence": "IFC_FOOTPRINT_CENTROID",
+      "origin": "EXTRACTED_POLYGON"
+    },
+    {
+      "node_id": "ANCHOR_S_CHECK",
+      "kind": "SPACE_ANCHOR",
+      "space_id": "S_CHECK",
+      "xy_m": [
+        12.708,
+        21.791
+      ],
+      "evidence": "IFC_FOOTPRINT_CENTROID",
+      "origin": "EXTRACTED_POLYGON"
+    },
+    {
+      "node_id": "ANCHOR_S_WC",
+      "kind": "SPACE_ANCHOR",
+      "space_id": "S_WC",
+      "xy_m": [
+        27.208,
+        21.791
+      ],
+      "evidence": "IFC_FOOTPRINT_CENTROID",
+      "origin": "EXTRACTED_POLYGON"
+    },
+    {
+      "node_id": "ANCHOR_S_CAFE",
+      "kind": "SPACE_ANCHOR",
+      "space_id": "S_CAFE",
+      "xy_m": [
+        55.708,
+        21.791
+      ],
+      "evidence": "IFC_FOOTPRINT_CENTROID",
+      "origin": "EXTRACTED_POLYGON"
+    },
+    {
+      "node_id": "ANCHOR_S_PIER",
+      "kind": "SPACE_ANCHOR",
+      "space_id": "S_PIER",
+      "xy_m": [
+        72.708,
+        -19.909
+      ],
+      "evidence": "IFC_FOOTPRINT_CENTROID",
+      "origin": "EXTRACTED_POLYGON"
+    },
+    {
+      "node_id": "ANCHOR_S_GATE",
+      "kind": "SPACE_ANCHOR",
+      "space_id": "S_GATE",
+      "xy_m": [
+        91.208,
+        -19.909
+      ],
+      "evidence": "IFC_FOOTPRINT_CENTROID",
+      "origin": "EXTRACTED_POLYGON"
+    },
+    {
+      "node_id": "DOOR_1661_S_ENT",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1661,
+      "space_id": "S_ENT",
+      "xy_m": [
+        4.608,
+        1.791
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        4.608,
+        1.791
+      ]
+    },
+    {
+      "node_id": "DOOR_1661_S_HALL",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1661,
+      "space_id": "S_HALL",
+      "xy_m": [
+        4.808,
+        1.791
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        4.608,
+        1.791
+      ]
+    },
+    {
+      "node_id": "DOOR_1736_S_HALL",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1736,
+      "space_id": "S_HALL",
+      "xy_m": [
+        11.508,
+        10.691
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        11.508,
+        10.691
+      ]
+    },
+    {
+      "node_id": "DOOR_1736_S_CHECK",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1736,
+      "space_id": "S_CHECK",
+      "xy_m": [
+        11.508,
+        10.891
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        11.508,
+        10.691
+      ]
+    },
+    {
+      "node_id": "DOOR_1773_S_HALL",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1773,
+      "space_id": "S_HALL",
+      "xy_m": [
+        20.608,
+        2.241
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        20.608,
+        2.241
+      ]
+    },
+    {
+      "node_id": "DOOR_1773_S_PRESEC",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1773,
+      "space_id": "S_PRESEC",
+      "xy_m": [
+        20.808,
+        2.241
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        20.608,
+        2.241
+      ]
+    },
+    {
+      "node_id": "DOOR_1810_S_PRESEC",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1810,
+      "space_id": "S_PRESEC",
+      "xy_m": [
+        25.808,
+        10.691
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        25.808,
+        10.691
+      ]
+    },
+    {
+      "node_id": "DOOR_1810_S_WC",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1810,
+      "space_id": "S_WC",
+      "xy_m": [
+        25.808,
+        10.891
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        25.808,
+        10.691
+      ]
+    },
+    {
+      "node_id": "DOOR_1846_S_PRESEC",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1846,
+      "space_id": "S_PRESEC",
+      "xy_m": [
+        33.608,
+        0.791
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        33.608,
+        0.791
+      ]
+    },
+    {
+      "node_id": "DOOR_1846_S_SEC",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1846,
+      "space_id": "S_SEC",
+      "xy_m": [
+        33.808,
+        0.791
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        33.608,
+        0.791
+      ]
+    },
+    {
+      "node_id": "DOOR_1883_S_SEC",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1883,
+      "space_id": "S_SEC",
+      "xy_m": [
+        47.608,
+        -0.209
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        47.608,
+        -0.209
+      ]
+    },
+    {
+      "node_id": "DOOR_1883_S_POSTSEC",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1883,
+      "space_id": "S_POSTSEC",
+      "xy_m": [
+        47.808,
+        -0.209
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        47.608,
+        -0.209
+      ]
+    },
+    {
+      "node_id": "DOOR_1920_S_POSTSEC",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1920,
+      "space_id": "S_POSTSEC",
+      "xy_m": [
+        53.708,
+        10.691
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        53.708,
+        10.691
+      ]
+    },
+    {
+      "node_id": "DOOR_1920_S_CAFE",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1920,
+      "space_id": "S_CAFE",
+      "xy_m": [
+        53.708,
+        10.891
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        53.708,
+        10.691
+      ]
+    },
+    {
+      "node_id": "DOOR_1956_S_POSTSEC",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1956,
+      "space_id": "S_POSTSEC",
+      "xy_m": [
+        63.608,
+        -0.209
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        63.608,
+        -0.209
+      ]
+    },
+    {
+      "node_id": "DOOR_1956_S_PASS",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1956,
+      "space_id": "S_PASS",
+      "xy_m": [
+        63.808,
+        -0.209
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        63.608,
+        -0.209
+      ]
+    },
+    {
+      "node_id": "DOOR_1993_S_PASS",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1993,
+      "space_id": "S_PASS",
+      "xy_m": [
+        81.608,
+        -1.309
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        81.608,
+        -1.309
+      ]
+    },
+    {
+      "node_id": "DOOR_1993_S_LOUNGE",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 1993,
+      "space_id": "S_LOUNGE",
+      "xy_m": [
+        81.808,
+        -1.309
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        81.608,
+        -1.309
+      ]
+    },
+    {
+      "node_id": "DOOR_2030_S_PASS",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 2030,
+      "space_id": "S_PASS",
+      "xy_m": [
+        75.758,
+        -9.309
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        75.758,
+        -9.309
+      ]
+    },
+    {
+      "node_id": "DOOR_2030_S_PIER",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 2030,
+      "space_id": "S_PIER",
+      "xy_m": [
+        75.758,
+        -9.509
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        75.758,
+        -9.309
+      ]
+    },
+    {
+      "node_id": "DOOR_2067_S_PIER",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 2067,
+      "space_id": "S_PIER",
+      "xy_m": [
+        81.608,
+        -19.209
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        81.608,
+        -19.209
+      ]
+    },
+    {
+      "node_id": "DOOR_2067_S_GATE",
+      "kind": "DOOR_SIDE",
+      "door_ifc_id": 2067,
+      "space_id": "S_GATE",
+      "xy_m": [
+        81.808,
+        -19.209
+      ],
+      "evidence": "PROJECTED_TO_IFC_FOOTPRINT_BOUNDARY",
+      "origin_xy_m": [
+        81.608,
+        -19.209
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "CROSS_1661",
+      "source": "DOOR_1661_S_ENT",
+      "target": "DOOR_1661_S_HALL",
+      "length_m": 0.2,
+      "kind": "DOOR_CROSSING_PROXY",
+      "door_ifc_id": 1661,
+      "nominal_ifc_door_width_m": 3.1,
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "CROSS_1736",
+      "source": "DOOR_1736_S_HALL",
+      "target": "DOOR_1736_S_CHECK",
+      "length_m": 0.2,
+      "kind": "DOOR_CROSSING_PROXY",
+      "door_ifc_id": 1736,
+      "nominal_ifc_door_width_m": 3.1,
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "CROSS_1773",
+      "source": "DOOR_1773_S_HALL",
+      "target": "DOOR_1773_S_PRESEC",
+      "length_m": 0.2,
+      "kind": "DOOR_CROSSING_PROXY",
+      "door_ifc_id": 1773,
+      "nominal_ifc_door_width_m": 3.1,
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "CROSS_1810",
+      "source": "DOOR_1810_S_PRESEC",
+      "target": "DOOR_1810_S_WC",
+      "length_m": 0.2,
+      "kind": "DOOR_CROSSING_PROXY",
+      "door_ifc_id": 1810,
+      "nominal_ifc_door_width_m": 3.1,
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "CROSS_1846",
+      "source": "DOOR_1846_S_PRESEC",
+      "target": "DOOR_1846_S_SEC",
+      "length_m": 0.2,
+      "kind": "DOOR_CROSSING_PROXY",
+      "door_ifc_id": 1846,
+      "nominal_ifc_door_width_m": 3.1,
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "CROSS_1883",
+      "source": "DOOR_1883_S_SEC",
+      "target": "DOOR_1883_S_POSTSEC",
+      "length_m": 0.2,
+      "kind": "DOOR_CROSSING_PROXY",
+      "door_ifc_id": 1883,
+      "nominal_ifc_door_width_m": 3.1,
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "CROSS_1920",
+      "source": "DOOR_1920_S_POSTSEC",
+      "target": "DOOR_1920_S_CAFE",
+      "length_m": 0.2,
+      "kind": "DOOR_CROSSING_PROXY",
+      "door_ifc_id": 1920,
+      "nominal_ifc_door_width_m": 3.1,
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "CROSS_1956",
+      "source": "DOOR_1956_S_POSTSEC",
+      "target": "DOOR_1956_S_PASS",
+      "length_m": 0.2,
+      "kind": "DOOR_CROSSING_PROXY",
+      "door_ifc_id": 1956,
+      "nominal_ifc_door_width_m": 3.1,
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "CROSS_1993",
+      "source": "DOOR_1993_S_PASS",
+      "target": "DOOR_1993_S_LOUNGE",
+      "length_m": 0.2,
+      "kind": "DOOR_CROSSING_PROXY",
+      "door_ifc_id": 1993,
+      "nominal_ifc_door_width_m": 3.1,
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "CROSS_2030",
+      "source": "DOOR_2030_S_PASS",
+      "target": "DOOR_2030_S_PIER",
+      "length_m": 0.2,
+      "kind": "DOOR_CROSSING_PROXY",
+      "door_ifc_id": 2030,
+      "nominal_ifc_door_width_m": 3.1,
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "CROSS_2067",
+      "source": "DOOR_2067_S_PIER",
+      "target": "DOOR_2067_S_GATE",
+      "length_m": 0.2,
+      "kind": "DOOR_CROSSING_PROXY",
+      "door_ifc_id": 2067,
+      "nominal_ifc_door_width_m": 3.1,
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_ENT_ANCHOR_S_ENT_DOOR_1661_S_ENT",
+      "source": "ANCHOR_S_ENT",
+      "target": "DOOR_1661_S_ENT",
+      "length_m": 10.06,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_ENT",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_HALL_ANCHOR_S_HALL_DOOR_1661_S_HALL",
+      "source": "ANCHOR_S_HALL",
+      "target": "DOOR_1661_S_HALL",
+      "length_m": 7.976,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_HALL",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_HALL_ANCHOR_S_HALL_DOOR_1736_S_HALL",
+      "source": "ANCHOR_S_HALL",
+      "target": "DOOR_1736_S_HALL",
+      "length_m": 10.072,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_HALL",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_HALL_ANCHOR_S_HALL_DOOR_1773_S_HALL",
+      "source": "ANCHOR_S_HALL",
+      "target": "DOOR_1773_S_HALL",
+      "length_m": 8.051,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_HALL",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_HALL_DOOR_1661_S_HALL_DOOR_1736_S_HALL",
+      "source": "DOOR_1661_S_HALL",
+      "target": "DOOR_1736_S_HALL",
+      "length_m": 11.14,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_HALL",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_HALL_DOOR_1661_S_HALL_DOOR_1773_S_HALL",
+      "source": "DOOR_1661_S_HALL",
+      "target": "DOOR_1773_S_HALL",
+      "length_m": 15.806,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_HALL",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_HALL_DOOR_1736_S_HALL_DOOR_1773_S_HALL",
+      "source": "DOOR_1736_S_HALL",
+      "target": "DOOR_1773_S_HALL",
+      "length_m": 12.418,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_HALL",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_PRESEC_ANCHOR_S_PRESEC_DOOR_1773_S_PRESEC",
+      "source": "ANCHOR_S_PRESEC",
+      "target": "DOOR_1773_S_PRESEC",
+      "length_m": 6.585,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_PRESEC",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_PRESEC_ANCHOR_S_PRESEC_DOOR_1810_S_PRESEC",
+      "source": "ANCHOR_S_PRESEC",
+      "target": "DOOR_1810_S_PRESEC",
+      "length_m": 10.098,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_PRESEC",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_PRESEC_ANCHOR_S_PRESEC_DOOR_1846_S_PRESEC",
+      "source": "ANCHOR_S_PRESEC",
+      "target": "DOOR_1846_S_PRESEC",
+      "length_m": 6.401,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_PRESEC",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_PRESEC_DOOR_1773_S_PRESEC_DOOR_1810_S_PRESEC",
+      "source": "DOOR_1773_S_PRESEC",
+      "target": "DOOR_1810_S_PRESEC",
+      "length_m": 9.818,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_PRESEC",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_PRESEC_DOOR_1773_S_PRESEC_DOOR_1846_S_PRESEC",
+      "source": "DOOR_1773_S_PRESEC",
+      "target": "DOOR_1846_S_PRESEC",
+      "length_m": 12.882,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_PRESEC",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_PRESEC_DOOR_1810_S_PRESEC_DOOR_1846_S_PRESEC",
+      "source": "DOOR_1810_S_PRESEC",
+      "target": "DOOR_1846_S_PRESEC",
+      "length_m": 12.604,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_PRESEC",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_SEC_ANCHOR_S_SEC_DOOR_1846_S_SEC",
+      "source": "ANCHOR_S_SEC",
+      "target": "DOOR_1846_S_SEC",
+      "length_m": 6.901,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_SEC",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_SEC_ANCHOR_S_SEC_DOOR_1883_S_SEC",
+      "source": "ANCHOR_S_SEC",
+      "target": "DOOR_1883_S_SEC",
+      "length_m": 6.958,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_SEC",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_SEC_DOOR_1846_S_SEC_DOOR_1883_S_SEC",
+      "source": "DOOR_1846_S_SEC",
+      "target": "DOOR_1883_S_SEC",
+      "length_m": 13.836,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_SEC",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_POSTSEC_ANCHOR_S_POSTSEC_DOOR_1883_S_POSTSEC",
+      "source": "ANCHOR_S_POSTSEC",
+      "target": "DOOR_1883_S_POSTSEC",
+      "length_m": 7.951,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_POSTSEC",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_POSTSEC_ANCHOR_S_POSTSEC_DOOR_1920_S_POSTSEC",
+      "source": "ANCHOR_S_POSTSEC",
+      "target": "DOOR_1920_S_POSTSEC",
+      "length_m": 10.198,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_POSTSEC",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_POSTSEC_ANCHOR_S_POSTSEC_DOOR_1956_S_POSTSEC",
+      "source": "ANCHOR_S_POSTSEC",
+      "target": "DOOR_1956_S_POSTSEC",
+      "length_m": 7.951,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_POSTSEC",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_POSTSEC_DOOR_1883_S_POSTSEC_DOOR_1920_S_POSTSEC",
+      "source": "DOOR_1883_S_POSTSEC",
+      "target": "DOOR_1920_S_POSTSEC",
+      "length_m": 12.394,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_POSTSEC",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_POSTSEC_DOOR_1883_S_POSTSEC_DOOR_1956_S_POSTSEC",
+      "source": "DOOR_1883_S_POSTSEC",
+      "target": "DOOR_1956_S_POSTSEC",
+      "length_m": 15.8,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_POSTSEC",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_POSTSEC_DOOR_1920_S_POSTSEC_DOOR_1956_S_POSTSEC",
+      "source": "DOOR_1920_S_POSTSEC",
+      "target": "DOOR_1956_S_POSTSEC",
+      "length_m": 14.725,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_POSTSEC",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_PASS_ANCHOR_S_PASS_DOOR_1956_S_PASS",
+      "source": "ANCHOR_S_PASS",
+      "target": "DOOR_1956_S_PASS",
+      "length_m": 8.945,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_PASS",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_PASS_ANCHOR_S_PASS_DOOR_1993_S_PASS",
+      "source": "ANCHOR_S_PASS",
+      "target": "DOOR_1993_S_PASS",
+      "length_m": 9.122,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_PASS",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_PASS_ANCHOR_S_PASS_DOOR_2030_S_PASS",
+      "source": "ANCHOR_S_PASS",
+      "target": "DOOR_2030_S_PASS",
+      "length_m": 10.455,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_PASS",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_PASS_DOOR_1956_S_PASS_DOOR_1993_S_PASS",
+      "source": "DOOR_1956_S_PASS",
+      "target": "DOOR_1993_S_PASS",
+      "length_m": 17.834,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_PASS",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_PASS_DOOR_1956_S_PASS_DOOR_2030_S_PASS",
+      "source": "DOOR_1956_S_PASS",
+      "target": "DOOR_2030_S_PASS",
+      "length_m": 15.02,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_PASS",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_PASS_DOOR_1993_S_PASS_DOOR_2030_S_PASS",
+      "source": "DOOR_1993_S_PASS",
+      "target": "DOOR_2030_S_PASS",
+      "length_m": 9.911,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_PASS",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_LOUNGE_ANCHOR_S_LOUNGE_DOOR_1993_S_LOUNGE",
+      "source": "ANCHOR_S_LOUNGE",
+      "target": "DOOR_1993_S_LOUNGE",
+      "length_m": 9.61,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_LOUNGE",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_CHECK_ANCHOR_S_CHECK_DOOR_1736_S_CHECK",
+      "source": "ANCHOR_S_CHECK",
+      "target": "DOOR_1736_S_CHECK",
+      "length_m": 10.966,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_CHECK",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_WC_ANCHOR_S_WC_DOOR_1810_S_WC",
+      "source": "ANCHOR_S_WC",
+      "target": "DOOR_1810_S_WC",
+      "length_m": 10.99,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_WC",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_CAFE_ANCHOR_S_CAFE_DOOR_1920_S_CAFE",
+      "source": "ANCHOR_S_CAFE",
+      "target": "DOOR_1920_S_CAFE",
+      "length_m": 11.082,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_CAFE",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_PIER_ANCHOR_S_PIER_DOOR_2030_S_PIER",
+      "source": "ANCHOR_S_PIER",
+      "target": "DOOR_2030_S_PIER",
+      "length_m": 10.838,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_PIER",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_PIER_ANCHOR_S_PIER_DOOR_2067_S_PIER",
+      "source": "ANCHOR_S_PIER",
+      "target": "DOOR_2067_S_PIER",
+      "length_m": 8.927,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_PIER",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_PIER_DOOR_2030_S_PIER_DOOR_2067_S_PIER",
+      "source": "DOOR_2030_S_PIER",
+      "target": "DOOR_2067_S_PIER",
+      "length_m": 11.328,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_PIER",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    },
+    {
+      "edge_id": "ROOM_S_GATE_ANCHOR_S_GATE_DOOR_2067_S_GATE",
+      "source": "ANCHOR_S_GATE",
+      "target": "DOOR_2067_S_GATE",
+      "length_m": 9.426,
+      "kind": "ROOM_INTERIOR_STRAIGHT_LINE_PROXY",
+      "space_id": "S_GATE",
+      "effective_width_m": null,
+      "permissions": "NOT_VERIFIED",
+      "traversability": "NOT_VERIFIED",
+      "distance_status": "GEOMETRIC_PROXY_NOT_WALKABLE_VERIFIED",
+      "score_eligible": false,
+      "bidirectional_assumption": true
+    }
+  ],
+  "measurement_units": {
+    "length": "m",
+    "area": "m2"
+  },
+  "limitations": [
+    "Space footprints are hash-matched IFC geometry but simplified rectangular bounds",
+    "No interior walls, furniture, queue barriers or clearance envelope modeled",
+    "Door origin is not proven to be a true passable doorway center",
+    "Bidirectional passage assumed for proxy routing, permission unknown",
+    "IFC nominal door width must not be interpreted as effective clear width",
+    "Room centroids are arbitrary evaluation anchors, not passenger positions"
+  ]
+}

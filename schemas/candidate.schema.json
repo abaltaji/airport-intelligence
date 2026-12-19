@@ -1,0 +1,898 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:airport-intelligence:candidate:1.0",
+  "title": "Airport Intelligence Phase 1 \u2014 Candidate Data Contract v1.0",
+  "description": "Format contract for all candidate spatial and passenger circulation data. This schema alone does not establish measured accuracy, accessibility compliance, operational safety, or benchmark scores.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "candidate_id",
+    "units",
+    "benchmark_set_id",
+    "levels",
+    "spaces",
+    "navigation_nodes",
+    "navigation_edges",
+    "journey_scenarios",
+    "visibility",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "candidate_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_.:-]*$"
+    },
+    "candidate_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "model_revision": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "units": {
+      "type": "object",
+      "properties": {
+        "length": {
+          "const": "m"
+        },
+        "area": {
+          "const": "m2"
+        },
+        "time": {
+          "const": "s"
+        },
+        "coordinate_reference": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "length",
+        "area",
+        "time",
+        "coordinate_reference"
+      ],
+      "additionalProperties": false
+    },
+    "benchmark_set_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "levels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "level_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_.:-]*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "elevation_m": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "level_id",
+          "name"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "spaces": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/space"
+      },
+      "minItems": 1
+    },
+    "navigation_nodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/navigationNode"
+      },
+      "minItems": 1
+    },
+    "navigation_edges": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/navigationEdge"
+      },
+      "minItems": 0
+    },
+    "journey_scenarios": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/journeyScenario"
+      },
+      "minItems": 1
+    },
+    "visibility": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "VERIFIED",
+            "PARTIAL",
+            "NOT_VERIFIED"
+          ]
+        },
+        "graph_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "wayfinding_assumption": {
+          "enum": [
+            "NONE",
+            "ASSUMED_ADEQUATE",
+            "OTHER_DECLARED"
+          ]
+        },
+        "assumption_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "status",
+        "graph_ref",
+        "wayfinding_assumption"
+      ],
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      },
+      "minItems": 0
+    }
+  },
+  "$defs": {
+    "measurementEvidence": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "MEASURED",
+            "DOCUMENTED",
+            "ESTIMATED",
+            "ASSUMED",
+            "NOT_AVAILABLE",
+            "EXAMPLE_ONLY"
+          ]
+        },
+        "source_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "method": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "status"
+      ],
+      "additionalProperties": false
+    },
+    "space": {
+      "type": "object",
+      "properties": {
+        "space_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.:-]*$"
+        },
+        "original_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "classification": {
+          "type": "object",
+          "properties": {
+            "canonical_space_type": {
+              "enum": [
+                "entrance",
+                "checkin_hall",
+                "checkin_counter",
+                "bag_drop",
+                "security_screening",
+                "immigration",
+                "customs",
+                "departure_concourse",
+                "arrival_concourse",
+                "passenger_corridor",
+                "boarding_gate",
+                "boarding_lounge",
+                "transfer_desk",
+                "baggage_claim",
+                "retail",
+                "food_beverage",
+                "toilet",
+                "prayer_room",
+                "passenger_amenity",
+                "lift_lobby",
+                "stairwell",
+                "apm_station",
+                "shuttle_stop",
+                "staff_office",
+                "mechanical_room",
+                "baggage_handling",
+                "service_area",
+                "other",
+                "unknown"
+              ]
+            },
+            "status": {
+              "enum": [
+                "CONFIRMED",
+                "PROPOSED",
+                "NEEDS_REVIEW",
+                "UNKNOWN"
+              ]
+            },
+            "method": {
+              "enum": [
+                "bim_classification",
+                "exact_alias",
+                "semantic_context",
+                "manual",
+                "unknown"
+              ]
+            },
+            "confidence": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 1
+            },
+            "matched_alias": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "canonical_space_type",
+            "status",
+            "method"
+          ],
+          "additionalProperties": false
+        },
+        "functional_category": {
+          "enum": [
+            "passenger_processing",
+            "passenger_circulation",
+            "passenger_amenity",
+            "transport",
+            "staff",
+            "technical",
+            "service",
+            "other",
+            "unknown"
+          ]
+        },
+        "level_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.:-]*$"
+        },
+        "access_zone": {
+          "enum": [
+            "landside_public",
+            "airside_departure",
+            "airside_arrival",
+            "controlled",
+            "staff_restricted",
+            "technical_restricted",
+            "service_restricted",
+            "mixed",
+            "unknown"
+          ]
+        },
+        "gross_area_m2": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "usable_area_m2": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "seating_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "geometry_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "processing_resources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "resource_type": {
+                "enum": [
+                  "checkin_counter",
+                  "bag_drop_counter",
+                  "security_lane",
+                  "immigration_counter",
+                  "egate",
+                  "boarding_desk",
+                  "other"
+                ]
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "resource_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "resource_type",
+              "count"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "measurements": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/measurementEvidence"
+          },
+          "propertyNames": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "space_id",
+        "original_name",
+        "classification",
+        "functional_category",
+        "level_id",
+        "access_zone"
+      ],
+      "additionalProperties": false
+    },
+    "navigationNode": {
+      "type": "object",
+      "properties": {
+        "node_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.:-]*$"
+        },
+        "node_type": {
+          "enum": [
+            "waypoint",
+            "junction",
+            "door",
+            "checkpoint_entry",
+            "checkpoint_exit",
+            "origin",
+            "destination",
+            "vertical_transfer",
+            "platform",
+            "boarding_point",
+            "alighting_point",
+            "external"
+          ]
+        },
+        "space_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "level_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.:-]*$"
+        },
+        "coordinates_m": {
+          "anyOf": [
+            {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "items": false,
+              "minItems": 3,
+              "maxItems": 3
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "checkpoint_type": {
+          "enum": [
+            "none",
+            "checkin",
+            "bag_drop",
+            "security",
+            "exit_immigration",
+            "entry_immigration",
+            "customs",
+            "boarding",
+            "transfer_screening"
+          ]
+        },
+        "geometry_status": {
+          "enum": [
+            "MEASURED",
+            "DOCUMENTED",
+            "ESTIMATED",
+            "ASSUMED",
+            "NOT_AVAILABLE",
+            "EXAMPLE_ONLY"
+          ]
+        },
+        "source_geometry_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "node_id",
+        "node_type",
+        "space_id",
+        "level_id",
+        "geometry_status"
+      ],
+      "additionalProperties": false
+    },
+    "navigationEdge": {
+      "type": "object",
+      "properties": {
+        "edge_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.:-]*$"
+        },
+        "from_node": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.:-]*$"
+        },
+        "to_node": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.:-]*$"
+        },
+        "connection_type": {
+          "enum": [
+            "corridor",
+            "door",
+            "opening",
+            "passage",
+            "stairs",
+            "ramp",
+            "escalator",
+            "elevator",
+            "moving_walkway",
+            "apm_ride",
+            "shuttle_ride",
+            "other"
+          ]
+        },
+        "movement_mode": {
+          "enum": [
+            "walking",
+            "moving_walkway",
+            "escalator",
+            "elevator",
+            "stairs",
+            "ramp",
+            "apm",
+            "shuttle"
+          ]
+        },
+        "direction": {
+          "enum": [
+            "forward_only",
+            "bidirectional"
+          ]
+        },
+        "access_policy": {
+          "type": "object",
+          "properties": {
+            "allowed_profiles": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "departing_domestic",
+                  "departing_international",
+                  "arriving_domestic",
+                  "arriving_international",
+                  "transferring_domestic",
+                  "transferring_international",
+                  "passenger_prm",
+                  "airport_staff",
+                  "service_staff",
+                  "emergency_responder"
+                ]
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            "explicitly_denied_profiles": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "departing_domestic",
+                  "departing_international",
+                  "arriving_domestic",
+                  "arriving_international",
+                  "transferring_domestic",
+                  "transferring_international",
+                  "passenger_prm",
+                  "airport_staff",
+                  "service_staff",
+                  "emergency_responder"
+                ]
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            "permission_status": {
+              "enum": [
+                "VERIFIED",
+                "DECLARED",
+                "UNKNOWN"
+              ]
+            }
+          },
+          "required": [
+            "allowed_profiles",
+            "permission_status"
+          ],
+          "additionalProperties": false
+        },
+        "length_m": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "effective_width_m": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "vertical_change_m": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "source_geometry_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "measurements": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/measurementEvidence"
+          },
+          "propertyNames": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "conveyance": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/conveyance"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "edge_id",
+        "from_node",
+        "to_node",
+        "connection_type",
+        "movement_mode",
+        "direction",
+        "access_policy",
+        "length_m",
+        "effective_width_m"
+      ],
+      "additionalProperties": false
+    },
+    "conveyance": {
+      "type": "object",
+      "properties": {
+        "service_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ride_time_s": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "expected_wait_s": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "headway_s": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "service_capacity_pax_per_hour": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "service_information_status": {
+          "enum": [
+            "VERIFIED",
+            "DECLARED",
+            "NOT_AVAILABLE"
+          ]
+        }
+      },
+      "required": [
+        "service_information_status"
+      ],
+      "additionalProperties": false
+    },
+    "journeyScenario": {
+      "type": "object",
+      "properties": {
+        "scenario_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.:-]*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "passenger_profile": {
+          "enum": [
+            "departing_domestic",
+            "departing_international",
+            "arriving_domestic",
+            "arriving_international",
+            "transferring_domestic",
+            "transferring_international",
+            "passenger_prm",
+            "airport_staff",
+            "service_staff",
+            "emergency_responder"
+          ]
+        },
+        "origin_node": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.:-]*$"
+        },
+        "destination_node": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.:-]*$"
+        },
+        "required_process_sequence": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "checkin",
+              "bag_drop",
+              "security",
+              "exit_immigration",
+              "entry_immigration",
+              "customs",
+              "boarding",
+              "transfer_screening"
+            ]
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "optional_space_types": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "entrance",
+              "checkin_hall",
+              "checkin_counter",
+              "bag_drop",
+              "security_screening",
+              "immigration",
+              "customs",
+              "departure_concourse",
+              "arrival_concourse",
+              "passenger_corridor",
+              "boarding_gate",
+              "boarding_lounge",
+              "transfer_desk",
+              "baggage_claim",
+              "retail",
+              "food_beverage",
+              "toilet",
+              "prayer_room",
+              "passenger_amenity",
+              "lift_lobby",
+              "stairwell",
+              "apm_station",
+              "shuttle_stop",
+              "staff_office",
+              "mechanical_room",
+              "baggage_handling",
+              "service_area",
+              "other",
+              "unknown"
+            ]
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "peak_demand_pax_per_hour": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "peak_interval_minutes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "walking_speed_profile_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scoring_profile_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "scenario_id",
+        "name",
+        "passenger_profile",
+        "origin_node",
+        "destination_node",
+        "required_process_sequence"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.:-]*$"
+        },
+        "source_type": {
+          "enum": [
+            "ifc",
+            "revit",
+            "cad",
+            "survey",
+            "operator_data",
+            "project_brief",
+            "manual_entry",
+            "assumption",
+            "other"
+          ]
+        },
+        "reference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "source_id",
+        "source_type",
+        "reference"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "scenario_id": "REFERENCE_DESIGN_01",
+  "demand_pax_h": 600,
+  "walking_speed_mps": 1.1,
+  "target_time_min": 7,
+  "derived_distance_m": 462,
+  "los": "Optimum",
+  "gate_distribution": "equal",
+  "usable_area_factor": 0.75,
+  "seated_fraction": 0.7,
+  "passenger_shares": {
+    "checkin": 1.0
+  },
+  "dwell_minutes": {
+    "hall": 10,
+    "checkin": 10,
+    "security": 10,
+    "passport": 5,
+    "holdroom": 45
+  },
+  "evidence": "Standard design scenario. 600 pax/h, 1.1 m/s, 7 minutes, equal gate distribution approved. Passenger mix, dwell and area factors are research defaults; editable in configuration. Active departure sequence requires check-in for all reference passengers; kiosk and bag drop are outside the evaluation scope.",
+  "international_share": 1
+}

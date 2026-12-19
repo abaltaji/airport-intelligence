@@ -1,0 +1,1340 @@
+{
+  "file": "departure_test(1).ifc",
+  "sha256": "cb9bdbf0d082b2fab848fd80635045b93e63ce4154e43166b78a562055d13ee4",
+  "method": "IFC4 placement and SweptSolid 2D footprint extraction (independent conservative geometric diagnostics)",
+  "units": "m",
+  "spaces": [
+    {
+      "entity_id": 74,
+      "space_id": "S_ENT",
+      "name": "Entrance",
+      "ifc_guid": "29PUZarBH75xXf4BQuTsIS",
+      "footprint_status": "EXTRACTED_FROM_IFC_SWEPT_SOLID",
+      "footprint_area_m2": 400.0,
+      "bounds_m": [
+        -15.392,
+        -9.309,
+        4.608,
+        10.691
+      ],
+      "centroid_m": [
+        -5.392,
+        0.691
+      ]
+    },
+    {
+      "entity_id": 145,
+      "space_id": "S_HALL",
+      "name": "Departure Hall",
+      "ifc_guid": "29PUZarBH75xXf4BQuTsIV",
+      "footprint_status": "EXTRACTED_FROM_IFC_SWEPT_SOLID",
+      "footprint_area_m2": 316.0,
+      "bounds_m": [
+        4.808,
+        -9.309,
+        20.608,
+        10.691
+      ],
+      "centroid_m": [
+        12.708,
+        0.691
+      ]
+    },
+    {
+      "entity_id": 190,
+      "space_id": "S_PRESEC",
+      "name": "Pre-Security Circulation",
+      "ifc_guid": "29PUZarBH75xXf4BQuTsHY",
+      "footprint_status": "EXTRACTED_FROM_IFC_SWEPT_SOLID",
+      "footprint_area_m2": 256.0,
+      "bounds_m": [
+        20.808,
+        -9.309,
+        33.608,
+        10.691
+      ],
+      "centroid_m": [
+        27.208,
+        0.691
+      ]
+    },
+    {
+      "entity_id": 235,
+      "space_id": "S_SEC",
+      "name": "Security Screening",
+      "ifc_guid": "29PUZarBH75xXf4BQuTsHb",
+      "footprint_status": "EXTRACTED_FROM_IFC_SWEPT_SOLID",
+      "footprint_area_m2": 276.0,
+      "bounds_m": [
+        33.808,
+        -9.309,
+        47.608,
+        10.691
+      ],
+      "centroid_m": [
+        40.708,
+        0.691
+      ]
+    },
+    {
+      "entity_id": 280,
+      "space_id": "S_POSTSEC",
+      "name": "Post-Security Circulation",
+      "ifc_guid": "29PUZarBH75xXf4BQuTsHe",
+      "footprint_status": "EXTRACTED_FROM_IFC_SWEPT_SOLID",
+      "footprint_area_m2": 316.0,
+      "bounds_m": [
+        47.808,
+        -9.309,
+        63.608,
+        10.691
+      ],
+      "centroid_m": [
+        55.708,
+        0.691
+      ]
+    },
+    {
+      "entity_id": 325,
+      "space_id": "S_PASS",
+      "name": "Passport Control",
+      "ifc_guid": "29PUZarBH75xXf4BQuTsHh",
+      "footprint_status": "EXTRACTED_FROM_IFC_SWEPT_SOLID",
+      "footprint_area_m2": 356.0,
+      "bounds_m": [
+        63.808,
+        -9.309,
+        81.608,
+        10.691
+      ],
+      "centroid_m": [
+        72.708,
+        0.691
+      ]
+    },
+    {
+      "entity_id": 370,
+      "space_id": "S_LOUNGE",
+      "name": "Departure Lounge",
+      "ifc_guid": "29PUZarBH75xXf4BQuTsHk",
+      "footprint_status": "EXTRACTED_FROM_IFC_SWEPT_SOLID",
+      "footprint_area_m2": 376.0,
+      "bounds_m": [
+        81.808,
+        -9.309,
+        100.608,
+        10.691
+      ],
+      "centroid_m": [
+        91.208,
+        0.691
+      ]
+    },
+    {
+      "entity_id": 419,
+      "space_id": "S_CHECK",
+      "name": "Check-in",
+      "ifc_guid": "29PUZarBH75xXf4BQuTs6v",
+      "footprint_status": "EXTRACTED_FROM_IFC_SWEPT_SOLID",
+      "footprint_area_m2": 344.44,
+      "bounds_m": [
+        4.808,
+        10.891,
+        20.608,
+        32.691
+      ],
+      "centroid_m": [
+        12.708,
+        21.791
+      ]
+    },
+    {
+      "entity_id": 464,
+      "space_id": "S_WC",
+      "name": "Passenger Toilets",
+      "ifc_guid": "29PUZarBH75xXf4BQuTs61",
+      "footprint_status": "EXTRACTED_FROM_IFC_SWEPT_SOLID",
+      "footprint_area_m2": 279.04,
+      "bounds_m": [
+        20.808,
+        10.891,
+        33.608,
+        32.691
+      ],
+      "centroid_m": [
+        27.208,
+        21.791
+      ]
+    },
+    {
+      "entity_id": 509,
+      "space_id": "S_CAFE",
+      "name": "Cafe",
+      "ifc_guid": "29PUZarBH75xXf4BQuTs6B",
+      "footprint_status": "EXTRACTED_FROM_IFC_SWEPT_SOLID",
+      "footprint_area_m2": 344.44,
+      "bounds_m": [
+        47.808,
+        10.891,
+        63.608,
+        32.691
+      ],
+      "centroid_m": [
+        55.708,
+        21.791
+      ]
+    },
+    {
+      "entity_id": 554,
+      "space_id": "S_PIER",
+      "name": "Boarding Pier",
+      "ifc_guid": "29PUZarBH75xXf4BQuTs6L",
+      "footprint_status": "EXTRACTED_FROM_IFC_SWEPT_SOLID",
+      "footprint_area_m2": 370.24,
+      "bounds_m": [
+        63.808,
+        -30.309,
+        81.608,
+        -9.509
+      ],
+      "centroid_m": [
+        72.708,
+        -19.909
+      ]
+    },
+    {
+      "entity_id": 599,
+      "space_id": "S_GATE",
+      "name": "Boarding Gate",
+      "ifc_guid": "29PUZarBH75xXf4BQuTs6T",
+      "footprint_status": "EXTRACTED_FROM_IFC_SWEPT_SOLID",
+      "footprint_area_m2": 391.04,
+      "bounds_m": [
+        81.808,
+        -30.309,
+        100.608,
+        -9.509
+      ],
+      "centroid_m": [
+        91.208,
+        -19.909
+      ]
+    }
+  ],
+  "door_and_opening_positions": [
+    {
+      "entity_id": 896,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        4.708,
+        32.891,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "CHECK",
+          0.224,
+          false
+        ],
+        [
+          "WC",
+          16.101,
+          false
+        ],
+        [
+          "ENT",
+          22.2,
+          false
+        ],
+        [
+          "HALL",
+          22.2,
+          false
+        ],
+        [
+          "PRESEC",
+          27.424,
+          false
+        ]
+      ],
+      "host_wall": 886
+    },
+    {
+      "entity_id": 984,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        20.708,
+        32.691,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "CHECK",
+          0.1,
+          false
+        ],
+        [
+          "WC",
+          0.1,
+          false
+        ],
+        [
+          "HALL",
+          22.0,
+          false
+        ],
+        [
+          "PRESEC",
+          22.0,
+          false
+        ],
+        [
+          "SEC",
+          25.605,
+          false
+        ]
+      ],
+      "host_wall": 974
+    },
+    {
+      "entity_id": 1072,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        33.708,
+        32.891,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "WC",
+          0.224,
+          false
+        ],
+        [
+          "CHECK",
+          13.102,
+          false
+        ],
+        [
+          "CAFE",
+          14.101,
+          false
+        ],
+        [
+          "PRESEC",
+          22.2,
+          false
+        ],
+        [
+          "SEC",
+          22.2,
+          false
+        ]
+      ],
+      "host_wall": 1062
+    },
+    {
+      "entity_id": 1160,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        47.708,
+        32.891,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "CAFE",
+          0.224,
+          false
+        ],
+        [
+          "WC",
+          14.101,
+          false
+        ],
+        [
+          "SEC",
+          22.2,
+          false
+        ],
+        [
+          "POSTSEC",
+          22.2,
+          false
+        ],
+        [
+          "PRESEC",
+          26.299,
+          false
+        ]
+      ],
+      "host_wall": 1150
+    },
+    {
+      "entity_id": 1259,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        63.708,
+        32.891,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "CAFE",
+          0.224,
+          false
+        ],
+        [
+          "POSTSEC",
+          22.2,
+          false
+        ],
+        [
+          "PASS",
+          22.2,
+          false
+        ],
+        [
+          "SEC",
+          27.424,
+          false
+        ],
+        [
+          "LOUNGE",
+          28.643,
+          false
+        ]
+      ],
+      "host_wall": 1249
+    },
+    {
+      "entity_id": 1270,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        63.708,
+        32.891,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "CAFE",
+          0.224,
+          false
+        ],
+        [
+          "POSTSEC",
+          22.2,
+          false
+        ],
+        [
+          "PASS",
+          22.2,
+          false
+        ],
+        [
+          "SEC",
+          27.424,
+          false
+        ],
+        [
+          "LOUNGE",
+          28.643,
+          false
+        ]
+      ],
+      "host_wall": 1249
+    },
+    {
+      "entity_id": 1371,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        81.708,
+        10.691,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "PASS",
+          0.1,
+          false
+        ],
+        [
+          "LOUNGE",
+          0.1,
+          false
+        ],
+        [
+          "POSTSEC",
+          18.1,
+          false
+        ],
+        [
+          "CAFE",
+          18.101,
+          false
+        ],
+        [
+          "PIER",
+          20.2,
+          false
+        ]
+      ],
+      "host_wall": 1361
+    },
+    {
+      "entity_id": 1661,
+      "type": "IFCDOOR",
+      "xyz_m": [
+        4.608,
+        1.791,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "ENT",
+          0.0,
+          true
+        ],
+        [
+          "HALL",
+          0.2,
+          false
+        ],
+        [
+          "CHECK",
+          9.102,
+          false
+        ],
+        [
+          "PRESEC",
+          16.2,
+          false
+        ],
+        [
+          "WC",
+          18.581,
+          false
+        ]
+      ],
+      "reported_overall_height_m": 4.1,
+      "reported_overall_width_m": 3.1,
+      "fills_opening": 2578,
+      "host_wall": 886
+    },
+    {
+      "entity_id": 1736,
+      "type": "IFCDOOR",
+      "xyz_m": [
+        11.508,
+        10.691,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "HALL",
+          0.0,
+          true
+        ],
+        [
+          "CHECK",
+          0.2,
+          false
+        ],
+        [
+          "ENT",
+          6.9,
+          false
+        ],
+        [
+          "PRESEC",
+          9.3,
+          false
+        ],
+        [
+          "WC",
+          9.302,
+          false
+        ]
+      ],
+      "reported_overall_height_m": 4.1,
+      "reported_overall_width_m": 3.1,
+      "fills_opening": 2498,
+      "host_wall": 674
+    },
+    {
+      "entity_id": 1773,
+      "type": "IFCDOOR",
+      "xyz_m": [
+        20.608,
+        2.241,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "HALL",
+          0.0,
+          true
+        ],
+        [
+          "PRESEC",
+          0.2,
+          false
+        ],
+        [
+          "CHECK",
+          8.65,
+          false
+        ],
+        [
+          "WC",
+          8.652,
+          false
+        ],
+        [
+          "SEC",
+          13.2,
+          false
+        ]
+      ],
+      "reported_overall_height_m": 4.1,
+      "reported_overall_width_m": 3.1,
+      "fills_opening": 2598,
+      "host_wall": 974
+    },
+    {
+      "entity_id": 1810,
+      "type": "IFCDOOR",
+      "xyz_m": [
+        25.808,
+        10.691,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "PRESEC",
+          0.0,
+          true
+        ],
+        [
+          "WC",
+          0.2,
+          false
+        ],
+        [
+          "HALL",
+          5.2,
+          false
+        ],
+        [
+          "CHECK",
+          5.204,
+          false
+        ],
+        [
+          "SEC",
+          8.0,
+          false
+        ]
+      ],
+      "reported_overall_height_m": 4.1,
+      "reported_overall_width_m": 3.1,
+      "fills_opening": 2518,
+      "host_wall": 674
+    },
+    {
+      "entity_id": 1846,
+      "type": "IFCDOOR",
+      "xyz_m": [
+        33.608,
+        0.791,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "PRESEC",
+          0.0,
+          true
+        ],
+        [
+          "SEC",
+          0.2,
+          false
+        ],
+        [
+          "WC",
+          10.1,
+          false
+        ],
+        [
+          "HALL",
+          13.0,
+          false
+        ],
+        [
+          "POSTSEC",
+          14.2,
+          false
+        ]
+      ],
+      "reported_overall_height_m": 4.1,
+      "reported_overall_width_m": 3.1,
+      "fills_opening": 2618,
+      "host_wall": 1062
+    },
+    {
+      "entity_id": 1883,
+      "type": "IFCDOOR",
+      "xyz_m": [
+        47.608,
+        -0.209,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "SEC",
+          0.0,
+          true
+        ],
+        [
+          "POSTSEC",
+          0.2,
+          false
+        ],
+        [
+          "CAFE",
+          11.102,
+          false
+        ],
+        [
+          "PRESEC",
+          14.0,
+          false
+        ],
+        [
+          "PASS",
+          16.2,
+          false
+        ]
+      ],
+      "reported_overall_height_m": 4.1,
+      "reported_overall_width_m": 3.1,
+      "fills_opening": 2638,
+      "host_wall": 1150
+    },
+    {
+      "entity_id": 1920,
+      "type": "IFCDOOR",
+      "xyz_m": [
+        53.708,
+        10.691,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "POSTSEC",
+          0.0,
+          true
+        ],
+        [
+          "CAFE",
+          0.2,
+          false
+        ],
+        [
+          "SEC",
+          6.1,
+          false
+        ],
+        [
+          "PASS",
+          10.1,
+          false
+        ],
+        [
+          "PRESEC",
+          20.1,
+          false
+        ]
+      ],
+      "reported_overall_height_m": 4.1,
+      "reported_overall_width_m": 3.1,
+      "fills_opening": 2538,
+      "host_wall": 674
+    },
+    {
+      "entity_id": 1956,
+      "type": "IFCDOOR",
+      "xyz_m": [
+        63.608,
+        -0.209,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "POSTSEC",
+          0.0,
+          true
+        ],
+        [
+          "PASS",
+          0.2,
+          false
+        ],
+        [
+          "PIER",
+          9.302,
+          false
+        ],
+        [
+          "CAFE",
+          11.1,
+          false
+        ],
+        [
+          "SEC",
+          16.0,
+          false
+        ]
+      ],
+      "reported_overall_height_m": 4.1,
+      "reported_overall_width_m": 3.1,
+      "fills_opening": 2658,
+      "host_wall": 1249
+    },
+    {
+      "entity_id": 1993,
+      "type": "IFCDOOR",
+      "xyz_m": [
+        81.608,
+        -1.309,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "PASS",
+          0.0,
+          true
+        ],
+        [
+          "LOUNGE",
+          0.2,
+          false
+        ],
+        [
+          "PIER",
+          8.2,
+          false
+        ],
+        [
+          "GATE",
+          8.202,
+          false
+        ],
+        [
+          "POSTSEC",
+          18.0,
+          false
+        ]
+      ],
+      "reported_overall_height_m": 4.1,
+      "reported_overall_width_m": 3.1,
+      "fills_opening": 2678,
+      "host_wall": 1361
+    },
+    {
+      "entity_id": 2030,
+      "type": "IFCDOOR",
+      "xyz_m": [
+        75.758,
+        -9.309,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "PASS",
+          0.0,
+          true
+        ],
+        [
+          "PIER",
+          0.2,
+          false
+        ],
+        [
+          "LOUNGE",
+          6.05,
+          false
+        ],
+        [
+          "GATE",
+          6.053,
+          false
+        ],
+        [
+          "POSTSEC",
+          12.15,
+          false
+        ]
+      ],
+      "reported_overall_height_m": 4.1,
+      "reported_overall_width_m": 3.1,
+      "fills_opening": 2558,
+      "host_wall": 818
+    },
+    {
+      "entity_id": 2067,
+      "type": "IFCDOOR",
+      "xyz_m": [
+        81.608,
+        -19.209,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "PIER",
+          0.0,
+          true
+        ],
+        [
+          "GATE",
+          0.2,
+          false
+        ],
+        [
+          "PASS",
+          9.9,
+          false
+        ],
+        [
+          "LOUNGE",
+          9.902,
+          false
+        ],
+        [
+          "POSTSEC",
+          20.543,
+          false
+        ]
+      ],
+      "reported_overall_height_m": 4.1,
+      "reported_overall_width_m": 3.1,
+      "fills_opening": 2698,
+      "host_wall": 1361
+    },
+    {
+      "entity_id": 2498,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        11.508,
+        10.691,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "HALL",
+          0.0,
+          true
+        ],
+        [
+          "CHECK",
+          0.2,
+          false
+        ],
+        [
+          "ENT",
+          6.9,
+          false
+        ],
+        [
+          "PRESEC",
+          9.3,
+          false
+        ],
+        [
+          "WC",
+          9.302,
+          false
+        ]
+      ],
+      "host_wall": 674
+    },
+    {
+      "entity_id": 2518,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        25.808,
+        10.691,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "PRESEC",
+          0.0,
+          true
+        ],
+        [
+          "WC",
+          0.2,
+          false
+        ],
+        [
+          "HALL",
+          5.2,
+          false
+        ],
+        [
+          "CHECK",
+          5.204,
+          false
+        ],
+        [
+          "SEC",
+          8.0,
+          false
+        ]
+      ],
+      "host_wall": 674
+    },
+    {
+      "entity_id": 2538,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        53.708,
+        10.691,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "POSTSEC",
+          0.0,
+          true
+        ],
+        [
+          "CAFE",
+          0.2,
+          false
+        ],
+        [
+          "SEC",
+          6.1,
+          false
+        ],
+        [
+          "PASS",
+          10.1,
+          false
+        ],
+        [
+          "PRESEC",
+          20.1,
+          false
+        ]
+      ],
+      "host_wall": 674
+    },
+    {
+      "entity_id": 2558,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        75.758,
+        -9.309,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "PASS",
+          0.0,
+          true
+        ],
+        [
+          "PIER",
+          0.2,
+          false
+        ],
+        [
+          "LOUNGE",
+          6.05,
+          false
+        ],
+        [
+          "GATE",
+          6.053,
+          false
+        ],
+        [
+          "POSTSEC",
+          12.15,
+          false
+        ]
+      ],
+      "host_wall": 818
+    },
+    {
+      "entity_id": 2578,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        4.608,
+        1.791,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "ENT",
+          0.0,
+          true
+        ],
+        [
+          "HALL",
+          0.2,
+          false
+        ],
+        [
+          "CHECK",
+          9.102,
+          false
+        ],
+        [
+          "PRESEC",
+          16.2,
+          false
+        ],
+        [
+          "WC",
+          18.581,
+          false
+        ]
+      ],
+      "host_wall": 886
+    },
+    {
+      "entity_id": 2598,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        20.608,
+        2.241,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "HALL",
+          0.0,
+          true
+        ],
+        [
+          "PRESEC",
+          0.2,
+          false
+        ],
+        [
+          "CHECK",
+          8.65,
+          false
+        ],
+        [
+          "WC",
+          8.652,
+          false
+        ],
+        [
+          "SEC",
+          13.2,
+          false
+        ]
+      ],
+      "host_wall": 974
+    },
+    {
+      "entity_id": 2618,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        33.608,
+        0.791,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "PRESEC",
+          0.0,
+          true
+        ],
+        [
+          "SEC",
+          0.2,
+          false
+        ],
+        [
+          "WC",
+          10.1,
+          false
+        ],
+        [
+          "HALL",
+          13.0,
+          false
+        ],
+        [
+          "POSTSEC",
+          14.2,
+          false
+        ]
+      ],
+      "host_wall": 1062
+    },
+    {
+      "entity_id": 2638,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        47.608,
+        -0.209,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "SEC",
+          0.0,
+          true
+        ],
+        [
+          "POSTSEC",
+          0.2,
+          false
+        ],
+        [
+          "CAFE",
+          11.102,
+          false
+        ],
+        [
+          "PRESEC",
+          14.0,
+          false
+        ],
+        [
+          "PASS",
+          16.2,
+          false
+        ]
+      ],
+      "host_wall": 1150
+    },
+    {
+      "entity_id": 2658,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        63.608,
+        -0.209,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "POSTSEC",
+          0.0,
+          true
+        ],
+        [
+          "PASS",
+          0.2,
+          false
+        ],
+        [
+          "PIER",
+          9.302,
+          false
+        ],
+        [
+          "CAFE",
+          11.1,
+          false
+        ],
+        [
+          "SEC",
+          16.0,
+          false
+        ]
+      ],
+      "host_wall": 1249
+    },
+    {
+      "entity_id": 2678,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        81.608,
+        -1.309,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "PASS",
+          0.0,
+          true
+        ],
+        [
+          "LOUNGE",
+          0.2,
+          false
+        ],
+        [
+          "PIER",
+          8.2,
+          false
+        ],
+        [
+          "GATE",
+          8.202,
+          false
+        ],
+        [
+          "POSTSEC",
+          18.0,
+          false
+        ]
+      ],
+      "host_wall": 1361
+    },
+    {
+      "entity_id": 2698,
+      "type": "IFCOPENINGELEMENT",
+      "xyz_m": [
+        81.608,
+        -19.209,
+        0.0
+      ],
+      "nearest_space_boundaries_m": [
+        [
+          "PIER",
+          0.0,
+          true
+        ],
+        [
+          "GATE",
+          0.2,
+          false
+        ],
+        [
+          "PASS",
+          9.9,
+          false
+        ],
+        [
+          "LOUNGE",
+          9.902,
+          false
+        ],
+        [
+          "POSTSEC",
+          20.543,
+          false
+        ]
+      ],
+      "host_wall": 1361
+    }
+  ],
+  "ifc_space_boundary_relationships": 0,
+  "limitations": [
+    "IFC local placement transforms are mapped, but floor plan footprint is not a walkable free-space mesh",
+    "Door origins may not be centers and should not alone establish two-space traversal",
+    "No verified route centerlines or collision-free pedestrian route geometry",
+    "No operator access-control rules verified",
+    "IFC reported door width may be nominal and not effective clear passage width"
+  ]
+}

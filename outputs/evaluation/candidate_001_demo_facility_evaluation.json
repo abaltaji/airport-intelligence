@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "candidate_id": "departure_test",
+  "source_ifc": "CANDIDATE_SPACE_IDS",
+  "scenario_label": "ILLUSTRATIVE_ONLY_NOT_MEASURED_AIRPORT_PERFORMANCE",
+  "assessments": [
+    {
+      "facility_id": "DEMO_HOLDROOM_01",
+      "space_id": "S_LOUNGE",
+      "category": "spatial_adequacy",
+      "metric": "usable_area_per_passenger_m2",
+      "result": "FAIL",
+      "measured_value": 200.0,
+      "threshold": 213.67699200000004,
+      "operator": ">=",
+      "unit": "m2",
+      "required_area_m2": 213.677,
+      "net_usable_area_m2": 200.0,
+      "seated_passengers": 120.0,
+      "standing_passengers": 50.0,
+      "level_of_service": "B/C",
+      "source_type": "PUBLISHED_BENCHMARK",
+      "source_id": "ACRP_25_V1",
+      "benchmark_ids": [
+        "HOLDROOM_SEATED_BC",
+        "HOLDROOM_STANDING_BC"
+      ],
+      "input_source": "ILLUSTRATIVE_SCENARIO",
+      "explanation": "Net usable holdroom area compared with ACRP level-of-service seated and standing area allowances."
+    },
+    {
+      "facility_id": "DEMO_SECURITY_01",
+      "space_id": "S_SEC",
+      "category": "processing_capacity",
+      "metric": "processing_capacity_passengers_per_hour",
+      "result": "FAIL",
+      "measured_value": 750.0,
+      "threshold": 800.0,
+      "operator": ">=",
+      "unit": "passengers/hour",
+      "utilization_fraction": 1.0667,
+      "peak_demand_passengers_per_hour": 800.0,
+      "service_capacity_passengers_per_hour": 750.0,
+      "source_type": "PROJECT_TARGET",
+      "source_id": "DEMO_PROJECT_CAPACITY_TARGET",
+      "input_source": "ILLUSTRATIVE_SCENARIO",
+      "explanation": "Declared peak-hour processing capacity compared with declared peak-hour passenger demand; excludes stochastic queue simulation."
+    }
+  ],
+  "counts": {
+    "PASS": 0,
+    "FAIL": 2,
+    "WARNING": 0
+  },
+  "notes": [
+    "Holdroom inputs use explicit net usable area, not IFC gross area.",
+    "Processing capacities and peak demands are project-supplied; no invented publication rates."
+  ]
+}

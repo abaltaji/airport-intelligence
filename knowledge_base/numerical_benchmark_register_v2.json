@@ -1,0 +1,578 @@
+{
+  "register_version": "2.0",
+  "framework": "Airport Intelligence Phase 1 design-stage passenger spatial performance",
+  "result_types": [
+    "PASS",
+    "FAIL",
+    "WARNING"
+  ],
+  "assumption_handling": "Documented, adopted geometric assumptions do not independently trigger WARNING. WARNING is used when a required comparable metric, scenario input or applicable benchmark is absent.",
+  "distance_policy": "Do not score Entrance-to-Gate distance against gate-to-gate benchmarks.",
+  "sources": {
+    "NASEM_2025_CH13": {
+      "title": "Enhancing Airport Access with Emerging Mobility",
+      "publisher": "National Academies of Sciences, Engineering, and Medicine",
+      "year": 2025,
+      "location": "Chapter 13: Intra-airport Mobility, p. 232",
+      "url": "https://www.nationalacademies.org/read/28600/chapter/15",
+      "source_role": "Published secondary discussion of IATA ADRM 12th edition"
+    },
+    "IATA_ADRM_12": {
+      "title": "Airport Development Reference Manual (ADRM), 12th edition",
+      "publisher": "IATA / ACI",
+      "year": 2022,
+      "location": "Intra-airport mobility recommendations as cited by NASEM 2025",
+      "url": "https://www.iata.org/en/store/publications/manuals-standards-and-regulations/airport-development-reference-manual-adrm__adrm/",
+      "source_role": "Referenced underlying airport planning guidance"
+    },
+    "ACRP_25_V1": {
+      "title": "Airport Passenger Terminal Planning and Design, Volume 1: Guidebook",
+      "publisher": "Transportation Research Board, ACRP",
+      "year": 2010,
+      "location": "Section VI.3.4: holdroom planning; pp. 208\u2013210",
+      "url": "https://onlinepubs.trb.org/onlinepubs/acrp/acrp_rpt_025v1.pdf",
+      "source_role": "Published primary guidebook"
+    },
+    "FAA_13A": {
+      "title": "AC 150/5360-13A: Airport Terminal Planning",
+      "publisher": "Federal Aviation Administration",
+      "year": 2018,
+      "location": "Airport terminal planning process",
+      "url": "https://www.faa.gov/airports/resources/advisory_circulars/index.cfm/go/document.current/documentnumber/150_5360-13",
+      "source_role": "Context and planning methodology; no numerical threshold from this source adopted in this register"
+    },
+    "PROJECT_V2": {
+      "title": "User-approved Phase 1 scenario",
+      "year": 2026
+    },
+    "IATA_LOS_BP": {
+      "title": "IATA Level of Service Best Practice",
+      "url": "https://www.iata.org/contentassets/d1d4d535bf1c4ba695f43e9beff8294f/iata-level-of-service-paper-best-practice.pdf"
+    },
+    "DI_MASCIO_2020": {
+      "title": "Airport Landside Sustainable Capacity and Level of Service of Terminal Functional Subsystems",
+      "url": "https://doi.org/10.3390/su12218784",
+      "location": "Tables 3, 6\u201310; secondary LoS guidance and case study service times"
+    },
+    "ACRP25_V2": {
+      "title": "ACRP Report 25 Volume 2",
+      "url": "https://crp.trb.org/acrpwebresource2/acrp-report-25-airport-passenger-terminal-planning-and-design-volume-2-spreadsheet-models-and-users-guide/"
+    }
+  },
+  "benchmarks": [
+    {
+      "benchmark_id": "MOB_GATE_GATE_WALK_DIST",
+      "metric": "unaided_walking_distance",
+      "scope": "gate_to_gate",
+      "value": 300.228,
+      "unit": "m",
+      "operator": "<=",
+      "source_id": "NASEM_2025_CH13",
+      "source_location": "Chapter 13 p.232, citing IATA ADRM 12",
+      "applicability_notes": "Gate-to-gate journeys without moving walkways. Published value: 985 ft. Derived SI conversion; do not use for Entrance-to-Gate.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 985,
+      "original_unit": "ft",
+      "display_value_rounded": 300.2,
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "MOB_GATE_GATE_WALK_TIME",
+      "metric": "unaided_walking_time",
+      "scope": "gate_to_gate",
+      "value": 5,
+      "unit": "min",
+      "operator": "<=",
+      "source_id": "NASEM_2025_CH13",
+      "source_location": "Chapter 13 p.232, citing IATA ADRM 12",
+      "applicability_notes": "Gate-to-gate, unaided travel time. The publication states approximately 5 min assuming 200 ft/min.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "approximate": true,
+      "source_assumed_speed_ft_per_min": 200,
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "MOB_GATE_GATE_MOVING_WALK_DIST",
+      "metric": "moving_walkway_assisted_distance",
+      "scope": "gate_to_gate",
+      "value": 650.1384,
+      "unit": "m",
+      "operator": "<=",
+      "source_id": "NASEM_2025_CH13",
+      "source_location": "Chapter 13 p.232, citing IATA ADRM 12",
+      "applicability_notes": "Gate-to-gate, with moving walkways. Published value: 2,133 ft.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 2133,
+      "original_unit": "ft",
+      "display_value_rounded": 650.1,
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "MOB_GATE_GATE_MOVING_WALK_TIME",
+      "metric": "moving_walkway_assisted_time",
+      "scope": "gate_to_gate",
+      "value": 7,
+      "unit": "min",
+      "operator": "<=",
+      "source_id": "NASEM_2025_CH13",
+      "source_location": "Chapter 13 p.232, citing IATA ADRM 12",
+      "applicability_notes": "Gate-to-gate with moving walkways; approximately 7 min at cited 320 ft/min.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "approximate": true,
+      "source_assumed_speed_ft_per_min": 320,
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "HOLDROOM_SEATED_BC",
+      "metric": "holdroom_area_per_seated_passenger",
+      "scope": "holdroom_seating",
+      "value": 1.3935456000000002,
+      "unit": "m2/person",
+      "operator": ">=",
+      "source_id": "ACRP_25_V1",
+      "source_location": "Section VI.3.4, p.208\u2013209",
+      "applicability_notes": "Typical Level of Service B/C holdroom seated-person allowance; include appropriate seating/circulation area.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 15,
+      "original_unit": "ft2/person",
+      "los": "B/C",
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "HOLDROOM_STANDING_BC",
+      "metric": "holdroom_area_per_standing_passenger",
+      "scope": "holdroom_standing",
+      "value": 0.9290304,
+      "unit": "m2/person",
+      "operator": ">=",
+      "source_id": "ACRP_25_V1",
+      "source_location": "Section VI.3.4, p.208\u2013209",
+      "applicability_notes": "Typical Level of Service B/C holdroom standing-person allowance.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 10,
+      "original_unit": "ft2/person",
+      "los": "B/C",
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "HOLDROOM_SEATED_A",
+      "metric": "holdroom_area_per_seated_passenger",
+      "scope": "holdroom_seating",
+      "value": 1.57935168,
+      "unit": "m2/person",
+      "operator": ">=",
+      "source_id": "ACRP_25_V1",
+      "source_location": "Section VI.3.4, p.208\u2013209",
+      "applicability_notes": "Higher Level of Service A allowance described by ACRP.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 17,
+      "original_unit": "ft2/person",
+      "los": "A",
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "HOLDROOM_STANDING_A",
+      "metric": "holdroom_area_per_standing_passenger",
+      "scope": "holdroom_standing",
+      "value": 1.1148364800000001,
+      "unit": "m2/person",
+      "operator": ">=",
+      "source_id": "ACRP_25_V1",
+      "source_location": "Section VI.3.4, p.208\u2013209",
+      "applicability_notes": "Higher Level of Service A allowance described by ACRP.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 12,
+      "original_unit": "ft2/person",
+      "los": "A",
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "HOLDROOM_DEPTH_MIN",
+      "metric": "holdroom_depth",
+      "scope": "holdroom",
+      "value": 7.62,
+      "unit": "m",
+      "operator": ">=",
+      "source_id": "ACRP_25_V1",
+      "source_location": "Section VI.3.4.2, p.209",
+      "applicability_notes": "Minimum typical holdroom depth from ACRP; assess only where holdroom depth is measured.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 25,
+      "original_unit": "ft",
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "HOLDROOM_DEPTH_RECOMMENDED",
+      "metric": "holdroom_depth",
+      "scope": "holdroom",
+      "value": 9.144,
+      "unit": "m",
+      "operator": ">=",
+      "source_id": "ACRP_25_V1",
+      "source_location": "Section VI.3.4.2, p.209",
+      "applicability_notes": "Recommended depth for most terminals, distinct from minimum.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 30,
+      "original_unit": "ft",
+      "threshold_type": "recommendation",
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "HOLDROOM_SEAT_ROW_SPACING",
+      "metric": "holdroom_seat_row_spacing",
+      "scope": "holdroom",
+      "value": 1.524,
+      "unit": "m",
+      "operator": ">=",
+      "source_id": "ACRP_25_V1",
+      "source_location": "Section VI.3.4.2, p.209",
+      "applicability_notes": "Typical minimum distance between seating rows.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 5,
+      "original_unit": "ft",
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "BOARD_DEPLANE_CORRIDOR_WIDTH",
+      "metric": "deplaning_corridor_width",
+      "scope": "boarding_deplaning_corridor",
+      "value": 1.8288000000000002,
+      "unit": "m",
+      "operator": ">=",
+      "source_id": "ACRP_25_V1",
+      "source_location": "Section VI.3.4.2, p.210",
+      "applicability_notes": "Recommended minimum width for deplaning corridor, not general corridor width.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 6,
+      "original_unit": "ft",
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "E2G_TIME",
+      "metric": "travel_time",
+      "scope": "entrance_to_gate",
+      "value": 7,
+      "unit": "min",
+      "source_id": "PROJECT_V2",
+      "evidence_class": "PROJECT_TARGET",
+      "operator": "<=",
+      "scoring_role": "primary"
+    },
+    {
+      "benchmark_id": "WALK_SPEED",
+      "metric": "walking_speed",
+      "scope": "unaided",
+      "value": 1.1,
+      "unit": "m/s",
+      "source_id": "PROJECT_V2",
+      "evidence_class": "ADOPTED_ASSUMPTION",
+      "scoring_role": "input"
+    },
+    {
+      "benchmark_id": "E2G_DISTANCE",
+      "metric": "walking_distance",
+      "scope": "entrance_to_gate_unaided",
+      "value": 462,
+      "unit": "m",
+      "source_id": "PROJECT_V2",
+      "evidence_class": "DERIVED_TARGET",
+      "formula": "7*60*1.1",
+      "scoring_role": "diagnostic"
+    },
+    {
+      "benchmark_id": "DEPARTURE_DEMAND",
+      "metric": "busy_hour_demand",
+      "scope": "departures",
+      "value": 600,
+      "unit": "pax/h",
+      "source_id": "PROJECT_V2",
+      "evidence_class": "PROVISIONAL_SCENARIO",
+      "scoring_role": "input"
+    },
+    {
+      "benchmark_id": "LOS_DEPARTURE_HALL",
+      "metric": "area_per_occupant",
+      "scope": "departure_hall",
+      "value": [
+        2,
+        2.3
+      ],
+      "unit": "m2/person",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "SECONDARY_GUIDANCE",
+      "source_location": "Table 3",
+      "scoring_target": 2,
+      "scoring_role": "proposed_minimum_adequacy",
+      "status": "provisional_pending_ADRM_edition_verification"
+    },
+    {
+      "benchmark_id": "LOS_CHECKIN_QUEUE",
+      "metric": "area_per_occupant",
+      "scope": "checkin_queue",
+      "value": [
+        1.3,
+        1.8
+      ],
+      "unit": "m2/person",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "SECONDARY_GUIDANCE",
+      "source_location": "Table 3",
+      "scoring_target": 1.3,
+      "scoring_role": "proposed_minimum_adequacy",
+      "status": "provisional_pending_ADRM_edition_verification"
+    },
+    {
+      "benchmark_id": "LOS_KIOSK_QUEUE",
+      "metric": "area_per_occupant",
+      "scope": "kiosk_queue",
+      "value": [
+        1.3,
+        1.8
+      ],
+      "unit": "m2/person",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "SECONDARY_GUIDANCE",
+      "source_location": "Table 3",
+      "scoring_target": 1.3,
+      "scoring_role": "proposed_minimum_adequacy",
+      "status": "provisional_pending_ADRM_edition_verification"
+    },
+    {
+      "benchmark_id": "LOS_BAG_DROP_QUEUE",
+      "metric": "area_per_occupant",
+      "scope": "bag_drop_queue",
+      "value": [
+        1.3,
+        1.8
+      ],
+      "unit": "m2/person",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "SECONDARY_GUIDANCE",
+      "source_location": "Table 3",
+      "scoring_target": 1.3,
+      "scoring_role": "proposed_minimum_adequacy",
+      "status": "provisional_pending_ADRM_edition_verification"
+    },
+    {
+      "benchmark_id": "LOS_SECURITY_QUEUE",
+      "metric": "area_per_occupant",
+      "scope": "security_queue",
+      "value": [
+        1,
+        1.2
+      ],
+      "unit": "m2/person",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "SECONDARY_GUIDANCE",
+      "source_location": "Table 3",
+      "scoring_target": 1,
+      "scoring_role": "proposed_minimum_adequacy",
+      "status": "provisional_pending_ADRM_edition_verification"
+    },
+    {
+      "benchmark_id": "LOS_DEPARTURE_PASSPORT_QUEUE",
+      "metric": "area_per_occupant",
+      "scope": "departure_passport_queue",
+      "value": [
+        1,
+        1.2
+      ],
+      "unit": "m2/person",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "SECONDARY_GUIDANCE",
+      "source_location": "Table 3",
+      "scoring_target": 1,
+      "scoring_role": "proposed_minimum_adequacy",
+      "status": "provisional_pending_ADRM_edition_verification"
+    },
+    {
+      "benchmark_id": "LOS_HOLDROOM_SEATED",
+      "metric": "area_per_occupant",
+      "scope": "holdroom_seated",
+      "value": [
+        1.5,
+        1.7
+      ],
+      "unit": "m2/person",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "SECONDARY_GUIDANCE",
+      "source_location": "Table 3",
+      "scoring_target": 1.5,
+      "scoring_role": "proposed_minimum_adequacy",
+      "status": "provisional_pending_ADRM_edition_verification"
+    },
+    {
+      "benchmark_id": "LOS_HOLDROOM_STANDING",
+      "metric": "area_per_occupant",
+      "scope": "holdroom_standing",
+      "value": [
+        1,
+        1.2
+      ],
+      "unit": "m2/person",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "SECONDARY_GUIDANCE",
+      "source_location": "Table 3",
+      "scoring_target": 1,
+      "scoring_role": "proposed_minimum_adequacy",
+      "status": "provisional_pending_ADRM_edition_verification"
+    },
+    {
+      "benchmark_id": "RATE_KIOSK",
+      "metric": "service_time",
+      "scope": "kiosk",
+      "value": 120,
+      "unit": "s/person/position",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "CASE_STUDY_SCENARIO",
+      "source_location": "Table 6",
+      "derived_rate_pax_h": 30.0,
+      "scoring_role": "proposed_scenario_input",
+      "status": "requires_confirmation"
+    },
+    {
+      "benchmark_id": "RATE_CHECKIN",
+      "metric": "service_time",
+      "scope": "checkin",
+      "value": 140,
+      "unit": "s/person/position",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "CASE_STUDY_SCENARIO",
+      "source_location": "Table 7",
+      "derived_rate_pax_h": 25.714285714285715,
+      "scoring_role": "proposed_scenario_input",
+      "status": "requires_confirmation"
+    },
+    {
+      "benchmark_id": "RATE_BAG_DROP",
+      "metric": "service_time",
+      "scope": "bag_drop",
+      "value": 110,
+      "unit": "s/person/position",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "CASE_STUDY_SCENARIO",
+      "source_location": "Table 8",
+      "derived_rate_pax_h": 32.72727272727273,
+      "scoring_role": "proposed_scenario_input",
+      "status": "requires_confirmation"
+    },
+    {
+      "benchmark_id": "RATE_SECURITY",
+      "metric": "service_time",
+      "scope": "security",
+      "value": 22,
+      "unit": "s/person/position",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "CASE_STUDY_SCENARIO",
+      "source_location": "Table 9",
+      "derived_rate_pax_h": 163.63636363636363,
+      "scoring_role": "proposed_scenario_input",
+      "status": "requires_confirmation"
+    },
+    {
+      "benchmark_id": "RATE_DEPARTURE_PASSPORT",
+      "metric": "service_time",
+      "scope": "departure_passport",
+      "value": 60,
+      "unit": "s/person/position",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "CASE_STUDY_SCENARIO",
+      "source_location": "Table 10",
+      "derived_rate_pax_h": 60.0,
+      "scoring_role": "proposed_scenario_input",
+      "status": "requires_confirmation"
+    },
+    {
+      "benchmark_id": "RATE_SECURITY_OBS",
+      "metric": "throughput",
+      "scope": "security",
+      "value": [
+        100,
+        200
+      ],
+      "unit": "pax/h/lane",
+      "source_id": "ACRP25_V2",
+      "evidence_class": "PUBLISHED_OBSERVED_RANGE",
+      "applicability_notes": "Approximate 100 to over 200; upper endpoint is not a maximum.",
+      "scoring_role": "sensitivity_reference"
+    }
+  ],
+  "assessment_policy": {
+    "comparison": "Apply numeric benchmark only when scope, metric, movement mode, LOS and inputs agree.",
+    "space_area": "Match net functional area to simultaneous occupancy; holdrooms use seated and standing allowances separately. Do not mix ACRP LOS with IATA-style Optimum.",
+    "source_evidence": "References remain explicitly distinguished by their role; numbers are not transferred to other facility types.",
+    "distance_policy": "462 m diagnostic only for unaided entrance-to-gate; transfer guidance remains separate."
+  }
+}

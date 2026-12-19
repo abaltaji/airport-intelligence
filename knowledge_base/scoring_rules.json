@@ -1,0 +1,88 @@
+{
+  "version": "0.2.0",
+  "visible_result_enum": [
+    "PASS",
+    "FAIL",
+    "WARNING"
+  ],
+  "result_logic": {
+    "PASS": "Applicable comparison rule or approved project target is satisfied using evidence accepted for the defined design-stage scope.",
+    "FAIL": "Applicable comparison rule or approved project target is violated using evidence accepted for the defined design-stage scope.",
+    "WARNING": "An actual unresolved condition prevents a defensible comparison (e.g., missing threshold or input, ambiguous classification, unidentified restricted access). Approved assumptions alone never trigger WARNING."
+  },
+  "warning_reason_codes": [
+    "MISSING_CANDIDATE_VALUE",
+    "NO_APPROVED_BENCHMARK",
+    "UNVERIFIED_VISIBILITY",
+    "MISSING_DEMAND",
+    "INAPPLICABLE_TO_SCENARIO",
+    "INSUFFICIENT_EVIDENCE",
+    "PENDING_SPACE_CLASSIFICATION",
+    "UNVERIFIED_WIDTH",
+    "RESTRICTED_CONNECTION_CONTROL_UNKNOWN",
+    "REQUIRED_SECURITY_POLICY_MISSING",
+    "UNAPPROVED_ASSUMPTION"
+  ],
+  "internal_states": [
+    "NOT_CHECKED",
+    "NOT_APPLICABLE",
+    "PENDING_EVIDENCE"
+  ],
+  "internal_states_are_not_visible_results": true,
+  "hard_gates": [
+    "ROUTE_REACHABILITY",
+    "CHECKPOINT_SEQUENCE",
+    "UNAUTHORIZED_BYPASS"
+  ],
+  "geometry_policy": {
+    "geometric_proxy_is_score_eligible": true,
+    "may_display_descriptive_estimates": true,
+    "provisional_design_score_opt_in": true,
+    "approved_phase1_methods": [
+      "IFC_derived_space_connectivity",
+      "door_based_waypoint_routes",
+      "obstacle_screened_plan_routes",
+      "declared_walking_speed"
+    ],
+    "no_automatic_warning_for_approved_assumptions": true,
+    "evidence_label_required": true,
+    "does_not_certify_operational_or_regulatory_compliance": true,
+    "numerical_comparison_requires_approved_threshold": true
+  },
+  "aggregate_score": {
+    "enabled": false,
+    "reason": "Weights, source-backed thresholds and scope not approved. Do not treat warnings as zeros or exclude warnings silently.",
+    "weights": {}
+  },
+  "optional_space_policy": {
+    "ignore_in_journey_scoring_when_not_on_relevant_passenger_route": true,
+    "retain_full_physical_graph": true,
+    "evaluate_impacts_if_detour_or_congestion": true
+  },
+  "wayfinding_policy": {
+    "assumed_signage_cannot_be_reported_as_verified_visibility": true,
+    "unmeasured_visibility": "WARN_ONLY_IF_VISIBILITY_IS_REQUIRED_BY_SELECTED_EVALUATION",
+    "approved_wayfinding_assumption_no_automatic_warning": true
+  },
+  "access_policy": {
+    "user_declared_permissions_accepted_for_design_stage": true,
+    "ordinary_passenger_connections_use_approved_scenario_policy": true,
+    "restricted_space_unknown_control": "WARNING",
+    "mandatory_checkpoint_policy_not_defined": "WARNING",
+    "no_automatic_warning_from_absent_physical_operability_proof": true,
+    "security_regulatory_compliance_not_asserted": true
+  },
+  "benchmark_provenance_policy": {
+    "reference_families": [
+      "IATA_ADRM_12",
+      "IATA_LOS_BEST_PRACTICE",
+      "FAA_AC_150_5360_13A",
+      "ACRP_REPORT_25"
+    ],
+    "guidance_is_credible_reference_framework": true,
+    "publication_reference_alone_is_not_numeric_threshold_validation": true,
+    "published_threshold_must_have_exact_clause_and_applicability": true,
+    "project_targets_must_be_labeled_as_project_targets": true,
+    "report_scope": "conceptual_design_stage_only"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": "2.0",
+  "scope": "PHASE1_CONCEPTUAL_DESIGN",
+  "result_types": [
+    "PASS",
+    "FAIL",
+    "WARNING"
+  ],
+  "overall_score_policy": {
+    "minimum_category_coverage_fraction": 1.0,
+    "require_all_mandatory_gates_pass": true,
+    "missing_metrics_are_never_zero": true,
+    "round_decimals": 2,
+    "note": "No overall score until all weighted categories have applicable comparisons; explicit partial-category results can still be shown.",
+    "partial_index": "Renormalize available category weights only for separately labelled preliminary index; disclose route/facility coverage and hard-gate status; never label overall verified."
+  },
+  "hard_gates": {
+    "prefixes": [
+      "ROUTE_REACHABILITY",
+      "CHECKPOINT_ORDER",
+      "ROUTE_NETWORK_CONNECTIVITY"
+    ],
+    "fail_blocks_overall": true,
+    "warning_blocks_overall": true,
+    "not_tested_gates_are_excluded_from_gate_result": true,
+    "note": "Bypass/access-control gates require a separate operational rule and should not be claimed checked if absent."
+  },
+  "categories": {
+    "journey_efficiency": {
+      "weight": 0.45,
+      "label": "Passenger journey efficiency",
+      "metric_weights": {
+        "congestion_adjusted_travel_time_min": 1.0
+      },
+      "scope": "entrance_to_gate",
+      "journey_weights": {
+        "policy": "Equal entrance-gate pairs within the active project route policy; separate alternative scenario paths in the reference graph; multi-scenario route generation is future integration."
+      },
+      "benchmark_match": "published_matching_scope_or_project_target",
+      "aggregation": "Mean of per-route adjusted scores when available for every eligible walking route; otherwise display separate walking-only mean. Full category requires complete adjusted coverage."
+    },
+    "spatial_adequacy": {
+      "weight": 0.35,
+      "label": "Spatial adequacy",
+      "metric_weights": {
+        "usable_area_per_passenger_m2": 1.0
+      },
+      "scope": "function_specific_usable_area_and_demand",
+      "benchmark_match": "matched_facility_level_of_service",
+      "aggregation": "equal weight per applicable functional subsystem; worst independent facility ratio within subsystem; pool only shared service catchments",
+      "target": "lower bound of Optimum range; flag overdesign separately"
+    },
+    "processing_capacity": {
+      "weight": 0.2,
+      "label": "Processing capacity",
+      "metric_weights": {
+        "processing_capacity_passengers_per_hour": 1.0
+      },
+      "scope": "specific_checkpoints_and_peak_demand",
+      "benchmark_match": "matched_processing_facility",
+      "aggregation": "minimum applicable subsystem capacity/demand ratio capped at 100",
+      "equipment": "IFC verified unique functional service positions, manual confirmed fallback; unknown is not zero",
+      "demand": "Check-in, screening and applicable passport control only. All standard reference journeys require check-in. Allocate repeated checkpoints by measured route pairs; incomplete assignment is partial; equal gate demand."
+    }
+  },
+  "normalization": {
+    "lower_is_better": "100 if value <= maximum; otherwise 100 * maximum / value",
+    "higher_is_better": "100 if value >= minimum; otherwise 100 * value / minimum",
+    "domain": "0..100",
+    "meaning": "Threshold-attainment index; does not reward better-than-target values and is not a published IATA/FAA/ACRP formula. Weighting and normalization are research-method choices.",
+    "note": "Research index; not IATA compliance. Overdesign flagged separately."
+  },
+  "missing_metric_policy": "Unknown is null, not zero; partial category mean is provisional; confirmed absent required facility is failure; not applicable requires justification; do not hide measured values.",
+  "assumptions": {
+    "adopted_design_stage_geometry_does_not_trigger_warning": true,
+    "distance_and_walking_time_share_same_speed_assumption": true
+  },
+  "provenance": "Published reference, standard scenario, calculated reference or project-defined input. Research index, not certification.",
+  "implementation_status": "APP_INTEGRATED_ACTIVE_PROJECT_ROUTE_POLICY",
+  "measurement_policy": "Average finite nonnegative measured distance/time independently across unique entrance-gate pairs within each scenario; report denominators separately; unverified geometry labelled; operational time not required.",
+  "congestion_delay_model": {
+    "formula": "delay_min = 2 * max(0, demand/capacity - 1) per traversed overloaded node",
+    "parameter_source": "Existing config/passenger_flow_scenario.json overload factor, extended to processing nodes; adopted research scenario parameter requiring calibration",
+    "missing": "Retain walking-only score. Withhold adjusted score for unknown route inputs; partial assignments are lower-bound demand estimates.",
+    "scope": "Design-stage overload allowance, not queue simulation or empirical travel delay",
+    "centrality": "Betweenness and closeness used for spatial diagnostics; not directly converted to minutes",
+    "overlap": "Capacity shortfall affects processing score and adjusted journey score; document sensitivity and potential double weighting."
+  }
+}

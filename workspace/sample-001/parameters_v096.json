@@ -1,0 +1,16 @@
+{
+  "terminal": "International",
+  "peak": 600.0,
+  "entrance_mode": "equal",
+  "gate_mode": "equal",
+  "entrances": {
+    "S_ENT": 1.0
+  },
+  "gates": {
+    "S_GATE": 1.0
+  },
+  "gate_types": {},
+  "flights": [],
+  "equipment": {},
+  "travelators": []
+}

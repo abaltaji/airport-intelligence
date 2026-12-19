@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "scope": "PHASE1_CONCEPTUAL_DESIGN",
+  "result_types": [
+    "PASS",
+    "FAIL",
+    "WARNING"
+  ],
+  "overall_score_policy": {
+    "minimum_category_coverage_fraction": 1.0,
+    "require_all_mandatory_gates_pass": true,
+    "missing_metrics_are_never_zero": true,
+    "round_decimals": 2,
+    "note": "No overall score until all weighted categories have applicable comparisons; explicit partial-category results can still be shown."
+  },
+  "hard_gates": {
+    "prefixes": [
+      "ROUTE_REACHABILITY",
+      "CHECKPOINT_ORDER",
+      "ROUTE_NETWORK_CONNECTIVITY"
+    ],
+    "fail_blocks_overall": true,
+    "warning_blocks_overall": true,
+    "not_tested_gates_are_excluded_from_gate_result": true,
+    "note": "Bypass/access-control gates require a separate operational rule and should not be claimed checked if absent."
+  },
+  "categories": {
+    "journey_efficiency": {
+      "weight": 0.45,
+      "label": "Passenger journey efficiency",
+      "metric_weights": {
+        "distance_m": 0.5,
+        "walking_time_min": 0.5
+      },
+      "scope": "entrance_to_gate",
+      "journey_weights": {
+        "non_checkin": 0.5,
+        "checkin_required": 0.5
+      },
+      "benchmark_match": "published_matching_scope_or_project_target"
+    },
+    "spatial_adequacy": {
+      "weight": 0.35,
+      "label": "Spatial adequacy",
+      "metric_weights": {
+        "usable_area_per_passenger_m2": 1.0
+      },
+      "scope": "function_specific_usable_area_and_demand",
+      "benchmark_match": "matched_facility_level_of_service"
+    },
+    "processing_capacity": {
+      "weight": 0.2,
+      "label": "Processing capacity",
+      "metric_weights": {
+        "processing_capacity_passengers_per_hour": 1.0
+      },
+      "scope": "specific_checkpoints_and_peak_demand",
+      "benchmark_match": "matched_processing_facility"
+    }
+  },
+  "normalization": {
+    "lower_is_better": "100 if value <= maximum; otherwise 100 * maximum / value",
+    "higher_is_better": "100 if value >= minimum; otherwise 100 * value / minimum",
+    "domain": "0..100",
+    "meaning": "Threshold-attainment index; does not reward better-than-target values and is not a published IATA/FAA/ACRP formula. Weighting and normalization are research-method choices."
+  },
+  "missing_metric_policy": "Exclude from computed category score and report incomplete coverage; do not implicitly reweight to declare a full category.",
+  "assumptions": {
+    "adopted_design_stage_geometry_does_not_trigger_warning": true,
+    "distance_and_walking_time_share_same_speed_assumption": true
+  },
+  "provenance": "Numerical targets must carry published applicable reference or explicit project target source. Category weights are a proposed analytical configuration, not prescribed by standards."
+}

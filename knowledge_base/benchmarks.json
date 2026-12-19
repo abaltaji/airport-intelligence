@@ -1,0 +1,284 @@
+{
+  "version": "0.2.0",
+  "measurement_policy": "APPROVED_PHASE1_MODEL_DERIVED_VALUES_ACCEPTED_FOR_DESIGN_STAGE_WITH_PROVENANCE",
+  "indicators": [
+    {
+      "indicator_id": "ROUTE_REACHABILITY",
+      "label": "Route exists for required journey",
+      "scope": "journey",
+      "unit": "boolean",
+      "calculation_method": "required_path_exists",
+      "evaluation_kind": "hard_gate",
+      "candidate_evidence_expected": "model_connectivity",
+      "benchmark_reference_id": "ROUTE_SCENARIO_RULES",
+      "threshold": null,
+      "threshold_source_id": null,
+      "threshold_status": "LOGICAL_PROJECT_RULE",
+      "score_eligible": false,
+      "missing_or_unverified_result": "WARNING",
+      "applicability": {
+        "journey_types": [
+          "departure_domestic",
+          "departure_international"
+        ],
+        "project_jurisdiction": null
+      },
+      "notes": "Can PASS if route exists in the adopted design-stage passenger scenario; approved proxy geometry and declared access policy do not automatically cause WARNING."
+    },
+    {
+      "indicator_id": "CHECKPOINT_SEQUENCE",
+      "label": "Mandatory checkpoint order",
+      "scope": "journey",
+      "unit": "boolean",
+      "calculation_method": "all_mandatory_stops_in_required_order",
+      "evaluation_kind": "hard_gate",
+      "candidate_evidence_expected": "user_declared_scenario",
+      "benchmark_reference_id": "ROUTE_SCENARIO_RULES",
+      "threshold": null,
+      "threshold_source_id": null,
+      "threshold_status": "LOGICAL_PROJECT_RULE",
+      "score_eligible": false,
+      "missing_or_unverified_result": "WARNING",
+      "applicability": {
+        "journey_types": [
+          "departure_domestic",
+          "departure_international"
+        ],
+        "project_jurisdiction": null
+      },
+      "notes": "Evaluate mandatory checkpoints against declared journey policy. Missing required policy is WARNING; approved declared policy is sufficient for design-stage evaluation."
+    },
+    {
+      "indicator_id": "UNAUTHORIZED_BYPASS",
+      "label": "Checkpoint bypass risk",
+      "scope": "journey",
+      "unit": "boolean",
+      "calculation_method": "unauthorized_bypass_exists",
+      "evaluation_kind": "hard_gate",
+      "candidate_evidence_expected": "user_declared_policy",
+      "benchmark_reference_id": "ACCESS_POLICY_RULES",
+      "threshold": null,
+      "threshold_source_id": null,
+      "threshold_status": "LOGICAL_PROJECT_RULE",
+      "score_eligible": false,
+      "missing_or_unverified_result": "WARNING",
+      "applicability": {
+        "journey_types": [
+          "departure_domestic",
+          "departure_international"
+        ],
+        "project_jurisdiction": null
+      },
+      "notes": "Assess bypass using declared permissions. Unknown control on specifically flagged restricted connection is WARNING, not a general warning for all routes."
+    },
+    {
+      "indicator_id": "WALKING_DISTANCE",
+      "label": "Passenger walking distance",
+      "scope": "journey",
+      "unit": "m",
+      "calculation_method": "sum_route_edge_lengths_m",
+      "evaluation_kind": "benchmark_metric",
+      "candidate_evidence_expected": "geometric_proxy",
+      "benchmark_reference_id": "PROJECT_DISTANCE_TARGET",
+      "threshold": null,
+      "threshold_source_id": null,
+      "threshold_status": "PENDING_SELECTION",
+      "score_eligible": true,
+      "missing_or_unverified_result": "WARNING",
+      "applicability": {
+        "journey_types": [
+          "departure_domestic",
+          "departure_international"
+        ],
+        "project_jurisdiction": null
+      },
+      "notes": "Approved Phase 1 geometric proxies/speed assumptions can be PASS or FAIL if an applicable published threshold with exact citation or approved project target is set. Without a threshold, WARNING (no comparison)."
+    },
+    {
+      "indicator_id": "WALKING_TIME",
+      "label": "Passenger walking time",
+      "scope": "journey",
+      "unit": "s",
+      "calculation_method": "sum_edge_travel_time_s",
+      "evaluation_kind": "benchmark_metric",
+      "candidate_evidence_expected": "speed_assumption",
+      "benchmark_reference_id": "PROJECT_TIME_TARGET",
+      "threshold": null,
+      "threshold_source_id": null,
+      "threshold_status": "PENDING_SELECTION",
+      "score_eligible": true,
+      "missing_or_unverified_result": "WARNING",
+      "applicability": {
+        "journey_types": [
+          "departure_domestic",
+          "departure_international"
+        ],
+        "project_jurisdiction": null
+      },
+      "notes": "Approved Phase 1 geometric proxies/speed assumptions can be PASS or FAIL if an applicable published threshold with exact citation or approved project target is set. Without a threshold, WARNING (no comparison)."
+    },
+    {
+      "indicator_id": "GROSS_SPACE_AREA",
+      "label": "Space gross area",
+      "scope": "space",
+      "unit": "m2",
+      "calculation_method": "ifc_reported_area_or_geometry_area",
+      "evaluation_kind": "descriptive",
+      "candidate_evidence_expected": "ifc_quantity_or_approx",
+      "benchmark_reference_id": "NO_COMPARISON",
+      "threshold": null,
+      "threshold_source_id": null,
+      "threshold_status": "NOT_APPLICABLE",
+      "score_eligible": false,
+      "missing_or_unverified_result": "WARNING",
+      "applicability": {
+        "journey_types": [],
+        "project_jurisdiction": null
+      },
+      "notes": "Record as diagnostic, not a numeric performance score."
+    },
+    {
+      "indicator_id": "USABLE_SPACE_AREA",
+      "label": "Usable passenger area",
+      "scope": "space",
+      "unit": "m2",
+      "calculation_method": "net_walkable_area",
+      "evaluation_kind": "benchmark_metric",
+      "candidate_evidence_expected": "not_available",
+      "benchmark_reference_id": "PROJECT_USABLE_AREA_TARGET",
+      "threshold": null,
+      "threshold_source_id": null,
+      "threshold_status": "PENDING_SELECTION",
+      "score_eligible": true,
+      "missing_or_unverified_result": "WARNING",
+      "applicability": {
+        "journey_types": [],
+        "project_jurisdiction": null
+      },
+      "notes": "No numeric PASS/FAIL until an approved applicable threshold exists."
+    },
+    {
+      "indicator_id": "SPACE_CAPACITY",
+      "label": "Space capacity adequacy",
+      "scope": "space",
+      "unit": "passengers",
+      "calculation_method": "capacity_from_area_and_demand",
+      "evaluation_kind": "benchmark_metric",
+      "candidate_evidence_expected": "demand_missing",
+      "benchmark_reference_id": "LOS_AND_DEMAND_REQUIRED",
+      "threshold": null,
+      "threshold_source_id": null,
+      "threshold_status": "PENDING_SELECTION",
+      "score_eligible": true,
+      "missing_or_unverified_result": "WARNING",
+      "applicability": {
+        "journey_types": [],
+        "project_jurisdiction": null
+      },
+      "notes": "No numeric PASS/FAIL until an approved applicable threshold exists."
+    },
+    {
+      "indicator_id": "EFFECTIVE_WIDTH",
+      "label": "Effective circulation width",
+      "scope": "edge",
+      "unit": "m",
+      "calculation_method": "minimum_verified_clear_width",
+      "evaluation_kind": "benchmark_metric",
+      "candidate_evidence_expected": "not_verified",
+      "benchmark_reference_id": "PROJECT_WIDTH_TARGET",
+      "threshold": null,
+      "threshold_source_id": null,
+      "threshold_status": "PENDING_SELECTION",
+      "score_eligible": true,
+      "missing_or_unverified_result": "WARNING",
+      "applicability": {
+        "journey_types": [],
+        "project_jurisdiction": null
+      },
+      "notes": "No numeric PASS/FAIL until an approved applicable threshold exists."
+    },
+    {
+      "indicator_id": "VISIBILITY",
+      "label": "Wayfinding and visibility",
+      "scope": "journey",
+      "unit": "boolean",
+      "calculation_method": "visibility_graph_line_of_sight",
+      "evaluation_kind": "diagnostic",
+      "candidate_evidence_expected": "not_verified",
+      "benchmark_reference_id": "VISIBILITY_EVIDENCE_REQUIRED",
+      "threshold": null,
+      "threshold_source_id": null,
+      "threshold_status": "NOT_APPLICABLE",
+      "score_eligible": false,
+      "missing_or_unverified_result": "WARNING",
+      "applicability": {
+        "journey_types": [
+          "departure_domestic",
+          "departure_international"
+        ],
+        "project_jurisdiction": null
+      },
+      "notes": "If outside current evaluation scope, display as deferred diagnostic, not a candidate performance result. Assumed wayfinding does not prove measured visibility."
+    },
+    {
+      "indicator_id": "ACCESS_CONTROL",
+      "label": "Restricted connection access control",
+      "scope": "connection",
+      "unit": "boolean",
+      "calculation_method": "door_control_matches_access_rule",
+      "evaluation_kind": "rule_check",
+      "candidate_evidence_expected": "user_or_ifc_declaration",
+      "benchmark_reference_id": "ACCESS_POLICY_RULES",
+      "threshold": null,
+      "threshold_source_id": null,
+      "threshold_status": "PENDING_SELECTION",
+      "score_eligible": false,
+      "missing_or_unverified_result": "WARNING",
+      "applicability": {
+        "journey_types": [],
+        "project_jurisdiction": null
+      },
+      "notes": "Use project access policy and user declarations. Flag only specific unresolved restricted connections; no blanket permission warning."
+    },
+    {
+      "indicator_id": "GRAPH_CONNECTIONS",
+      "label": "Graph hop count",
+      "scope": "journey",
+      "unit": "count",
+      "calculation_method": "number_of_room_graph_hops",
+      "evaluation_kind": "diagnostic",
+      "candidate_evidence_expected": "graph_verified",
+      "benchmark_reference_id": "NO_COMPARISON",
+      "threshold": null,
+      "threshold_source_id": null,
+      "threshold_status": "NOT_APPLICABLE",
+      "score_eligible": false,
+      "missing_or_unverified_result": "WARNING",
+      "applicability": {
+        "journey_types": [
+          "departure_domestic",
+          "departure_international"
+        ],
+        "project_jurisdiction": null
+      },
+      "notes": "Record as diagnostic, not a numeric performance score."
+    }
+  ],
+  "benchmark_evidence_policy": {
+    "accepted_threshold_origins": [
+      "PUBLISHED_VERIFIED",
+      "PROJECT_APPROVED"
+    ],
+    "numeric_threshold_must_include": [
+      "value",
+      "unit",
+      "comparator",
+      "source_id",
+      "clause_or_project_approval",
+      "applicability"
+    ],
+    "missing_threshold_result": "WARNING",
+    "never_invent_thresholds": true
+  },
+  "assumption_policy": "Approved IFC-derived proxy geometry and user-declared access assumptions are legitimate design-stage evidence and do not by themselves trigger warnings."
+}

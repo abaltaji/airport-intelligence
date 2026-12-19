@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "scenario_label": "ILLUSTRATIVE_ONLY_NOT_MEASURED_AIRPORT_PERFORMANCE",
+  "holdrooms": [
+    {
+      "facility_id": "DEMO_HOLDROOM_01",
+      "space_id": "S_LOUNGE",
+      "facility_type": "holdroom",
+      "net_usable_area_m2": 200,
+      "seated_passengers": 120,
+      "standing_passengers": 50,
+      "level_of_service": "B/C",
+      "input_source": "ILLUSTRATIVE_SCENARIO",
+      "note": "Demonstration input only; gross IFC space area is not used as usable area."
+    }
+  ],
+  "processing_facilities": [
+    {
+      "facility_id": "DEMO_SECURITY_01",
+      "space_id": "S_SEC",
+      "facility_type": "security_screening",
+      "peak_demand_passengers_per_hour": 800,
+      "service_capacity_passengers_per_hour": 750,
+      "target_source_id": "DEMO_PROJECT_CAPACITY_TARGET",
+      "input_source": "ILLUSTRATIVE_SCENARIO",
+      "note": "Assumed service capacity and design demand for demonstration; not a published ACRP/IATA capacity standard."
+    }
+  ]
+}

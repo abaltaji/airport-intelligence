@@ -1,0 +1,206 @@
+{
+  "scoring_version": "1.0",
+  "candidate_id": "departure_test",
+  "evaluation_scope": "PHASE1_CONCEPTUAL_DESIGN",
+  "status": "WARNING",
+  "mandatory_gates": {
+    "result": "PASS",
+    "counts": {
+      "PASS": 5,
+      "FAIL": 0,
+      "WARNING": 0
+    },
+    "tested_checks": 5,
+    "note": "Only present checks evaluated; untested bypass/security permissions are not certified."
+  },
+  "categories": {
+    "journey_efficiency": {
+      "label": "Passenger journey efficiency",
+      "weight": 0.45,
+      "coverage_fraction": 0.0,
+      "score": null,
+      "partial_index": null,
+      "result": "WARNING",
+      "indicators": [
+        {
+          "journey_id": "non_checkin",
+          "metric": "distance_m",
+          "weight_in_category": 0.25,
+          "result": "WARNING",
+          "reason": "NO_APPLICABLE_NUMERIC_COMPARISON",
+          "index": null
+        },
+        {
+          "journey_id": "non_checkin",
+          "metric": "walking_time_min",
+          "weight_in_category": 0.25,
+          "result": "WARNING",
+          "reason": "NO_APPLICABLE_NUMERIC_COMPARISON",
+          "index": null
+        },
+        {
+          "journey_id": "checkin_required",
+          "metric": "distance_m",
+          "weight_in_category": 0.25,
+          "result": "WARNING",
+          "reason": "NO_APPLICABLE_NUMERIC_COMPARISON",
+          "index": null
+        },
+        {
+          "journey_id": "checkin_required",
+          "metric": "walking_time_min",
+          "weight_in_category": 0.25,
+          "result": "WARNING",
+          "reason": "NO_APPLICABLE_NUMERIC_COMPARISON",
+          "index": null
+        }
+      ]
+    },
+    "spatial_adequacy": {
+      "label": "Spatial adequacy",
+      "weight": 0.35,
+      "coverage_fraction": 0.0,
+      "score": null,
+      "partial_index": null,
+      "result": "WARNING",
+      "indicators": [
+        {
+          "metric": "usable_area_per_passenger_m2",
+          "weight_in_category": 1.0,
+          "result": "WARNING",
+          "reason": "REQUIRED_FACILITY_MEASUREMENT_OR_MATCHED_BENCHMARK_MISSING",
+          "index": null
+        }
+      ]
+    },
+    "processing_capacity": {
+      "label": "Processing capacity",
+      "weight": 0.2,
+      "coverage_fraction": 0.0,
+      "score": null,
+      "partial_index": null,
+      "result": "WARNING",
+      "indicators": [
+        {
+          "metric": "processing_capacity_passengers_per_hour",
+          "weight_in_category": 1.0,
+          "result": "WARNING",
+          "reason": "REQUIRED_FACILITY_MEASUREMENT_OR_MATCHED_BENCHMARK_MISSING",
+          "index": null
+        }
+      ]
+    }
+  },
+  "numeric_coverage_fraction": 0.0,
+  "numeric_score": null,
+  "overall_score": null,
+  "score_state": "INCOMPLETE_COMPARABLE_COVERAGE_OR_GATE",
+  "reportable_metrics": {
+    "journeys": [
+      {
+        "journey_id": "non_checkin",
+        "journey_scope": "entrance_to_gate",
+        "movement_mode": "walking",
+        "ordered_stops": [
+          "ENT",
+          "HALL",
+          "PRESEC",
+          "SEC",
+          "POSTSEC",
+          "PASS",
+          "PIER",
+          "GATE"
+        ],
+        "distance_m": 118.825,
+        "walking_time_min": 1.8,
+        "route_found": true,
+        "distance_evidence": "IFC-derived geometric proxy approved for Phase 1",
+        "speed_assumption_mps": 1.1,
+        "geometry_screening": "OBSTACLE_AWARE_GEOMETRY_DIAGNOSTIC"
+      },
+      {
+        "journey_id": "checkin_required",
+        "journey_scope": "entrance_to_gate",
+        "movement_mode": "walking",
+        "ordered_stops": [
+          "ENT",
+          "CHECK",
+          "SEC",
+          "PASS",
+          "GATE"
+        ],
+        "distance_m": 140.045,
+        "walking_time_min": 2.122,
+        "route_found": true,
+        "distance_evidence": "IFC-derived geometric proxy approved for Phase 1",
+        "speed_assumption_mps": 1.1,
+        "geometry_screening": "OBSTACLE_AWARE_GEOMETRY_DIAGNOSTIC"
+      }
+    ],
+    "functional_checks": [
+      {
+        "indicator_id": "ROUTE_REACHABILITY_non_checkin",
+        "result": "PASS",
+        "explanation": "A door-based journey path is supplied for this scenario.",
+        "evidence": "IFC-derived waypoint network, design-stage proxy"
+      },
+      {
+        "indicator_id": "CHECKPOINT_ORDER_non_checkin",
+        "result": "PASS",
+        "explanation": "Required checkpoint sequence is represented in the scenario route.",
+        "required": [
+          "ENT",
+          "SEC",
+          "PASS",
+          "GATE"
+        ],
+        "observed": [
+          "ENT",
+          "HALL",
+          "PRESEC",
+          "SEC",
+          "POSTSEC",
+          "PASS",
+          "PIER",
+          "GATE"
+        ],
+        "evidence": "User-adopted design-stage departure sequence; not proof against bypass alternatives"
+      },
+      {
+        "indicator_id": "ROUTE_REACHABILITY_checkin_required",
+        "result": "PASS",
+        "explanation": "A door-based journey path is supplied for this scenario.",
+        "evidence": "IFC-derived waypoint network, design-stage proxy"
+      },
+      {
+        "indicator_id": "CHECKPOINT_ORDER_checkin_required",
+        "result": "PASS",
+        "explanation": "Required checkpoint sequence is represented in the scenario route.",
+        "required": [
+          "ENT",
+          "CHECK",
+          "SEC",
+          "PASS",
+          "GATE"
+        ],
+        "observed": [
+          "ENT",
+          "CHECK",
+          "SEC",
+          "PASS",
+          "GATE"
+        ],
+        "evidence": "User-adopted design-stage departure sequence; not proof against bypass alternatives"
+      },
+      {
+        "indicator_id": "ROUTE_NETWORK_CONNECTIVITY",
+        "result": "PASS",
+        "explanation": "An Entrance-to-Gate path exists in the candidate directed room graph.",
+        "evidence": "Candidate directed adjacency"
+      }
+    ]
+  },
+  "scoring_method": "Threshold-attainment index; researcher-defined category weights and normalized comparison indices.",
+  "assumptions": "Approved design-stage IFC-derived geometric proxies retained without automatic warning.",
+  "published_vs_project": "Published benchmarks applied only to matching journey/facility. Project targets are distinctly sourced."
+}

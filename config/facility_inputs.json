@@ -1,0 +1,6 @@
+{
+  "version": "1.0",
+  "note": "Provide facility-specific usable area and passenger demand. No missing values are inferred from gross IFC room areas.",
+  "holdrooms": [],
+  "processing_facilities": []
+}

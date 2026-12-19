@@ -1,0 +1,59 @@
+{
+  "vocabulary_version": "1.0",
+  "purpose": "Illustrative multilingual alias dictionary for candidate extraction; use contextual review for ambiguous terms.",
+  "aliases": {
+    "checkin_hall": [
+      "Check-in Hall",
+      "Check In Area",
+      "Departure Registration Zone",
+      "صالة إنهاء إجراءات السفر"
+    ],
+    "security_screening": [
+      "Passenger Screening",
+      "Security Check",
+      "نقطة التفتيش الأمني"
+    ],
+    "immigration": [
+      "Passport Control",
+      "Border Control",
+      "الجوازات"
+    ],
+    "boarding_gate": [
+      "Gate",
+      "Boarding Gate",
+      "بوابة الصعود"
+    ],
+    "toilet": [
+      "WC",
+      "Restroom",
+      "Washroom",
+      "Toilet",
+      "دورات المياه"
+    ],
+    "retail": [
+      "Duty Free",
+      "Retail Shop",
+      "محلات تجارية"
+    ],
+    "mechanical_room": [
+      "MEP Room",
+      "Plant Room",
+      "Mechanical Room",
+      "غرفة ميكانيكية"
+    ]
+  },
+  "ambiguities": [
+    {
+      "term": "Processing Area",
+      "reason": "May be security, check-in, immigration or other processing"
+    },
+    {
+      "term": "Registration",
+      "reason": "Not always passenger airline check-in"
+    },
+    {
+      "term": "Passport Control",
+      "reason": "Entry versus exit immigration must be determined by journey and location"
+    }
+  ]
+}

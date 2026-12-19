@@ -1,0 +1,8 @@
+{
+  "design_hour_departing_passengers": 600,
+  "assumed_corridor_clear_width_m": 2.0,
+  "assumed_flow_capacity_passengers_per_hour_per_m": 250,
+  "risk_utilization_warning": 0.75,
+  "risk_utilization_high": 1.0,
+  "delay_factor_minutes_per_excess_capacity": 2.0
+}

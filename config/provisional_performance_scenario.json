@@ -1,0 +1,20 @@
+{
+  "scenario_id": "TYPICAL_BUSY_ILLUSTRATIVE_SPACE_AND_CAPACITY",
+  "evidence_class": "PROVISIONAL_USER_EDITABLE_ASSUMPTIONS",
+  "assumed_checkin_counters": 6,
+  "assumed_checkin_passengers_per_counter_hour": 20,
+  "assumed_security_lanes": 3,
+  "assumed_security_passengers_per_lane_hour": 80,
+  "assumed_holdroom_occupancy_passengers": 150,
+  "assumed_seated_fraction": 0.7,
+  "assumed_usable_area_fraction_of_exported_area": 0.75,
+  "acrp_25_los_bc_seated_m2_per_passenger": 1.39,
+  "acrp_25_los_bc_standing_m2_per_passenger": 0.93,
+  "notes": [
+    "ALL demand, equipment, occupancy mix, operating rates and usable area fractions are illustrative assumptions, not verified from IFC.",
+    "The published ACRP holdroom criteria apply only to a holdroom/boarding waiting area and actual usable space; the departure lounge is used only as a concept-stage proxy.",
+    "Do not call the provisional scenario results official compliance or measured airport operating capacity.",
+    "All installed check-in positions and security lanes are assumed operating. Operational times use config/typical_busy_operation.json; keep counts consistent."
+  ],
+  "typical_busy_passengers_per_hour": 600
+}

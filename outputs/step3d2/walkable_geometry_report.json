@@ -1,0 +1,962 @@
+{
+  "source": "IFC_WORLD_GEOMETRY_MESH_AND_HASH_MATCHED_SPACE_FOOTPRINTS",
+  "status": "OBSTACLE_AWARE_GEOMETRY_DIAGNOSTIC",
+  "obstacle_entities_examined": 13,
+  "obstacle_meshes_extracted": 13,
+  "obstacle_extraction_failures": [],
+  "clearance_radius_m": 0.25,
+  "room_count": 12,
+  "door_candidate_count": 11,
+  "room_route_pairs": 36,
+  "route_status_counts": {
+    "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES": 36
+  },
+  "room_routes": [
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 9.812,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          -5.392,
+          0.691
+        ],
+        [
+          4.358,
+          1.791
+        ]
+      ],
+      "routing_vertices_checked": 6,
+      "space_id": "S_ENT",
+      "from_point": "anchor",
+      "to_point": "1661",
+      "obstacle_ifc_ids": [
+        761,
+        818
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 7.728,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          12.708,
+          0.691
+        ],
+        [
+          5.05843,
+          1.791
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_HALL",
+      "from_point": "anchor",
+      "to_point": "1661",
+      "obstacle_ifc_ids": [
+        818,
+        886
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 9.824,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          12.708,
+          0.691
+        ],
+        [
+          11.508,
+          10.441
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_HALL",
+      "from_point": "anchor",
+      "to_point": "1736",
+      "obstacle_ifc_ids": [
+        818,
+        886
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 7.805,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          12.708,
+          0.691
+        ],
+        [
+          20.358,
+          2.241
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_HALL",
+      "from_point": "anchor",
+      "to_point": "1773",
+      "obstacle_ifc_ids": [
+        818,
+        886
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 10.79,
+      "portal_offset_m": [
+        0.25,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          5.05843,
+          1.791
+        ],
+        [
+          11.508,
+          10.441
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_HALL",
+      "from_point": "1661",
+      "to_point": "1736",
+      "obstacle_ifc_ids": [
+        818,
+        886
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 15.306,
+      "portal_offset_m": [
+        0.25,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          5.05843,
+          1.791
+        ],
+        [
+          20.358,
+          2.241
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_HALL",
+      "from_point": "1661",
+      "to_point": "1773",
+      "obstacle_ifc_ids": [
+        818,
+        886
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 12.065,
+      "portal_offset_m": [
+        0.25,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          11.508,
+          10.441
+        ],
+        [
+          20.358,
+          2.241
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_HALL",
+      "from_point": "1736",
+      "to_point": "1773",
+      "obstacle_ifc_ids": [
+        818,
+        886
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 6.342,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          27.208,
+          0.691
+        ],
+        [
+          21.05843,
+          2.241
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_PRESEC",
+      "from_point": "anchor",
+      "to_point": "1773",
+      "obstacle_ifc_ids": [
+        818,
+        974
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 9.85,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          27.208,
+          0.691
+        ],
+        [
+          25.808,
+          10.441
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_PRESEC",
+      "from_point": "anchor",
+      "to_point": "1810",
+      "obstacle_ifc_ids": [
+        818,
+        974
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 6.151,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          27.208,
+          0.691
+        ],
+        [
+          33.358,
+          0.791
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_PRESEC",
+      "from_point": "anchor",
+      "to_point": "1846",
+      "obstacle_ifc_ids": [
+        818,
+        974
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 9.476,
+      "portal_offset_m": [
+        0.25,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          21.05843,
+          2.241
+        ],
+        [
+          25.808,
+          10.441
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_PRESEC",
+      "from_point": "1773",
+      "to_point": "1810",
+      "obstacle_ifc_ids": [
+        818,
+        974
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 12.385,
+      "portal_offset_m": [
+        0.25,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          21.05843,
+          2.241
+        ],
+        [
+          33.358,
+          0.791
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_PRESEC",
+      "from_point": "1773",
+      "to_point": "1846",
+      "obstacle_ifc_ids": [
+        818,
+        974
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 12.253,
+      "portal_offset_m": [
+        0.25,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          25.808,
+          10.441
+        ],
+        [
+          33.358,
+          0.791
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_PRESEC",
+      "from_point": "1810",
+      "to_point": "1846",
+      "obstacle_ifc_ids": [
+        818,
+        974
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 6.65,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          40.708,
+          0.691
+        ],
+        [
+          34.05843,
+          0.791
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_SEC",
+      "from_point": "anchor",
+      "to_point": "1846",
+      "obstacle_ifc_ids": [
+        818,
+        1062
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 6.711,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          40.708,
+          0.691
+        ],
+        [
+          47.358,
+          -0.209
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_SEC",
+      "from_point": "anchor",
+      "to_point": "1883",
+      "obstacle_ifc_ids": [
+        818,
+        1062
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 13.337,
+      "portal_offset_m": [
+        0.25,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          34.05843,
+          0.791
+        ],
+        [
+          47.358,
+          -0.209
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_SEC",
+      "from_point": "1846",
+      "to_point": "1883",
+      "obstacle_ifc_ids": [
+        818,
+        1062
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 7.702,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          55.708,
+          0.691
+        ],
+        [
+          48.05843,
+          -0.209
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_POSTSEC",
+      "from_point": "anchor",
+      "to_point": "1883",
+      "obstacle_ifc_ids": [
+        818,
+        1150
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 9.953,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          55.708,
+          0.691
+        ],
+        [
+          53.708,
+          10.441
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_POSTSEC",
+      "from_point": "anchor",
+      "to_point": "1920",
+      "obstacle_ifc_ids": [
+        818,
+        1150
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 7.703,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          55.708,
+          0.691
+        ],
+        [
+          63.358,
+          -0.209
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_POSTSEC",
+      "from_point": "anchor",
+      "to_point": "1956",
+      "obstacle_ifc_ids": [
+        818,
+        1150
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 12.056,
+      "portal_offset_m": [
+        0.25,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          48.05843,
+          -0.209
+        ],
+        [
+          53.708,
+          10.441
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_POSTSEC",
+      "from_point": "1883",
+      "to_point": "1920",
+      "obstacle_ifc_ids": [
+        818,
+        1150
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 15.3,
+      "portal_offset_m": [
+        0.25,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          48.05843,
+          -0.209
+        ],
+        [
+          63.358,
+          -0.209
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_POSTSEC",
+      "from_point": "1883",
+      "to_point": "1956",
+      "obstacle_ifc_ids": [
+        818,
+        1150
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 14.372,
+      "portal_offset_m": [
+        0.25,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          53.708,
+          10.441
+        ],
+        [
+          63.358,
+          -0.209
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_POSTSEC",
+      "from_point": "1920",
+      "to_point": "1956",
+      "obstacle_ifc_ids": [
+        818,
+        1150
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 8.696,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          72.708,
+          0.691
+        ],
+        [
+          64.05843,
+          -0.209
+        ]
+      ],
+      "routing_vertices_checked": 14,
+      "space_id": "S_PASS",
+      "from_point": "anchor",
+      "to_point": "1956",
+      "obstacle_ifc_ids": [
+        818,
+        1249
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 8.878,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          72.708,
+          0.691
+        ],
+        [
+          81.358,
+          -1.309
+        ]
+      ],
+      "routing_vertices_checked": 14,
+      "space_id": "S_PASS",
+      "from_point": "anchor",
+      "to_point": "1993",
+      "obstacle_ifc_ids": [
+        818,
+        1249
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 10.215,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          72.708,
+          0.691
+        ],
+        [
+          75.758,
+          -9.0585
+        ]
+      ],
+      "routing_vertices_checked": 14,
+      "space_id": "S_PASS",
+      "from_point": "anchor",
+      "to_point": "2030",
+      "obstacle_ifc_ids": [
+        818,
+        1249
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 17.335,
+      "portal_offset_m": [
+        0.25,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          64.05843,
+          -0.209
+        ],
+        [
+          81.358,
+          -1.309
+        ]
+      ],
+      "routing_vertices_checked": 14,
+      "space_id": "S_PASS",
+      "from_point": "1956",
+      "to_point": "1993",
+      "obstacle_ifc_ids": [
+        818,
+        1249
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 14.669,
+      "portal_offset_m": [
+        0.25,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          64.05843,
+          -0.209
+        ],
+        [
+          75.758,
+          -9.0585
+        ]
+      ],
+      "routing_vertices_checked": 14,
+      "space_id": "S_PASS",
+      "from_point": "1956",
+      "to_point": "2030",
+      "obstacle_ifc_ids": [
+        818,
+        1249
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 9.561,
+      "portal_offset_m": [
+        0.25,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          81.358,
+          -1.309
+        ],
+        [
+          75.758,
+          -9.0585
+        ]
+      ],
+      "routing_vertices_checked": 14,
+      "space_id": "S_PASS",
+      "from_point": "1993",
+      "to_point": "2030",
+      "obstacle_ifc_ids": [
+        818,
+        1249
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 9.366,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          91.208,
+          0.691
+        ],
+        [
+          82.05843,
+          -1.309
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_LOUNGE",
+      "from_point": "anchor",
+      "to_point": "1993",
+      "obstacle_ifc_ids": [
+        818,
+        1361
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 10.717,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          12.708,
+          21.791
+        ],
+        [
+          11.508,
+          11.1415
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_CHECK",
+      "from_point": "anchor",
+      "to_point": "1736",
+      "obstacle_ifc_ids": [
+        674,
+        886
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 10.741,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          27.208,
+          21.791
+        ],
+        [
+          25.808,
+          11.1415
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_WC",
+      "from_point": "anchor",
+      "to_point": "1810",
+      "obstacle_ifc_ids": [
+        674,
+        974
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 10.836,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          55.708,
+          21.791
+        ],
+        [
+          53.708,
+          11.1415
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_CAFE",
+      "from_point": "anchor",
+      "to_point": "1920",
+      "obstacle_ifc_ids": [
+        674,
+        1150
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 10.598,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          72.708,
+          -19.909
+        ],
+        [
+          75.758,
+          -9.759
+        ]
+      ],
+      "routing_vertices_checked": 6,
+      "space_id": "S_PIER",
+      "from_point": "anchor",
+      "to_point": "2030",
+      "obstacle_ifc_ids": [
+        1249,
+        1549
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 8.678,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          72.708,
+          -19.909
+        ],
+        [
+          81.358,
+          -19.209
+        ]
+      ],
+      "routing_vertices_checked": 6,
+      "space_id": "S_PIER",
+      "from_point": "anchor",
+      "to_point": "2067",
+      "obstacle_ifc_ids": [
+        1249,
+        1549
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 10.985,
+      "portal_offset_m": [
+        0.25,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          75.758,
+          -9.759
+        ],
+        [
+          81.358,
+          -19.209
+        ]
+      ],
+      "routing_vertices_checked": 6,
+      "space_id": "S_PIER",
+      "from_point": "2030",
+      "to_point": "2067",
+      "obstacle_ifc_ids": [
+        1249,
+        1549
+      ]
+    },
+    {
+      "status": "CLEAR_AGAINST_MODELED_PLAN_OBSTACLES",
+      "interior_length_m": 9.176,
+      "portal_offset_m": [
+        0.0,
+        0.25
+      ],
+      "polyline_xy_m": [
+        [
+          91.208,
+          -19.909
+        ],
+        [
+          82.05843,
+          -19.209
+        ]
+      ],
+      "routing_vertices_checked": 10,
+      "space_id": "S_GATE",
+      "from_point": "anchor",
+      "to_point": "2067",
+      "obstacle_ifc_ids": [
+        1361,
+        1549
+      ]
+    }
+  ],
+  "benchmark_score_allowed": false,
+  "limitations": [
+    "Room footprints use previously extracted bounding rectangles; complex room boundaries may be approximated.",
+    "Wall/column/furniture mesh extraction is checked only where represented in IFC.",
+    "Clear local paths do not certify door operability or pedestrian permissions.",
+    "Door portal projection and floor elevation require independent verification.",
+    "A nominal 0–2m obstacle mesh filter is not full 3D wheelchair or luggage clearance validation.",
+    "No journey-time, queue or corridor-throughput benchmark scoring is authorized."
+  ],
+  "ifc_sha256": "cb9bdbf0d082b2fab848fd80635045b93e63ce4154e43166b78a562055d13ee4"
+}

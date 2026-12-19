@@ -1,0 +1,291 @@
+{
+  "connections": [
+    {
+      "door_ifc_id": 1661,
+      "opening_ifc_id": 2578,
+      "host_wall_ifc_id": 886,
+      "space_candidates": [
+        {
+          "space_id": "S_ENT",
+          "distance_to_boundary_m": 0.0
+        },
+        {
+          "space_id": "S_HALL",
+          "distance_to_boundary_m": 0.2
+        }
+      ],
+      "door_origin_m": [
+        4.608,
+        1.791,
+        0.0
+      ],
+      "nominal_ifc_width_m": 3.1,
+      "status": "GEOMETRICALLY_SUPPORTED_PAIR_UNVERIFIED_TRAVERSAL",
+      "space_pair": [
+        "ENT",
+        "HALL"
+      ]
+    },
+    {
+      "door_ifc_id": 1736,
+      "opening_ifc_id": 2498,
+      "host_wall_ifc_id": 674,
+      "space_candidates": [
+        {
+          "space_id": "S_HALL",
+          "distance_to_boundary_m": 0.0
+        },
+        {
+          "space_id": "S_CHECK",
+          "distance_to_boundary_m": 0.2
+        }
+      ],
+      "door_origin_m": [
+        11.508,
+        10.691,
+        0.0
+      ],
+      "nominal_ifc_width_m": 3.1,
+      "status": "GEOMETRICALLY_SUPPORTED_PAIR_UNVERIFIED_TRAVERSAL",
+      "space_pair": [
+        "CHECK",
+        "HALL"
+      ]
+    },
+    {
+      "door_ifc_id": 1773,
+      "opening_ifc_id": 2598,
+      "host_wall_ifc_id": 974,
+      "space_candidates": [
+        {
+          "space_id": "S_HALL",
+          "distance_to_boundary_m": 0.0
+        },
+        {
+          "space_id": "S_PRESEC",
+          "distance_to_boundary_m": 0.2
+        }
+      ],
+      "door_origin_m": [
+        20.608,
+        2.241,
+        0.0
+      ],
+      "nominal_ifc_width_m": 3.1,
+      "status": "GEOMETRICALLY_SUPPORTED_PAIR_UNVERIFIED_TRAVERSAL",
+      "space_pair": [
+        "HALL",
+        "PRESEC"
+      ]
+    },
+    {
+      "door_ifc_id": 1810,
+      "opening_ifc_id": 2518,
+      "host_wall_ifc_id": 674,
+      "space_candidates": [
+        {
+          "space_id": "S_PRESEC",
+          "distance_to_boundary_m": 0.0
+        },
+        {
+          "space_id": "S_WC",
+          "distance_to_boundary_m": 0.2
+        }
+      ],
+      "door_origin_m": [
+        25.808,
+        10.691,
+        0.0
+      ],
+      "nominal_ifc_width_m": 3.1,
+      "status": "GEOMETRICALLY_SUPPORTED_PAIR_UNVERIFIED_TRAVERSAL",
+      "space_pair": [
+        "PRESEC",
+        "WC"
+      ]
+    },
+    {
+      "door_ifc_id": 1846,
+      "opening_ifc_id": 2618,
+      "host_wall_ifc_id": 1062,
+      "space_candidates": [
+        {
+          "space_id": "S_PRESEC",
+          "distance_to_boundary_m": 0.0
+        },
+        {
+          "space_id": "S_SEC",
+          "distance_to_boundary_m": 0.2
+        }
+      ],
+      "door_origin_m": [
+        33.608,
+        0.791,
+        0.0
+      ],
+      "nominal_ifc_width_m": 3.1,
+      "status": "GEOMETRICALLY_SUPPORTED_PAIR_UNVERIFIED_TRAVERSAL",
+      "space_pair": [
+        "PRESEC",
+        "SEC"
+      ]
+    },
+    {
+      "door_ifc_id": 1883,
+      "opening_ifc_id": 2638,
+      "host_wall_ifc_id": 1150,
+      "space_candidates": [
+        {
+          "space_id": "S_SEC",
+          "distance_to_boundary_m": 0.0
+        },
+        {
+          "space_id": "S_POSTSEC",
+          "distance_to_boundary_m": 0.2
+        }
+      ],
+      "door_origin_m": [
+        47.608,
+        -0.209,
+        0.0
+      ],
+      "nominal_ifc_width_m": 3.1,
+      "status": "GEOMETRICALLY_SUPPORTED_PAIR_UNVERIFIED_TRAVERSAL",
+      "space_pair": [
+        "POSTSEC",
+        "SEC"
+      ]
+    },
+    {
+      "door_ifc_id": 1920,
+      "opening_ifc_id": 2538,
+      "host_wall_ifc_id": 674,
+      "space_candidates": [
+        {
+          "space_id": "S_POSTSEC",
+          "distance_to_boundary_m": 0.0
+        },
+        {
+          "space_id": "S_CAFE",
+          "distance_to_boundary_m": 0.2
+        }
+      ],
+      "door_origin_m": [
+        53.708,
+        10.691,
+        0.0
+      ],
+      "nominal_ifc_width_m": 3.1,
+      "status": "GEOMETRICALLY_SUPPORTED_PAIR_UNVERIFIED_TRAVERSAL",
+      "space_pair": [
+        "CAFE",
+        "POSTSEC"
+      ]
+    },
+    {
+      "door_ifc_id": 1956,
+      "opening_ifc_id": 2658,
+      "host_wall_ifc_id": 1249,
+      "space_candidates": [
+        {
+          "space_id": "S_POSTSEC",
+          "distance_to_boundary_m": 0.0
+        },
+        {
+          "space_id": "S_PASS",
+          "distance_to_boundary_m": 0.2
+        }
+      ],
+      "door_origin_m": [
+        63.608,
+        -0.209,
+        0.0
+      ],
+      "nominal_ifc_width_m": 3.1,
+      "status": "GEOMETRICALLY_SUPPORTED_PAIR_UNVERIFIED_TRAVERSAL",
+      "space_pair": [
+        "PASS",
+        "POSTSEC"
+      ]
+    },
+    {
+      "door_ifc_id": 1993,
+      "opening_ifc_id": 2678,
+      "host_wall_ifc_id": 1361,
+      "space_candidates": [
+        {
+          "space_id": "S_PASS",
+          "distance_to_boundary_m": 0.0
+        },
+        {
+          "space_id": "S_LOUNGE",
+          "distance_to_boundary_m": 0.2
+        }
+      ],
+      "door_origin_m": [
+        81.608,
+        -1.309,
+        0.0
+      ],
+      "nominal_ifc_width_m": 3.1,
+      "status": "GEOMETRICALLY_SUPPORTED_PAIR_UNVERIFIED_TRAVERSAL",
+      "space_pair": [
+        "LOUNGE",
+        "PASS"
+      ]
+    },
+    {
+      "door_ifc_id": 2030,
+      "opening_ifc_id": 2558,
+      "host_wall_ifc_id": 818,
+      "space_candidates": [
+        {
+          "space_id": "S_PASS",
+          "distance_to_boundary_m": 0.0
+        },
+        {
+          "space_id": "S_PIER",
+          "distance_to_boundary_m": 0.2
+        }
+      ],
+      "door_origin_m": [
+        75.758,
+        -9.309,
+        0.0
+      ],
+      "nominal_ifc_width_m": 3.1,
+      "status": "GEOMETRICALLY_SUPPORTED_PAIR_UNVERIFIED_TRAVERSAL",
+      "space_pair": [
+        "PASS",
+        "PIER"
+      ]
+    },
+    {
+      "door_ifc_id": 2067,
+      "opening_ifc_id": 2698,
+      "host_wall_ifc_id": 1361,
+      "space_candidates": [
+        {
+          "space_id": "S_PIER",
+          "distance_to_boundary_m": 0.0
+        },
+        {
+          "space_id": "S_GATE",
+          "distance_to_boundary_m": 0.2
+        }
+      ],
+      "door_origin_m": [
+        81.608,
+        -19.209,
+        0.0
+      ],
+      "nominal_ifc_width_m": 3.1,
+      "status": "GEOMETRICALLY_SUPPORTED_PAIR_UNVERIFIED_TRAVERSAL",
+      "space_pair": [
+        "GATE",
+        "PIER"
+      ]
+    }
+  ],
+  "needs_review": []
+}

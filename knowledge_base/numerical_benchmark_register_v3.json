@@ -1,0 +1,219 @@
+{
+  "register_version": "3.0",
+  "application_version": "0.9.3",
+  "scope": "Full-service departure journey, design-stage passenger spatial and circulation performance",
+  "distance_policy": "Descriptive only; no distance threshold or penalty",
+  "weights": {
+    "journey_efficiency": 60,
+    "spatial_comfort": 40
+  },
+  "benchmarks": [
+    {
+      "benchmark_id": "TOTAL_JOURNEY",
+      "metric": "Full-service total mandatory journey",
+      "value": 45,
+      "unit": "min",
+      "scope": "Full-service departure design scenario",
+      "source_id": "IATA GPS 2025 p.13, adopted passenger-expectation target"
+    },
+    {
+      "benchmark_id": "LOS_HALL",
+      "metric": "Departure hall",
+      "value": 2,
+      "unit": "m²/pax",
+      "scope": "Full-service departure design scenario",
+      "source_id": "Di Mascio et al. 2020 Table 3"
+    },
+    {
+      "benchmark_id": "LOS_CHECKIN",
+      "metric": "Check-in queue",
+      "value": 1.3,
+      "unit": "m²/pax",
+      "scope": "Full-service departure design scenario",
+      "source_id": "Di Mascio et al. 2020 Table 3"
+    },
+    {
+      "benchmark_id": "LOS_SECURITY",
+      "metric": "Security queue",
+      "value": 1,
+      "unit": "m²/pax",
+      "scope": "Full-service departure design scenario",
+      "source_id": "Di Mascio et al. 2020 Table 3"
+    },
+    {
+      "benchmark_id": "LOS_PASSPORT",
+      "metric": "Passport queue",
+      "value": 1,
+      "unit": "m²/pax",
+      "scope": "Full-service departure design scenario",
+      "source_id": "Di Mascio et al. 2020 Table 3"
+    },
+    {
+      "benchmark_id": "LOS_SEATED",
+      "metric": "Holdroom seated",
+      "value": 1.5,
+      "unit": "m²/pax",
+      "scope": "Full-service departure design scenario",
+      "source_id": "Di Mascio et al. 2020 Table 3"
+    },
+    {
+      "benchmark_id": "LOS_STANDING",
+      "metric": "Holdroom standing",
+      "value": 1,
+      "unit": "m²/pax",
+      "scope": "Full-service departure design scenario",
+      "source_id": "Di Mascio et al. 2020 Table 3"
+    },
+    {
+      "benchmark_id": "SEATING_TARGET",
+      "metric": "Seated share",
+      "value": 70,
+      "unit": "%",
+      "scope": "Full-service departure design scenario",
+      "source_id": "Adopted upper end of 50–70% range"
+    },
+    {
+      "benchmark_id": "QUEUE_CHECKIN",
+      "metric": "Check-in queue midpoint",
+      "value": 15,
+      "unit": "min",
+      "scope": "Full-service departure design scenario",
+      "source_id": "Optimum 10–20 min; midpoint adopted"
+    },
+    {
+      "benchmark_id": "QUEUE_SCREENING",
+      "metric": "Screening queue midpoint",
+      "value": 7.5,
+      "unit": "min",
+      "scope": "Full-service departure design scenario",
+      "source_id": "Optimum 5–10 min; midpoint adopted"
+    },
+    {
+      "benchmark_id": "QUEUE_PASSPORT",
+      "metric": "Passport queue midpoint",
+      "value": 7.5,
+      "unit": "min",
+      "scope": "Full-service departure design scenario",
+      "source_id": "Optimum 5–10 min; midpoint adopted"
+    },
+    {
+      "benchmark_id": "QUEUE_INITIAL",
+      "metric": "Initial screening queue",
+      "value": 5,
+      "unit": "min",
+      "scope": "Full-service departure design scenario",
+      "source_id": "Adopted assumption, not independent verified standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IATA Global Passenger Survey 2025, p. 13",
+      "contribution": "45 minutes: desired gate arrival time for checked-baggage passengers; adopted target, not regulation",
+      "url": "https://www.iata.org/contentassets/06c4cf2ba09649008de86be7898af8fa/presentations-2025/global-passenger-survey-gps---results_nick-careen.pdf"
+    },
+    {
+      "title": "Di Mascio, Moretti & Piacitelli (2020), Table 3",
+      "contribution": "Optimum LoS area minima and queue ranges; service rates are adopted case-study assumptions",
+      "url": "https://doi.org/10.3390/su12218784"
+    },
+    {
+      "title": "ACRP Report 25, Volume 2",
+      "contribution": "Aggregate terminal facility sizing and queue calculations",
+      "url": "https://crp.trb.org/acrpwebresource2/acrp-report-25-airport-passenger-terminal-planning-and-design-volume-2-spreadsheet-models-and-users-guide/"
+    },
+    {
+      "title": "ACRP Report 82",
+      "contribution": "Design-day/peak-period profile method; does not establish our provisional hourly factors",
+      "url": "https://crp.trb.org/acrpwebresource2/acrp-report-82-preparing-peak-period-and-operational-profiles-guidebook/"
+    },
+    {
+      "title": "Freeman (1978–79)",
+      "contribution": "Degree, closeness, betweenness",
+      "url": "https://doi.org/10.1016/0378-8733(78)90021-7"
+    },
+    {
+      "title": "Turner et al. (2001)",
+      "contribution": "Visibility graphs and isovists",
+      "url": "https://doi.org/10.1068/b2684"
+    },
+    {
+      "title": "ACRP Report 67",
+      "contribution": "Passenger conveyance systems; fixed speeds are study assumptions",
+      "url": "https://www.nationalacademies.org/publications/22775"
+    },
+    {
+      "title": "Optimization of resource demand for passenger services at airports (2020)",
+      "contribution": "Stuttgart entrance arrival distribution, mean 89 min and SD 26 min; adopted case-study assumption",
+      "url": "https://doi.org/10.1186/s12544-020-00446-2"
+    },
+    {
+      "title": "Wirz et al. (2013), Probing crowd density through smartphones in city-scale mass gatherings, Eq. 3",
+      "contribution": "Published Weidmann speed-density function; free speed adapted to project reference; uncalibrated model for airport",
+      "url": "https://doi.org/10.1140/epjds17"
+    }
+  ],
+  "reference_assumptions": {
+    "peak_pax_h": 600,
+    "hourly_factors": [
+      0.15,
+      0.1,
+      0.07,
+      0.05,
+      0.12,
+      0.4,
+      0.8,
+      0.95,
+      1,
+      0.85,
+      0.75,
+      0.65,
+      0.6,
+      0.7,
+      0.78,
+      0.85,
+      0.95,
+      0.9,
+      0.75,
+      0.6,
+      0.45,
+      0.35,
+      0.25,
+      0.18
+    ],
+    "hourly_factor_evidence": "Illustrative two-peak normalized profile pending empirical calibration; ACRP82 supports the method, not these values.",
+    "walking_speed_mps": 1.1,
+    "travelator_belt_mps": 0.5,
+    "assisted_speed_mps": 1.6,
+    "checkin_service_seconds": 140,
+    "screening_service_seconds": 22,
+    "passport_service_seconds": 60,
+    "dwell_minutes": {
+      "hall": 10,
+      "checkin": 10,
+      "security": 10,
+      "passport": 5,
+      "holdroom": 45
+    },
+    "net_usable_area_fallback": 0.75,
+    "corridor_width_fallback_m": 2,
+    "arrival_lead_mean_min": 89,
+    "arrival_lead_sd_min": 26,
+    "queue_step_min": 5,
+    "grid_step_m": 1.5,
+    "eye_height_m": 1.6,
+    "max_vga_samples": 300,
+    "vga_interpolation_neighbors": 3,
+    "circulation_model": {
+      "name": "Adapted Weidmann speed-density + FIFO bottleneck",
+      "free_speed_mps": 1.1,
+      "original_free_speed_mps": 1.34,
+      "gamma": 1.913,
+      "jam_density_pax_m2": 5.4,
+      "capacity_definition": "3600 * effective width * max(rho*v(rho)); stable branch inversion",
+      "queue_step_min": 5,
+      "flow_proxy": "Assigned entrance-time cohorts, not observed local density; no spatial spillback",
+      "source": "https://doi.org/10.1140/epjds17",
+      "status": "DESIGN_STAGE_UNCALIBRATED"
+    }
+  }
+}

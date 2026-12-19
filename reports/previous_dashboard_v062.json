@@ -1,0 +1,528 @@
+{
+  "schema_version": "0.6.2",
+  "candidate_id": "departure_test",
+  "overall_status": "PROVISIONAL",
+  "score_policy": {
+    "critical_failure": false,
+    "full_similarity_pct": null,
+    "available_core_edge_index_pct": 59.61,
+    "available_core_edge_index_is_full_score": false,
+    "provenance": "Experimental, edge-only two-graph index; not an airport quality rating"
+  },
+  "engine": {
+    "graph_analyses": "TopologicPy TGraph",
+    "topologicpy_version": "0.9.91",
+    "networkx_used": false,
+    "contract": "v0.6.2-compatible"
+  },
+  "required_checks": {
+    "C01 Route exists": "PASS_UNDER_ASSUMPTIONS",
+    "C02 Correct checkpoint order": "PASS_UNDER_ASSUMPTIONS",
+    "C03 Passenger access": "NOT_VERIFIED",
+    "C13 Accessible route": "NOT_EVALUATED"
+  },
+  "benchmark": {
+    "reference": "benchmark_v01",
+    "status": "PROVISIONAL_MISSING_VERIFIED_VISIBILITY",
+    "functional_core": {
+      "adjacency": {
+        "core_edge_similarity_pct": 57.14,
+        "common_edges": 8,
+        "candidate_core_edges": 12,
+        "benchmark_edges": 10,
+        "status": "direct_unique_function_mapping_only"
+      },
+      "navigation": {
+        "core_edge_similarity_pct": 61.54,
+        "common_edges": 8,
+        "candidate_core_edges": 11,
+        "benchmark_edges": 10,
+        "status": "direct_unique_function_mapping_only"
+      }
+    },
+    "available_core_edge_index_pct": 59.61,
+    "available_core_edge_index_note": "Experimental direct functional edge Jaccard (35:45 renormalized). NOT overall airport quality or similarity.",
+    "visibility_similarity_pct": null,
+    "full_similarity_pct": null,
+    "critical_failure": false,
+    "warnings": [],
+    "visibility_excluded_from_score": true,
+    "navigation_directions": "ASSUMED_NOT_VERIFIED"
+  },
+  "journey_performance": {
+    "hops": 7,
+    "route": [
+      "ENT",
+      "HALL",
+      "PRESEC",
+      "SEC",
+      "POSTSEC",
+      "PASS",
+      "PIER",
+      "GATE"
+    ],
+    "walking_distance_m": null,
+    "walking_time_min": null,
+    "amenity_detour_m": null,
+    "note": "Only topological hops; no verified walking distance or measured time"
+  },
+  "visibility": {
+    "status": "NOT_VERIFIED",
+    "wayfinding_support": "ASSUMED_ADEQUATE",
+    "note": "25 sampled sightlines (if present) are exploratory; unverified door states preclude C06 score"
+  },
+  "analysis_status": {
+    "adjacency": "COMPLETE",
+    "navigation": "COMPLETE",
+    "visibility": "PROVISIONAL"
+  },
+  "criteria": [
+    {
+      "id": "C01",
+      "name": "Route exists",
+      "graph": "navigation",
+      "role": "Must pass",
+      "question": "Can departing passengers reach the assigned gate?",
+      "status": "PASS_UNDER_ASSUMPTIONS",
+      "value": "PASS_UNDER_ASSUMPTIONS",
+      "detail": null,
+      "limitations": "Direct planning context; graph test is researcher-designed",
+      "assets": [
+        "04_Graph_Analyses/02_Navigation/shortest_route.json"
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "Correct checkpoint order",
+      "graph": "navigation",
+      "role": "Must pass",
+      "question": "Does the route pass security and passport control in the defined sequence?",
+      "status": "PASS_UNDER_ASSUMPTIONS",
+      "value": "PASS_UNDER_ASSUMPTIONS",
+      "detail": {
+        "route": [
+          "ENT",
+          "HALL",
+          "PRESEC",
+          "SEC",
+          "POSTSEC",
+          "PASS",
+          "PIER",
+          "GATE"
+        ],
+        "required_sequence": [
+          "SEC",
+          "PASS"
+        ],
+        "shortest_route_in_order": true,
+        "bypass_paths_found": false,
+        "violations": [],
+        "status": "PASS",
+        "policy": "Any feasible passenger route bypassing an essential checkpoint is a critical issue",
+        "scope": "declared directed navigation links; permissions supplied by source JSON"
+      },
+      "limitations": "Scenario-specific route requirement; exact node sequence is model-defined",
+      "assets": [
+        "04_Graph_Analyses/02_Navigation/checkpoint_order.json"
+      ]
+    },
+    {
+      "id": "C03",
+      "name": "Passenger access",
+      "graph": "navigation",
+      "role": "Must pass",
+      "question": "Does a passenger route avoid staff-only or technical spaces?",
+      "status": "NOT_VERIFIED",
+      "value": "NOT_VERIFIED",
+      "detail": null,
+      "limitations": "Graph permissions are metadata-defined, not regulatory certification",
+      "assets": [
+        "04_Graph_Analyses/02_Navigation/reachability.json"
+      ]
+    },
+    {
+      "id": "C04",
+      "name": "Core connections",
+      "graph": "adjacency",
+      "role": "Compare with benchmark",
+      "question": "Are equivalent essential functions connected appropriately?",
+      "status": "PROVISIONAL_EDGE_ONLY",
+      "value": 57.14,
+      "detail": {
+        "core_edge_similarity_pct": 57.14,
+        "common_edges": 8,
+        "candidate_core_edges": 12,
+        "benchmark_edges": 10,
+        "status": "direct_unique_function_mapping_only"
+      },
+      "limitations": "The sources motivate functional organization, not Jaccard or target 100%",
+      "assets": [
+        "05_Benchmark_Comparison/comparison_results.json",
+        "05_Benchmark_Comparison/functional_mapping.json"
+      ]
+    },
+    {
+      "id": "C05",
+      "name": "Core route structure",
+      "graph": "navigation",
+      "role": "Compare with benchmark",
+      "question": "Is the required processing-and-transit structure equivalent?",
+      "status": "PROVISIONAL_EDGE_ONLY",
+      "value": 61.54,
+      "detail": {
+        "core_edge_similarity_pct": 61.54,
+        "common_edges": 8,
+        "candidate_core_edges": 11,
+        "benchmark_edges": 10,
+        "status": "direct_unique_function_mapping_only"
+      },
+      "limitations": "Researcher-developed graph similarity, not proof of terminal quality",
+      "assets": [
+        "05_Benchmark_Comparison/comparison_results.json",
+        "05_Benchmark_Comparison/functional_mapping.json"
+      ]
+    },
+    {
+      "id": "C06",
+      "name": "Visual links",
+      "graph": "visibility",
+      "role": "Compare with benchmark",
+      "question": "Do core spaces have equivalent stated visual links?",
+      "status": "NOT_VERIFIED",
+      "value": null,
+      "detail": null,
+      "limitations": "Conceptual graph only; do not claim geometry-derived VGA",
+      "assets": [
+        "05_Benchmark_Comparison/comparison_results.json",
+        "05_Benchmark_Comparison/functional_mapping.json"
+      ]
+    },
+    {
+      "id": "C07",
+      "name": "Walking distance",
+      "graph": "navigation",
+      "role": "Measure performance",
+      "question": "How far is the shortest valid passenger journey?",
+      "status": "NOT_EVALUATED",
+      "value": null,
+      "detail": null,
+      "limitations": "Requires measured lengths before operational interpretation",
+      "assets": [
+        "06_Scoring/journey_performance.json"
+      ]
+    },
+    {
+      "id": "C08",
+      "name": "Walking time",
+      "graph": "navigation",
+      "role": "Measure performance",
+      "question": "How long is the walking component of the journey?",
+      "status": "NOT_EVALUATED",
+      "value": null,
+      "detail": null,
+      "limitations": "Speed assumptions are scenario inputs, not universal standards",
+      "assets": [
+        "06_Scoring/journey_performance.json"
+      ]
+    },
+    {
+      "id": "C09",
+      "name": "Amenity detour",
+      "graph": "navigation",
+      "role": "Measure separately",
+      "question": "How much extra travel is required for a chosen optional stop?",
+      "status": "NOT_EVALUATED",
+      "value": null,
+      "detail": null,
+      "limitations": "Should not reduce core similarity by merely existing",
+      "assets": [
+        "06_Scoring/journey_performance.json"
+      ]
+    },
+    {
+      "id": "C10",
+      "name": "Route alternatives",
+      "graph": "navigation",
+      "role": "Review before scoring",
+      "question": "Is there a permitted alternative if a connection becomes unavailable?",
+      "status": "NOT_IMPLEMENTED",
+      "value": null,
+      "detail": null,
+      "limitations": "No source-backed universal desired count",
+      "assets": []
+    },
+    {
+      "id": "C11",
+      "name": "Decision points",
+      "graph": "navigation",
+      "role": "Review before scoring",
+      "question": "How many consequential route choices are encountered?",
+      "status": "NOT_IMPLEMENTED",
+      "value": null,
+      "detail": null,
+      "limitations": "Proxy for legibility; needs geometric/wayfinding validation",
+      "assets": []
+    },
+    {
+      "id": "C12",
+      "name": "Destination visibility",
+      "graph": "visibility",
+      "role": "Review before scoring",
+      "question": "Can key destinations or signs be seen where decisions occur?",
+      "status": "NOT_VERIFIED",
+      "value": null,
+      "detail": null,
+      "limitations": "Cannot be certified from conceptual node links alone",
+      "assets": []
+    },
+    {
+      "id": "C13",
+      "name": "Accessible route",
+      "graph": "navigation",
+      "role": "Must pass when data available",
+      "question": "Does a passenger with the selected accessibility profile have a usable path?",
+      "status": "NOT_EVALUATED",
+      "value": "NOT_EVALUATED",
+      "detail": null,
+      "limitations": "Unknown without geometric and accessibility inputs",
+      "assets": []
+    },
+    {
+      "id": "C14",
+      "name": "Degree centrality",
+      "graph": "all",
+      "role": "Diagnostic only",
+      "question": "How many direct connections does each space have?",
+      "status": "AVAILABLE_DIAGNOSTIC",
+      "value": [
+        {
+          "graph": "adjacency",
+          "metric": "degree_centrality",
+          "path": "04_Graph_Analyses/01_Adjacency/degree_centrality.json"
+        },
+        {
+          "graph": "navigation",
+          "metric": "degree_centrality",
+          "path": "04_Graph_Analyses/02_Navigation/degree_centrality.json"
+        },
+        {
+          "graph": "visibility",
+          "metric": "visual_degree",
+          "path": "04_Graph_Analyses/03_Visibility/visual_degree.json"
+        }
+      ],
+      "detail": {
+        "graphs_available": [
+          "adjacency",
+          "navigation",
+          "visibility"
+        ],
+        "graphs_unavailable": []
+      },
+      "limitations": "Higher is not inherently better",
+      "assets": [
+        "04_Graph_Analyses/01_Adjacency/degree_centrality.json",
+        "04_Graph_Analyses/01_Adjacency/degree_centrality.png",
+        "04_Graph_Analyses/01_Adjacency/degree_centrality_chart.png",
+        "04_Graph_Analyses/01_Adjacency/degree_centrality_visualization.json",
+        "04_Graph_Analyses/02_Navigation/degree_centrality.json",
+        "04_Graph_Analyses/02_Navigation/degree_centrality.png",
+        "04_Graph_Analyses/02_Navigation/degree_centrality_chart.png",
+        "04_Graph_Analyses/02_Navigation/degree_centrality_visualization.json",
+        "04_Graph_Analyses/03_Visibility/visual_degree.json",
+        "04_Graph_Analyses/03_Visibility/visual_degree.png",
+        "04_Graph_Analyses/03_Visibility/visual_degree_chart.png",
+        "04_Graph_Analyses/03_Visibility/visual_degree_visualization.json"
+      ]
+    },
+    {
+      "id": "C15",
+      "name": "Betweenness centrality",
+      "graph": "all",
+      "role": "Diagnostic only",
+      "question": "Which spaces lie on many shortest paths?",
+      "status": "AVAILABLE_DIAGNOSTIC",
+      "value": [
+        {
+          "graph": "adjacency",
+          "metric": "betweenness_centrality",
+          "path": "04_Graph_Analyses/01_Adjacency/betweenness_centrality.json"
+        },
+        {
+          "graph": "navigation",
+          "metric": "betweenness_centrality",
+          "path": "04_Graph_Analyses/02_Navigation/betweenness_centrality.json"
+        },
+        {
+          "graph": "visibility",
+          "metric": "betweenness_centrality",
+          "path": "04_Graph_Analyses/03_Visibility/betweenness_centrality.json"
+        }
+      ],
+      "detail": {
+        "graphs_available": [
+          "adjacency",
+          "navigation",
+          "visibility"
+        ],
+        "graphs_unavailable": []
+      },
+      "limitations": "High score may mean hub or dependency; no automatic reward",
+      "assets": [
+        "04_Graph_Analyses/01_Adjacency/betweenness_centrality.json",
+        "04_Graph_Analyses/01_Adjacency/betweenness_centrality.png",
+        "04_Graph_Analyses/01_Adjacency/betweenness_centrality_chart.png",
+        "04_Graph_Analyses/01_Adjacency/betweenness_centrality_visualization.json",
+        "04_Graph_Analyses/02_Navigation/betweenness_centrality.json",
+        "04_Graph_Analyses/02_Navigation/betweenness_centrality.png",
+        "04_Graph_Analyses/02_Navigation/betweenness_centrality_chart.png",
+        "04_Graph_Analyses/02_Navigation/betweenness_centrality_visualization.json",
+        "04_Graph_Analyses/03_Visibility/betweenness_centrality.json",
+        "04_Graph_Analyses/03_Visibility/betweenness_centrality.png",
+        "04_Graph_Analyses/03_Visibility/betweenness_centrality_chart.png",
+        "04_Graph_Analyses/03_Visibility/betweenness_centrality_visualization.json"
+      ]
+    },
+    {
+      "id": "C16",
+      "name": "Clustering",
+      "graph": "adjacency",
+      "role": "Diagnostic only",
+      "question": "How closely linked are a space’s neighbors?",
+      "status": "AVAILABLE_DIAGNOSTIC",
+      "value": [
+        {
+          "graph": "adjacency",
+          "metric": "clustering",
+          "path": "04_Graph_Analyses/01_Adjacency/clustering.json"
+        }
+      ],
+      "detail": {
+        "graphs_available": [
+          "adjacency"
+        ],
+        "graphs_unavailable": []
+      },
+      "limitations": "Generic graph descriptive metric; airport-specific value not validated",
+      "assets": [
+        "04_Graph_Analyses/01_Adjacency/clustering.json"
+      ]
+    },
+    {
+      "id": "C17",
+      "name": "Connected groups",
+      "graph": "adjacency/visibility",
+      "role": "Diagnostic only",
+      "question": "Are there disconnected groups in a graph?",
+      "status": "AVAILABLE_DIAGNOSTIC",
+      "value": [
+        {
+          "graph": "adjacency",
+          "metric": "connected_groups",
+          "path": "04_Graph_Analyses/01_Adjacency/connected_groups.json"
+        },
+        {
+          "graph": "navigation",
+          "metric": "connected_groups",
+          "path": "04_Graph_Analyses/02_Navigation/connected_groups.json"
+        },
+        {
+          "graph": "visibility",
+          "metric": "connected_groups",
+          "path": "04_Graph_Analyses/03_Visibility/connected_groups.json"
+        }
+      ],
+      "detail": {
+        "graphs_available": [
+          "adjacency",
+          "navigation",
+          "visibility"
+        ],
+        "graphs_unavailable": []
+      },
+      "limitations": "Visibility disconnection may be intentional; not automatically failure",
+      "assets": [
+        "04_Graph_Analyses/01_Adjacency/connected_groups.json",
+        "04_Graph_Analyses/02_Navigation/connected_groups.json",
+        "04_Graph_Analyses/03_Visibility/connected_groups.json"
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "code": "VISIBILITY_NOT_VERIFIED",
+      "severity": "warning",
+      "message": "No verified visibility evidence: no visibility similarity or geometric sightline conclusion is available."
+    },
+    {
+      "code": "ACCESSIBILITY_NOT_EVALUATED",
+      "severity": "warning",
+      "message": "Accessible route cannot be certified without applicable accessibility geometry and route attributes."
+    },
+    {
+      "code": "CORE_EDGE_COMPARISON_LIMITED",
+      "severity": "information",
+      "message": "Available core edge index compares direct functional edges only; it does not measure airport quality, capacity or operating performance."
+    },
+    {
+      "code": "JOURNEY_COST_NOT_MEASURED",
+      "severity": "information",
+      "message": "Walking distance/time are unavailable without a confirmed route cost profile."
+    },
+    {
+      "code": "IFC_OPENING_OWNER_CONFLICTS",
+      "severity": "warning",
+      "message": "5 opening reference IDs map to multiple room pairs"
+    },
+    {
+      "code": "IFC_SMALL_SHARED_FACE_CONTACTS",
+      "severity": "warning",
+      "message": "Some adjacency edges are tiny geometric contacts; see IFC extraction report"
+    },
+    {
+      "code": "IFC_NAVIGATION_ASSUMPTIONS",
+      "severity": "warning",
+      "message": "All navigation arc directions come from a provisional policy, not operational permissions"
+    },
+    {
+      "code": "IFC_VISIBILITY_SAMPLED_ONLY",
+      "severity": "warning",
+      "message": "Exploratory visibility network uses one viewpoint per room; do not score C06"
+    }
+  ],
+  "visualizations": {
+    "adjacency": {
+      "analysis_status": "COMPLETE",
+      "spatial_graph": [],
+      "network_graph": [],
+      "metrics_folder": "04_Graph_Analyses/01_Adjacency"
+    },
+    "navigation": {
+      "analysis_status": "COMPLETE",
+      "spatial_graph": [],
+      "network_graph": [],
+      "metrics_folder": "04_Graph_Analyses/02_Navigation"
+    },
+    "visibility": {
+      "analysis_status": "PROVISIONAL",
+      "spatial_graph": [],
+      "network_graph": [],
+      "metrics_folder": "04_Graph_Analyses/03_Visibility"
+    }
+  },
+  "provenance": {
+    "source_sha256": "cb9bdbf0d082b2fab848fd80635045b93e63ce4154e43166b78a562055d13ee4",
+    "source_summary": "07_Final_Report/evaluation_summary.json",
+    "criteria_catalog": "methodology/CRITERIA_MATRIX.csv",
+    "note": "Generated only from existing pipeline outputs; not a new calculation"
+  },
+  "source_extraction": {
+    "report": "../../validation/validation_report.json",
+    "ifc_sha256": "cb9bdbf0d082b2fab848fd80635045b93e63ce4154e43166b78a562055d13ee4",
+    "graph_evidence": {
+      "adjacency": "GEOMETRY_VERIFIED_SEMANTICS_UNVERIFIED",
+      "navigation": "ASSUMED_NOT_VERIFIED",
+      "visibility": "PROVISIONAL_SAMPLED_VIEWPOINTS"
+    }
+  }
+}

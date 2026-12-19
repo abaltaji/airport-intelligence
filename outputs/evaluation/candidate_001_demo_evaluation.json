@@ -1,0 +1,410 @@
+{
+  "report_version": "1.0",
+  "evaluation_scope": "PHASE1_CONCEPTUAL_DESIGN",
+  "candidate_id": "departure_test",
+  "ifc_sha256": "cb9bdbf0d082b2fab848fd80635045b93e63ce4154e43166b78a562055d13ee4",
+  "method": "IFC + waypoint graph + existing measured/proxy journey metrics + scoped benchmark comparisons",
+  "assumption_policy": "Adopted geometric proxies and declared walking speed accepted for design-stage assessment; no automatic assumption warnings.",
+  "journey_results": [
+    {
+      "journey_id": "non_checkin",
+      "journey_scope": "entrance_to_gate",
+      "movement_mode": "walking",
+      "ordered_stops": [
+        "ENT",
+        "HALL",
+        "PRESEC",
+        "SEC",
+        "POSTSEC",
+        "PASS",
+        "PIER",
+        "GATE"
+      ],
+      "distance_m": 118.825,
+      "walking_time_min": 1.8,
+      "route_found": true,
+      "distance_evidence": "IFC-derived geometric proxy approved for Phase 1",
+      "speed_assumption_mps": 1.1,
+      "geometry_screening": "OBSTACLE_AWARE_GEOMETRY_DIAGNOSTIC"
+    },
+    {
+      "journey_id": "checkin_required",
+      "journey_scope": "entrance_to_gate",
+      "movement_mode": "walking",
+      "ordered_stops": [
+        "ENT",
+        "CHECK",
+        "SEC",
+        "PASS",
+        "GATE"
+      ],
+      "distance_m": 140.045,
+      "walking_time_min": 2.122,
+      "route_found": true,
+      "distance_evidence": "IFC-derived geometric proxy approved for Phase 1",
+      "speed_assumption_mps": 1.1,
+      "geometry_screening": "OBSTACLE_AWARE_GEOMETRY_DIAGNOSTIC"
+    }
+  ],
+  "functional_checks": [
+    {
+      "indicator_id": "ROUTE_REACHABILITY_non_checkin",
+      "result": "PASS",
+      "explanation": "A door-based journey path is supplied for this scenario.",
+      "evidence": "IFC-derived waypoint network, design-stage proxy"
+    },
+    {
+      "indicator_id": "CHECKPOINT_ORDER_non_checkin",
+      "result": "PASS",
+      "explanation": "Required checkpoint sequence is represented in the scenario route.",
+      "required": [
+        "ENT",
+        "SEC",
+        "PASS",
+        "GATE"
+      ],
+      "observed": [
+        "ENT",
+        "HALL",
+        "PRESEC",
+        "SEC",
+        "POSTSEC",
+        "PASS",
+        "PIER",
+        "GATE"
+      ],
+      "evidence": "User-adopted design-stage departure sequence; not proof against bypass alternatives"
+    },
+    {
+      "indicator_id": "ROUTE_REACHABILITY_checkin_required",
+      "result": "PASS",
+      "explanation": "A door-based journey path is supplied for this scenario.",
+      "evidence": "IFC-derived waypoint network, design-stage proxy"
+    },
+    {
+      "indicator_id": "CHECKPOINT_ORDER_checkin_required",
+      "result": "PASS",
+      "explanation": "Required checkpoint sequence is represented in the scenario route.",
+      "required": [
+        "ENT",
+        "CHECK",
+        "SEC",
+        "PASS",
+        "GATE"
+      ],
+      "observed": [
+        "ENT",
+        "CHECK",
+        "SEC",
+        "PASS",
+        "GATE"
+      ],
+      "evidence": "User-adopted design-stage departure sequence; not proof against bypass alternatives"
+    },
+    {
+      "indicator_id": "ROUTE_NETWORK_CONNECTIVITY",
+      "result": "PASS",
+      "explanation": "An Entrance-to-Gate path exists in the candidate directed room graph.",
+      "evidence": "Candidate directed adjacency"
+    }
+  ],
+  "project_target_checks": [
+    {
+      "indicator_id": "PROJECT_NON_CHECKIN_DISTANCE_M",
+      "result": "PASS",
+      "explanation": "Compared with a user-supplied project-specific design target.",
+      "measured_value": 118.825,
+      "threshold": 150,
+      "unit": "m",
+      "operator": "<=",
+      "source_type": "PROJECT_TARGET",
+      "source_id": "ILLUSTRATIVE_PROJECT_TARGET",
+      "included_in_score": true,
+      "journey_id": "non_checkin",
+      "metric": "distance_m"
+    },
+    {
+      "indicator_id": "PROJECT_NON_CHECKIN_WALKING_TIME_MIN",
+      "result": "PASS",
+      "explanation": "Compared with a user-supplied project-specific design target.",
+      "measured_value": 1.8,
+      "threshold": 3,
+      "unit": "min",
+      "operator": "<=",
+      "source_type": "PROJECT_TARGET",
+      "source_id": "ILLUSTRATIVE_PROJECT_TARGET",
+      "included_in_score": true,
+      "journey_id": "non_checkin",
+      "metric": "walking_time_min"
+    },
+    {
+      "indicator_id": "PROJECT_CHECKIN_REQUIRED_DISTANCE_M",
+      "result": "PASS",
+      "explanation": "Compared with a user-supplied project-specific design target.",
+      "measured_value": 140.045,
+      "threshold": 160,
+      "unit": "m",
+      "operator": "<=",
+      "source_type": "PROJECT_TARGET",
+      "source_id": "ILLUSTRATIVE_PROJECT_TARGET",
+      "included_in_score": true,
+      "journey_id": "checkin_required",
+      "metric": "distance_m"
+    },
+    {
+      "indicator_id": "PROJECT_CHECKIN_REQUIRED_WALKING_TIME_MIN",
+      "result": "PASS",
+      "explanation": "Compared with a user-supplied project-specific design target.",
+      "measured_value": 2.122,
+      "threshold": 3,
+      "unit": "min",
+      "operator": "<=",
+      "source_type": "PROJECT_TARGET",
+      "source_id": "ILLUSTRATIVE_PROJECT_TARGET",
+      "included_in_score": true,
+      "journey_id": "checkin_required",
+      "metric": "walking_time_min"
+    }
+  ],
+  "numeric_benchmark_matches": [],
+  "benchmark_catalog_applicability": [
+    {
+      "benchmark_id": "MOB_GATE_GATE_WALK_DIST",
+      "scope": "gate_to_gate",
+      "metric": "unaided_walking_distance",
+      "threshold": 300.228,
+      "operator": "<=",
+      "unit": "m",
+      "source_id": "NASEM_2025_CH13",
+      "applicability": "NOT_APPLICABLE_TO_CURRENT_CANDIDATE_INPUTS",
+      "reason": "Candidate contains Entrance-to-Gate journeys, not gate-to-gate transfers."
+    },
+    {
+      "benchmark_id": "MOB_GATE_GATE_WALK_TIME",
+      "scope": "gate_to_gate",
+      "metric": "unaided_walking_time",
+      "threshold": 5,
+      "operator": "<=",
+      "unit": "min",
+      "source_id": "NASEM_2025_CH13",
+      "applicability": "NOT_APPLICABLE_TO_CURRENT_CANDIDATE_INPUTS",
+      "reason": "Candidate contains Entrance-to-Gate journeys, not gate-to-gate transfers."
+    },
+    {
+      "benchmark_id": "MOB_GATE_GATE_MOVING_WALK_DIST",
+      "scope": "gate_to_gate",
+      "metric": "moving_walkway_assisted_distance",
+      "threshold": 650.1384,
+      "operator": "<=",
+      "unit": "m",
+      "source_id": "NASEM_2025_CH13",
+      "applicability": "NOT_APPLICABLE_TO_CURRENT_CANDIDATE_INPUTS",
+      "reason": "Candidate contains Entrance-to-Gate journeys, not gate-to-gate transfers."
+    },
+    {
+      "benchmark_id": "MOB_GATE_GATE_MOVING_WALK_TIME",
+      "scope": "gate_to_gate",
+      "metric": "moving_walkway_assisted_time",
+      "threshold": 7,
+      "operator": "<=",
+      "unit": "min",
+      "source_id": "NASEM_2025_CH13",
+      "applicability": "NOT_APPLICABLE_TO_CURRENT_CANDIDATE_INPUTS",
+      "reason": "Candidate contains Entrance-to-Gate journeys, not gate-to-gate transfers."
+    },
+    {
+      "benchmark_id": "HOLDROOM_SEATED_BC",
+      "scope": "holdroom_seating",
+      "metric": "holdroom_area_per_seated_passenger",
+      "threshold": 1.3935456000000002,
+      "operator": ">=",
+      "unit": "m2/person",
+      "source_id": "ACRP_25_V1",
+      "applicability": "NOT_APPLICABLE_TO_CURRENT_CANDIDATE_INPUTS",
+      "reason": "No confirmed holdroom-specific depth, net area and seated/standing passenger inputs."
+    },
+    {
+      "benchmark_id": "HOLDROOM_STANDING_BC",
+      "scope": "holdroom_standing",
+      "metric": "holdroom_area_per_standing_passenger",
+      "threshold": 0.9290304,
+      "operator": ">=",
+      "unit": "m2/person",
+      "source_id": "ACRP_25_V1",
+      "applicability": "NOT_APPLICABLE_TO_CURRENT_CANDIDATE_INPUTS",
+      "reason": "No confirmed holdroom-specific depth, net area and seated/standing passenger inputs."
+    },
+    {
+      "benchmark_id": "HOLDROOM_SEATED_A",
+      "scope": "holdroom_seating",
+      "metric": "holdroom_area_per_seated_passenger",
+      "threshold": 1.57935168,
+      "operator": ">=",
+      "unit": "m2/person",
+      "source_id": "ACRP_25_V1",
+      "applicability": "NOT_APPLICABLE_TO_CURRENT_CANDIDATE_INPUTS",
+      "reason": "No confirmed holdroom-specific depth, net area and seated/standing passenger inputs."
+    },
+    {
+      "benchmark_id": "HOLDROOM_STANDING_A",
+      "scope": "holdroom_standing",
+      "metric": "holdroom_area_per_standing_passenger",
+      "threshold": 1.1148364800000001,
+      "operator": ">=",
+      "unit": "m2/person",
+      "source_id": "ACRP_25_V1",
+      "applicability": "NOT_APPLICABLE_TO_CURRENT_CANDIDATE_INPUTS",
+      "reason": "No confirmed holdroom-specific depth, net area and seated/standing passenger inputs."
+    },
+    {
+      "benchmark_id": "HOLDROOM_DEPTH_MIN",
+      "scope": "holdroom",
+      "metric": "holdroom_depth",
+      "threshold": 7.62,
+      "operator": ">=",
+      "unit": "m",
+      "source_id": "ACRP_25_V1",
+      "applicability": "NOT_APPLICABLE_TO_CURRENT_CANDIDATE_INPUTS",
+      "reason": "No confirmed holdroom-specific depth, net area and seated/standing passenger inputs."
+    },
+    {
+      "benchmark_id": "HOLDROOM_DEPTH_RECOMMENDED",
+      "scope": "holdroom",
+      "metric": "holdroom_depth",
+      "threshold": 9.144,
+      "operator": ">=",
+      "unit": "m",
+      "source_id": "ACRP_25_V1",
+      "applicability": "NOT_APPLICABLE_TO_CURRENT_CANDIDATE_INPUTS",
+      "reason": "No confirmed holdroom-specific depth, net area and seated/standing passenger inputs."
+    },
+    {
+      "benchmark_id": "HOLDROOM_SEAT_ROW_SPACING",
+      "scope": "holdroom",
+      "metric": "holdroom_seat_row_spacing",
+      "threshold": 1.524,
+      "operator": ">=",
+      "unit": "m",
+      "source_id": "ACRP_25_V1",
+      "applicability": "NOT_APPLICABLE_TO_CURRENT_CANDIDATE_INPUTS",
+      "reason": "No confirmed holdroom-specific depth, net area and seated/standing passenger inputs."
+    },
+    {
+      "benchmark_id": "BOARD_DEPLANE_CORRIDOR_WIDTH",
+      "scope": "boarding_deplaning_corridor",
+      "metric": "deplaning_corridor_width",
+      "threshold": 1.8288000000000002,
+      "operator": ">=",
+      "unit": "m",
+      "source_id": "ACRP_25_V1",
+      "applicability": "NOT_APPLICABLE_TO_CURRENT_CANDIDATE_INPUTS",
+      "reason": "No specific deplaning-corridor measured clear width."
+    }
+  ],
+  "space_area_inventory": [
+    {
+      "space_id": "S_ENT",
+      "name": "Entrance",
+      "canonical_space_type": "entrance",
+      "gross_area_m2": 400.0,
+      "note": "Gross area only; not substituted for net holdroom area or passenger capacity."
+    },
+    {
+      "space_id": "S_HALL",
+      "name": "Departure Hall",
+      "canonical_space_type": "departure_concourse",
+      "gross_area_m2": 316.0,
+      "note": "Gross area only; not substituted for net holdroom area or passenger capacity."
+    },
+    {
+      "space_id": "S_CHECK",
+      "name": "Check-in",
+      "canonical_space_type": "checkin_hall",
+      "gross_area_m2": 344.44,
+      "note": "Gross area only; not substituted for net holdroom area or passenger capacity."
+    },
+    {
+      "space_id": "S_PRESEC",
+      "name": "Pre-Security Circulation",
+      "canonical_space_type": "passenger_corridor",
+      "gross_area_m2": 256.0,
+      "note": "Gross area only; not substituted for net holdroom area or passenger capacity."
+    },
+    {
+      "space_id": "S_SEC",
+      "name": "Security Screening",
+      "canonical_space_type": "security_screening",
+      "gross_area_m2": 276.0,
+      "note": "Gross area only; not substituted for net holdroom area or passenger capacity."
+    },
+    {
+      "space_id": "S_POSTSEC",
+      "name": "Post-Security Circulation",
+      "canonical_space_type": "departure_concourse",
+      "gross_area_m2": 316.0,
+      "note": "Gross area only; not substituted for net holdroom area or passenger capacity."
+    },
+    {
+      "space_id": "S_PASS",
+      "name": "Passport Control",
+      "canonical_space_type": "immigration",
+      "gross_area_m2": 356.0,
+      "note": "Gross area only; not substituted for net holdroom area or passenger capacity."
+    },
+    {
+      "space_id": "S_LOUNGE",
+      "name": "Departure Lounge",
+      "canonical_space_type": "boarding_lounge",
+      "gross_area_m2": 376.0,
+      "note": "Gross area only; not substituted for net holdroom area or passenger capacity."
+    },
+    {
+      "space_id": "S_PIER",
+      "name": "Boarding Pier",
+      "canonical_space_type": "departure_concourse",
+      "gross_area_m2": 370.24,
+      "note": "Gross area only; not substituted for net holdroom area or passenger capacity."
+    },
+    {
+      "space_id": "S_GATE",
+      "name": "Boarding Gate",
+      "canonical_space_type": "boarding_gate",
+      "gross_area_m2": 391.04,
+      "note": "Gross area only; not substituted for net holdroom area or passenger capacity."
+    },
+    {
+      "space_id": "S_WC",
+      "name": "Passenger Toilets",
+      "canonical_space_type": "toilet",
+      "gross_area_m2": 279.04,
+      "note": "Gross area only; not substituted for net holdroom area or passenger capacity."
+    },
+    {
+      "space_id": "S_CAFE",
+      "name": "Cafe",
+      "canonical_space_type": "food_beverage",
+      "gross_area_m2": 344.44,
+      "note": "Gross area only; not substituted for net holdroom area or passenger capacity."
+    }
+  ],
+  "visible_result_types": [
+    "PASS",
+    "FAIL",
+    "WARNING"
+  ],
+  "summary": {
+    "PASS": 9,
+    "FAIL": 0,
+    "WARNING": 0
+  },
+  "aggregate_numerical_score": null,
+  "aggregate_score_explanation": "No matching published numerical comparison for supplied journey and facility metrics. No numerical score is fabricated. Logical checks are reported separately.",
+  "deferred_diagnostics": [
+    "Detailed access-control validation",
+    "Verified clear widths",
+    "Detailed visibility graph",
+    "Exact polygon / 3D geometry certification",
+    "Passenger-demand capacity simulation"
+  ],
+  "benchmark_register_version": "1.0"
+}

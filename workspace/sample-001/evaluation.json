@@ -1,0 +1,1092 @@
+{
+  "summary": {
+    "PASS": 5,
+    "FAIL": 0,
+    "WARNING": 0
+  },
+  "checks": [
+    {
+      "indicator": "Route Reachability Non Checkin",
+      "result": "PASS",
+      "reason": "A door-based journey path is supplied for this scenario."
+    },
+    {
+      "indicator": "Checkpoint Order Non Checkin",
+      "result": "PASS",
+      "reason": "Required checkpoint sequence is represented in the scenario route."
+    },
+    {
+      "indicator": "Route Reachability Checkin Required",
+      "result": "PASS",
+      "reason": "A door-based journey path is supplied for this scenario."
+    },
+    {
+      "indicator": "Checkpoint Order Checkin Required",
+      "result": "PASS",
+      "reason": "Required checkpoint sequence is represented in the scenario route."
+    },
+    {
+      "indicator": "Route Network Connectivity",
+      "result": "PASS",
+      "reason": "An Entrance-to-Gate path exists in the candidate directed room graph."
+    }
+  ],
+  "flow_analysis": {
+    "status": "INSUFFICIENT_EVIDENCE",
+    "assumptions": {
+      "design_hour_departing_passengers": 600,
+      "assumed_corridor_clear_width_m": 2.0,
+      "assumed_flow_capacity_passengers_per_hour_per_m": 250,
+      "risk_utilization_warning": 0.75,
+      "risk_utilization_high": 1.0,
+      "delay_factor_minutes_per_excess_capacity": 2.0
+    },
+    "routed_count": 0,
+    "expected_count": 1,
+    "spaces": [],
+    "journeys": [],
+    "reason": "No checkpoint-compliant, measured routes to support demand assignment."
+  },
+  "preliminary_comparisons": [
+    {
+      "journey_id": "departure_entrance__boarding_gate",
+      "name": "Entrance → Boarding Gate",
+      "value": 1.8,
+      "limit": 7.0,
+      "status": "PASS",
+      "difference": 5.2,
+      "source_type": "PROVISIONAL_PROJECT_TARGET",
+      "source_id": "PHASE1_PROVISIONAL_7MIN",
+      "provisional_score": 100
+    }
+  ],
+  "provisional_performance": {
+    "version": "2.0",
+    "available_category_score": 86.6,
+    "available_category_weight": 0.35,
+    "scenario_id": "REFERENCE_DESIGN_01",
+    "assumptions": {
+      "scenario_id": "REFERENCE_DESIGN_01",
+      "demand_pax_h": 600,
+      "walking_speed_mps": 1.1,
+      "target_time_min": 7,
+      "derived_distance_m": 462,
+      "los": "Optimum",
+      "gate_distribution": "equal",
+      "usable_area_factor": 0.75,
+      "seated_fraction": 0.7,
+      "passenger_shares": {
+        "checkin": 1.0
+      },
+      "dwell_minutes": {
+        "hall": 10,
+        "checkin": 10,
+        "security": 10,
+        "passport": 5,
+        "holdroom": 45
+      },
+      "evidence": "Standard design scenario. 600 pax/h, 1.1 m/s, 7 minutes, equal gate distribution approved. Passenger mix, dwell and area factors are research defaults; editable in configuration. Active departure sequence requires check-in for all reference passengers; kiosk and bag drop are outside the evaluation scope.",
+      "international_share": 1
+    },
+    "categories": [
+      {
+        "key": "journey_efficiency",
+        "name": "Journey Efficiency",
+        "score": null,
+        "complete": false,
+        "eligible_count": 0,
+        "total_count": 1,
+        "status": "WARNING",
+        "target": 7,
+        "unit": "min",
+        "routes": [
+          {
+            "journey_id": "departure_entrance__boarding_gate",
+            "name": "Entrance → Boarding Gate",
+            "walking_time_min": 1.8,
+            "score": null,
+            "exclusion_reasons": [
+              "GEOMETRY_NOT_VERIFIED",
+              "CHECKPOINT_SEQUENCE_NOT_VERIFIED"
+            ],
+            "congestion_delay_min": null,
+            "adjusted_time_min": null,
+            "base_score": null,
+            "known_delay_lower_bound_min": null,
+            "partial_assignment": true,
+            "adjusted_score": null
+          }
+        ],
+        "source": "E2G_TIME",
+        "worst_walking_time_min": null,
+        "reason": "Separate walking and congestion-adjusted scores. Partial route assignment is a lower-bound demand scenario.",
+        "walking_score": null,
+        "walking_count": 0,
+        "adjusted_score": null,
+        "adjusted_count": 0,
+        "score_basis": "Walking only"
+      },
+      {
+        "key": "spatial_adequacy",
+        "name": "Spatial Adequacy",
+        "score": 86.6,
+        "complete": true,
+        "eligible_count": 4,
+        "total_count": 4,
+        "status": "FAIL",
+        "facilities": [
+          {
+            "space_id": "S_CHECK",
+            "name": "Check-in",
+            "subsystem": "checkin",
+            "assigned_demand_pax_h": 600.0,
+            "demand_source": "Standard facility demand",
+            "occupancy": 100.0,
+            "usable_area_m2": 258.33,
+            "required_area_m2": 130.0,
+            "area_source": "Standard usable-area factor",
+            "area_per_passenger_m2": 2.5833,
+            "optimum_range_m2": [
+              1.3,
+              1.8
+            ],
+            "space_provision": "Above optimum range",
+            "score": 100,
+            "reason": "Reference occupancy comparison"
+          },
+          {
+            "space_id": "S_HALL",
+            "name": "Departure Hall",
+            "subsystem": "hall",
+            "assigned_demand_pax_h": 600,
+            "demand_source": "Standard facility demand",
+            "occupancy": 100.0,
+            "usable_area_m2": 237.0,
+            "required_area_m2": 200.0,
+            "area_source": "Standard usable-area factor",
+            "area_per_passenger_m2": 2.37,
+            "optimum_range_m2": [
+              2,
+              2.3
+            ],
+            "space_provision": "Above optimum range",
+            "score": 100,
+            "reason": "Reference occupancy comparison"
+          },
+          {
+            "space_id": "S_LOUNGE",
+            "name": "Departure Lounge",
+            "subsystem": "holdroom",
+            "assigned_demand_pax_h": 600,
+            "demand_source": "Shared holdroom reference scenario",
+            "occupancy": 450.0,
+            "usable_area_m2": 282.0,
+            "required_area_m2": 607.4999999999999,
+            "area_source": "Standard usable-area factor",
+            "area_per_passenger_m2": 0.6266666666666667,
+            "optimum_range_m2": [
+              1.3499999999999999,
+              1.55
+            ],
+            "space_provision": "Below target",
+            "score": 46.41975308641976,
+            "reason": "Reference occupancy comparison"
+          },
+          {
+            "space_id": "S_SEC",
+            "name": "Security Screening",
+            "subsystem": "security",
+            "assigned_demand_pax_h": 600,
+            "demand_source": "Standard facility demand",
+            "occupancy": 100.0,
+            "usable_area_m2": 207.0,
+            "required_area_m2": 100.0,
+            "area_source": "Standard usable-area factor",
+            "area_per_passenger_m2": 2.07,
+            "optimum_range_m2": [
+              1,
+              1.2
+            ],
+            "space_provision": "Above optimum range",
+            "score": 100,
+            "reason": "Reference occupancy comparison"
+          }
+        ]
+      },
+      {
+        "key": "processing_capacity",
+        "name": "Processing Capacity",
+        "score": null,
+        "complete": false,
+        "eligible_count": 0,
+        "total_count": 2,
+        "status": "WARNING",
+        "facilities": [
+          {
+            "space_id": "S_CHECK",
+            "subsystem": "checkin",
+            "name": "Check-in",
+            "equipment_quantity": null,
+            "required_quantity": 24,
+            "service_seconds": 140,
+            "capacity_pax_h": null,
+            "assigned_demand_pax_h": 600.0,
+            "score": null,
+            "automated_border_gate_quantity": null,
+            "equipment_source": "Equipment not identified",
+            "reason": "Equipment quantity required"
+          },
+          {
+            "space_id": "S_SEC",
+            "subsystem": "security",
+            "name": "Security Screening",
+            "equipment_quantity": null,
+            "required_quantity": 4,
+            "service_seconds": 22,
+            "capacity_pax_h": null,
+            "assigned_demand_pax_h": 600,
+            "score": null,
+            "automated_border_gate_quantity": null,
+            "equipment_source": "Equipment not identified",
+            "reason": "Equipment quantity required"
+          }
+        ]
+      }
+    ],
+    "composite_score": null,
+    "node_attributes": {
+      "S_GATE": {
+        "assigned_demand_pax_h": 600.0,
+        "demand_source": "Equal gate demand distribution"
+      },
+      "S_CHECK": {
+        "space_id": "S_CHECK",
+        "name": "Check-in",
+        "subsystem": "checkin",
+        "assigned_demand_pax_h": 600.0,
+        "demand_source": "Standard facility demand",
+        "occupancy": 100.0,
+        "usable_area_m2": 258.33,
+        "required_area_m2": 130.0,
+        "area_source": "Standard usable-area factor",
+        "area_per_passenger_m2": 2.5833,
+        "optimum_range_m2": [
+          1.3,
+          1.8
+        ],
+        "space_provision": "Above optimum range",
+        "score": 100,
+        "reason": "Reference occupancy comparison",
+        "equipment_quantity": null,
+        "required_quantity": 24,
+        "service_seconds": 140,
+        "capacity_pax_h": null,
+        "automated_border_gate_quantity": null,
+        "equipment_source": "Equipment not identified",
+        "capacity_score": null
+      },
+      "S_HALL": {
+        "space_id": "S_HALL",
+        "name": "Departure Hall",
+        "subsystem": "hall",
+        "assigned_demand_pax_h": 600,
+        "demand_source": "Standard facility demand",
+        "occupancy": 100.0,
+        "usable_area_m2": 237.0,
+        "required_area_m2": 200.0,
+        "area_source": "Standard usable-area factor",
+        "area_per_passenger_m2": 2.37,
+        "optimum_range_m2": [
+          2,
+          2.3
+        ],
+        "space_provision": "Above optimum range",
+        "score": 100,
+        "reason": "Reference occupancy comparison"
+      },
+      "S_LOUNGE": {
+        "space_id": "S_LOUNGE",
+        "name": "Departure Lounge",
+        "subsystem": "holdroom",
+        "assigned_demand_pax_h": 600,
+        "demand_source": "Shared holdroom reference scenario",
+        "occupancy": 450.0,
+        "usable_area_m2": 282.0,
+        "required_area_m2": 607.4999999999999,
+        "area_source": "Standard usable-area factor",
+        "area_per_passenger_m2": 0.6266666666666667,
+        "optimum_range_m2": [
+          1.3499999999999999,
+          1.55
+        ],
+        "space_provision": "Below target",
+        "score": 46.41975308641976,
+        "reason": "Reference occupancy comparison"
+      },
+      "S_SEC": {
+        "space_id": "S_SEC",
+        "name": "Security Screening",
+        "subsystem": "security",
+        "assigned_demand_pax_h": 600,
+        "demand_source": "Standard facility demand",
+        "occupancy": 100.0,
+        "usable_area_m2": 207.0,
+        "required_area_m2": 100.0,
+        "area_source": "Standard usable-area factor",
+        "area_per_passenger_m2": 2.07,
+        "optimum_range_m2": [
+          1,
+          1.2
+        ],
+        "space_provision": "Above optimum range",
+        "score": 100,
+        "reason": "Reference occupancy comparison",
+        "equipment_quantity": null,
+        "required_quantity": 4,
+        "service_seconds": 22,
+        "capacity_pax_h": null,
+        "automated_border_gate_quantity": null,
+        "equipment_source": "Equipment not identified",
+        "capacity_score": null
+      }
+    },
+    "congestion": {
+      "spaces": [],
+      "journeys": [
+        {
+          "journey_id": "departure_entrance__boarding_gate",
+          "adjusted_time_min": null,
+          "congestion_delay_min": null,
+          "base_time_min": 1.8,
+          "known_delay_lower_bound_min": null,
+          "partial_assignment": true,
+          "exceeds_target": false
+        }
+      ],
+      "delay_factor": 2.0,
+      "unknown_nodes": [
+        "S_CHECK",
+        "S_SEC"
+      ],
+      "note": "Design-stage overload allowance, not observed delay or queue prediction. Partial route assignment gives a lower-bound demand estimate; missing equipment is not zero delay."
+    },
+    "note": "Research performance index under the standard design scenario. Missing inputs remain unavailable; this is not airport certification.",
+    "coverage": 0.35
+  },
+  "categories": [
+    {
+      "key": "journey_efficiency",
+      "name": "Journey Efficiency",
+      "score": null,
+      "complete": false,
+      "eligible_count": 0,
+      "total_count": 1,
+      "status": "WARNING",
+      "target": 7,
+      "unit": "min",
+      "routes": [
+        {
+          "journey_id": "departure_entrance__boarding_gate",
+          "name": "Entrance → Boarding Gate",
+          "walking_time_min": 1.8,
+          "score": null,
+          "exclusion_reasons": [
+            "GEOMETRY_NOT_VERIFIED",
+            "CHECKPOINT_SEQUENCE_NOT_VERIFIED"
+          ],
+          "congestion_delay_min": null,
+          "adjusted_time_min": null,
+          "base_score": null,
+          "known_delay_lower_bound_min": null,
+          "partial_assignment": true,
+          "adjusted_score": null
+        }
+      ],
+      "source": "E2G_TIME",
+      "worst_walking_time_min": null,
+      "reason": "Separate walking and congestion-adjusted scores. Partial route assignment is a lower-bound demand scenario.",
+      "walking_score": null,
+      "walking_count": 0,
+      "adjusted_score": null,
+      "adjusted_count": 0,
+      "score_basis": "Walking only"
+    },
+    {
+      "key": "spatial_adequacy",
+      "name": "Spatial Adequacy",
+      "score": 86.6,
+      "complete": true,
+      "eligible_count": 4,
+      "total_count": 4,
+      "status": "FAIL",
+      "facilities": [
+        {
+          "space_id": "S_CHECK",
+          "name": "Check-in",
+          "subsystem": "checkin",
+          "assigned_demand_pax_h": 600.0,
+          "demand_source": "Standard facility demand",
+          "occupancy": 100.0,
+          "usable_area_m2": 258.33,
+          "required_area_m2": 130.0,
+          "area_source": "Standard usable-area factor",
+          "area_per_passenger_m2": 2.5833,
+          "optimum_range_m2": [
+            1.3,
+            1.8
+          ],
+          "space_provision": "Above optimum range",
+          "score": 100,
+          "reason": "Reference occupancy comparison"
+        },
+        {
+          "space_id": "S_HALL",
+          "name": "Departure Hall",
+          "subsystem": "hall",
+          "assigned_demand_pax_h": 600,
+          "demand_source": "Standard facility demand",
+          "occupancy": 100.0,
+          "usable_area_m2": 237.0,
+          "required_area_m2": 200.0,
+          "area_source": "Standard usable-area factor",
+          "area_per_passenger_m2": 2.37,
+          "optimum_range_m2": [
+            2,
+            2.3
+          ],
+          "space_provision": "Above optimum range",
+          "score": 100,
+          "reason": "Reference occupancy comparison"
+        },
+        {
+          "space_id": "S_LOUNGE",
+          "name": "Departure Lounge",
+          "subsystem": "holdroom",
+          "assigned_demand_pax_h": 600,
+          "demand_source": "Shared holdroom reference scenario",
+          "occupancy": 450.0,
+          "usable_area_m2": 282.0,
+          "required_area_m2": 607.4999999999999,
+          "area_source": "Standard usable-area factor",
+          "area_per_passenger_m2": 0.6266666666666667,
+          "optimum_range_m2": [
+            1.3499999999999999,
+            1.55
+          ],
+          "space_provision": "Below target",
+          "score": 46.41975308641976,
+          "reason": "Reference occupancy comparison"
+        },
+        {
+          "space_id": "S_SEC",
+          "name": "Security Screening",
+          "subsystem": "security",
+          "assigned_demand_pax_h": 600,
+          "demand_source": "Standard facility demand",
+          "occupancy": 100.0,
+          "usable_area_m2": 207.0,
+          "required_area_m2": 100.0,
+          "area_source": "Standard usable-area factor",
+          "area_per_passenger_m2": 2.07,
+          "optimum_range_m2": [
+            1,
+            1.2
+          ],
+          "space_provision": "Above optimum range",
+          "score": 100,
+          "reason": "Reference occupancy comparison"
+        }
+      ]
+    },
+    {
+      "key": "processing_capacity",
+      "name": "Processing Capacity",
+      "score": null,
+      "complete": false,
+      "eligible_count": 0,
+      "total_count": 2,
+      "status": "WARNING",
+      "facilities": [
+        {
+          "space_id": "S_CHECK",
+          "subsystem": "checkin",
+          "name": "Check-in",
+          "equipment_quantity": null,
+          "required_quantity": 24,
+          "service_seconds": 140,
+          "capacity_pax_h": null,
+          "assigned_demand_pax_h": 600.0,
+          "score": null,
+          "automated_border_gate_quantity": null,
+          "equipment_source": "Equipment not identified",
+          "reason": "Equipment quantity required"
+        },
+        {
+          "space_id": "S_SEC",
+          "subsystem": "security",
+          "name": "Security Screening",
+          "equipment_quantity": null,
+          "required_quantity": 4,
+          "service_seconds": 22,
+          "capacity_pax_h": null,
+          "assigned_demand_pax_h": 600,
+          "score": null,
+          "automated_border_gate_quantity": null,
+          "equipment_source": "Equipment not identified",
+          "reason": "Equipment quantity required"
+        }
+      ]
+    }
+  ],
+  "overall_score": null,
+  "coverage": 0.35,
+  "journeys": [
+    {
+      "id": "departure_entrance__boarding_gate",
+      "name": "Entrance → Boarding Gate",
+      "origin_id": "S_ENT",
+      "destination_id": "S_GATE",
+      "path": [
+        "S_ENT",
+        "S_HALL",
+        "S_PRESEC",
+        "S_SEC",
+        "S_POSTSEC",
+        "S_PASS",
+        "S_PIER",
+        "S_GATE"
+      ],
+      "distance_m": 118.825,
+      "time_min": 1.8,
+      "checkpoint_stages": [
+        "checkin",
+        "security",
+        "passport"
+      ],
+      "checkpoint_ids": [
+        "S_CHECK",
+        "S_SEC",
+        "S_PASS"
+      ],
+      "checkpoints": [
+        "Check-in",
+        "Security Screening",
+        "Passport Control"
+      ],
+      "status": "PASS",
+      "explanation": "Ordered room-graph route; actual wall geometry and permission checks still required.",
+      "distance_method": "PREVIOUS_IFC_GEOMETRIC_PROXY"
+    }
+  ],
+  "note": "Research performance index under the standard design scenario. Missing inputs remain unavailable; this is not airport certification.",
+  "benchmarks": [
+    {
+      "benchmark_id": "MOB_GATE_GATE_WALK_DIST",
+      "metric": "unaided_walking_distance",
+      "scope": "gate_to_gate",
+      "value": 300.228,
+      "unit": "m",
+      "operator": "<=",
+      "source_id": "NASEM_2025_CH13",
+      "source_location": "Chapter 13 p.232, citing IATA ADRM 12",
+      "applicability_notes": "Gate-to-gate journeys without moving walkways. Published value: 985 ft. Derived SI conversion; do not use for Entrance-to-Gate.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 985,
+      "original_unit": "ft",
+      "display_value_rounded": 300.2,
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "MOB_GATE_GATE_WALK_TIME",
+      "metric": "unaided_walking_time",
+      "scope": "gate_to_gate",
+      "value": 5,
+      "unit": "min",
+      "operator": "<=",
+      "source_id": "NASEM_2025_CH13",
+      "source_location": "Chapter 13 p.232, citing IATA ADRM 12",
+      "applicability_notes": "Gate-to-gate, unaided travel time. The publication states approximately 5 min assuming 200 ft/min.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "approximate": true,
+      "source_assumed_speed_ft_per_min": 200,
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "MOB_GATE_GATE_MOVING_WALK_DIST",
+      "metric": "moving_walkway_assisted_distance",
+      "scope": "gate_to_gate",
+      "value": 650.1384,
+      "unit": "m",
+      "operator": "<=",
+      "source_id": "NASEM_2025_CH13",
+      "source_location": "Chapter 13 p.232, citing IATA ADRM 12",
+      "applicability_notes": "Gate-to-gate, with moving walkways. Published value: 2,133 ft.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 2133,
+      "original_unit": "ft",
+      "display_value_rounded": 650.1,
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "MOB_GATE_GATE_MOVING_WALK_TIME",
+      "metric": "moving_walkway_assisted_time",
+      "scope": "gate_to_gate",
+      "value": 7,
+      "unit": "min",
+      "operator": "<=",
+      "source_id": "NASEM_2025_CH13",
+      "source_location": "Chapter 13 p.232, citing IATA ADRM 12",
+      "applicability_notes": "Gate-to-gate with moving walkways; approximately 7 min at cited 320 ft/min.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "approximate": true,
+      "source_assumed_speed_ft_per_min": 320,
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "HOLDROOM_SEATED_BC",
+      "metric": "holdroom_area_per_seated_passenger",
+      "scope": "holdroom_seating",
+      "value": 1.3935456000000002,
+      "unit": "m2/person",
+      "operator": ">=",
+      "source_id": "ACRP_25_V1",
+      "source_location": "Section VI.3.4, p.208–209",
+      "applicability_notes": "Typical Level of Service B/C holdroom seated-person allowance; include appropriate seating/circulation area.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 15,
+      "original_unit": "ft2/person",
+      "los": "B/C",
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "HOLDROOM_STANDING_BC",
+      "metric": "holdroom_area_per_standing_passenger",
+      "scope": "holdroom_standing",
+      "value": 0.9290304,
+      "unit": "m2/person",
+      "operator": ">=",
+      "source_id": "ACRP_25_V1",
+      "source_location": "Section VI.3.4, p.208–209",
+      "applicability_notes": "Typical Level of Service B/C holdroom standing-person allowance.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 10,
+      "original_unit": "ft2/person",
+      "los": "B/C",
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "HOLDROOM_SEATED_A",
+      "metric": "holdroom_area_per_seated_passenger",
+      "scope": "holdroom_seating",
+      "value": 1.57935168,
+      "unit": "m2/person",
+      "operator": ">=",
+      "source_id": "ACRP_25_V1",
+      "source_location": "Section VI.3.4, p.208–209",
+      "applicability_notes": "Higher Level of Service A allowance described by ACRP.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 17,
+      "original_unit": "ft2/person",
+      "los": "A",
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "HOLDROOM_STANDING_A",
+      "metric": "holdroom_area_per_standing_passenger",
+      "scope": "holdroom_standing",
+      "value": 1.1148364800000001,
+      "unit": "m2/person",
+      "operator": ">=",
+      "source_id": "ACRP_25_V1",
+      "source_location": "Section VI.3.4, p.208–209",
+      "applicability_notes": "Higher Level of Service A allowance described by ACRP.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 12,
+      "original_unit": "ft2/person",
+      "los": "A",
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "HOLDROOM_DEPTH_MIN",
+      "metric": "holdroom_depth",
+      "scope": "holdroom",
+      "value": 7.62,
+      "unit": "m",
+      "operator": ">=",
+      "source_id": "ACRP_25_V1",
+      "source_location": "Section VI.3.4.2, p.209",
+      "applicability_notes": "Minimum typical holdroom depth from ACRP; assess only where holdroom depth is measured.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 25,
+      "original_unit": "ft",
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "HOLDROOM_DEPTH_RECOMMENDED",
+      "metric": "holdroom_depth",
+      "scope": "holdroom",
+      "value": 9.144,
+      "unit": "m",
+      "operator": ">=",
+      "source_id": "ACRP_25_V1",
+      "source_location": "Section VI.3.4.2, p.209",
+      "applicability_notes": "Recommended depth for most terminals, distinct from minimum.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 30,
+      "original_unit": "ft",
+      "threshold_type": "recommendation",
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "HOLDROOM_SEAT_ROW_SPACING",
+      "metric": "holdroom_seat_row_spacing",
+      "scope": "holdroom",
+      "value": 1.524,
+      "unit": "m",
+      "operator": ">=",
+      "source_id": "ACRP_25_V1",
+      "source_location": "Section VI.3.4.2, p.209",
+      "applicability_notes": "Typical minimum distance between seating rows.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 5,
+      "original_unit": "ft",
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "BOARD_DEPLANE_CORRIDOR_WIDTH",
+      "metric": "deplaning_corridor_width",
+      "scope": "boarding_deplaning_corridor",
+      "value": 1.8288000000000002,
+      "unit": "m",
+      "operator": ">=",
+      "source_id": "ACRP_25_V1",
+      "source_location": "Section VI.3.4.2, p.210",
+      "applicability_notes": "Recommended minimum width for deplaning corridor, not general corridor width.",
+      "formula": null,
+      "evidence_class": "PUBLISHED_GUIDANCE",
+      "result_labels": [
+        "PASS",
+        "FAIL",
+        "WARNING"
+      ],
+      "original_value": 6,
+      "original_unit": "ft",
+      "scoring_role": "reference_only"
+    },
+    {
+      "benchmark_id": "E2G_TIME",
+      "metric": "travel_time",
+      "scope": "entrance_to_gate",
+      "value": 7,
+      "unit": "min",
+      "source_id": "PROJECT_V2",
+      "evidence_class": "PROJECT_TARGET",
+      "operator": "<=",
+      "scoring_role": "primary"
+    },
+    {
+      "benchmark_id": "WALK_SPEED",
+      "metric": "walking_speed",
+      "scope": "unaided",
+      "value": 1.1,
+      "unit": "m/s",
+      "source_id": "PROJECT_V2",
+      "evidence_class": "ADOPTED_ASSUMPTION",
+      "scoring_role": "input"
+    },
+    {
+      "benchmark_id": "E2G_DISTANCE",
+      "metric": "walking_distance",
+      "scope": "entrance_to_gate_unaided",
+      "value": 462,
+      "unit": "m",
+      "source_id": "PROJECT_V2",
+      "evidence_class": "DERIVED_TARGET",
+      "formula": "7*60*1.1",
+      "scoring_role": "diagnostic"
+    },
+    {
+      "benchmark_id": "DEPARTURE_DEMAND",
+      "metric": "busy_hour_demand",
+      "scope": "departures",
+      "value": 600,
+      "unit": "pax/h",
+      "source_id": "PROJECT_V2",
+      "evidence_class": "PROVISIONAL_SCENARIO",
+      "scoring_role": "input"
+    },
+    {
+      "benchmark_id": "LOS_DEPARTURE_HALL",
+      "metric": "area_per_occupant",
+      "scope": "departure_hall",
+      "value": [
+        2,
+        2.3
+      ],
+      "unit": "m2/person",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "SECONDARY_GUIDANCE",
+      "source_location": "Table 3",
+      "scoring_target": 2,
+      "scoring_role": "proposed_minimum_adequacy",
+      "status": "provisional_pending_ADRM_edition_verification"
+    },
+    {
+      "benchmark_id": "LOS_CHECKIN_QUEUE",
+      "metric": "area_per_occupant",
+      "scope": "checkin_queue",
+      "value": [
+        1.3,
+        1.8
+      ],
+      "unit": "m2/person",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "SECONDARY_GUIDANCE",
+      "source_location": "Table 3",
+      "scoring_target": 1.3,
+      "scoring_role": "proposed_minimum_adequacy",
+      "status": "provisional_pending_ADRM_edition_verification"
+    },
+    {
+      "benchmark_id": "LOS_KIOSK_QUEUE",
+      "metric": "area_per_occupant",
+      "scope": "kiosk_queue",
+      "value": [
+        1.3,
+        1.8
+      ],
+      "unit": "m2/person",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "SECONDARY_GUIDANCE",
+      "source_location": "Table 3",
+      "scoring_target": 1.3,
+      "scoring_role": "proposed_minimum_adequacy",
+      "status": "provisional_pending_ADRM_edition_verification"
+    },
+    {
+      "benchmark_id": "LOS_BAG_DROP_QUEUE",
+      "metric": "area_per_occupant",
+      "scope": "bag_drop_queue",
+      "value": [
+        1.3,
+        1.8
+      ],
+      "unit": "m2/person",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "SECONDARY_GUIDANCE",
+      "source_location": "Table 3",
+      "scoring_target": 1.3,
+      "scoring_role": "proposed_minimum_adequacy",
+      "status": "provisional_pending_ADRM_edition_verification"
+    },
+    {
+      "benchmark_id": "LOS_SECURITY_QUEUE",
+      "metric": "area_per_occupant",
+      "scope": "security_queue",
+      "value": [
+        1,
+        1.2
+      ],
+      "unit": "m2/person",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "SECONDARY_GUIDANCE",
+      "source_location": "Table 3",
+      "scoring_target": 1,
+      "scoring_role": "proposed_minimum_adequacy",
+      "status": "provisional_pending_ADRM_edition_verification"
+    },
+    {
+      "benchmark_id": "LOS_DEPARTURE_PASSPORT_QUEUE",
+      "metric": "area_per_occupant",
+      "scope": "departure_passport_queue",
+      "value": [
+        1,
+        1.2
+      ],
+      "unit": "m2/person",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "SECONDARY_GUIDANCE",
+      "source_location": "Table 3",
+      "scoring_target": 1,
+      "scoring_role": "proposed_minimum_adequacy",
+      "status": "provisional_pending_ADRM_edition_verification"
+    },
+    {
+      "benchmark_id": "LOS_HOLDROOM_SEATED",
+      "metric": "area_per_occupant",
+      "scope": "holdroom_seated",
+      "value": [
+        1.5,
+        1.7
+      ],
+      "unit": "m2/person",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "SECONDARY_GUIDANCE",
+      "source_location": "Table 3",
+      "scoring_target": 1.5,
+      "scoring_role": "proposed_minimum_adequacy",
+      "status": "provisional_pending_ADRM_edition_verification"
+    },
+    {
+      "benchmark_id": "LOS_HOLDROOM_STANDING",
+      "metric": "area_per_occupant",
+      "scope": "holdroom_standing",
+      "value": [
+        1,
+        1.2
+      ],
+      "unit": "m2/person",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "SECONDARY_GUIDANCE",
+      "source_location": "Table 3",
+      "scoring_target": 1,
+      "scoring_role": "proposed_minimum_adequacy",
+      "status": "provisional_pending_ADRM_edition_verification"
+    },
+    {
+      "benchmark_id": "RATE_KIOSK",
+      "metric": "service_time",
+      "scope": "kiosk",
+      "value": 120,
+      "unit": "s/person/position",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "CASE_STUDY_SCENARIO",
+      "source_location": "Table 6",
+      "derived_rate_pax_h": 30.0,
+      "scoring_role": "proposed_scenario_input",
+      "status": "requires_confirmation"
+    },
+    {
+      "benchmark_id": "RATE_CHECKIN",
+      "metric": "service_time",
+      "scope": "checkin",
+      "value": 140,
+      "unit": "s/person/position",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "CASE_STUDY_SCENARIO",
+      "source_location": "Table 7",
+      "derived_rate_pax_h": 25.714285714285715,
+      "scoring_role": "proposed_scenario_input",
+      "status": "requires_confirmation"
+    },
+    {
+      "benchmark_id": "RATE_BAG_DROP",
+      "metric": "service_time",
+      "scope": "bag_drop",
+      "value": 110,
+      "unit": "s/person/position",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "CASE_STUDY_SCENARIO",
+      "source_location": "Table 8",
+      "derived_rate_pax_h": 32.72727272727273,
+      "scoring_role": "proposed_scenario_input",
+      "status": "requires_confirmation"
+    },
+    {
+      "benchmark_id": "RATE_SECURITY",
+      "metric": "service_time",
+      "scope": "security",
+      "value": 22,
+      "unit": "s/person/position",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "CASE_STUDY_SCENARIO",
+      "source_location": "Table 9",
+      "derived_rate_pax_h": 163.63636363636363,
+      "scoring_role": "proposed_scenario_input",
+      "status": "requires_confirmation"
+    },
+    {
+      "benchmark_id": "RATE_DEPARTURE_PASSPORT",
+      "metric": "service_time",
+      "scope": "departure_passport",
+      "value": 60,
+      "unit": "s/person/position",
+      "source_id": "DI_MASCIO_2020",
+      "evidence_class": "CASE_STUDY_SCENARIO",
+      "source_location": "Table 10",
+      "derived_rate_pax_h": 60.0,
+      "scoring_role": "proposed_scenario_input",
+      "status": "requires_confirmation"
+    },
+    {
+      "benchmark_id": "RATE_SECURITY_OBS",
+      "metric": "throughput",
+      "scope": "security",
+      "value": [
+        100,
+        200
+      ],
+      "unit": "pax/h/lane",
+      "source_id": "ACRP25_V2",
+      "evidence_class": "PUBLISHED_OBSERVED_RANGE",
+      "applicability_notes": "Approximate 100 to over 200; upper endpoint is not a maximum.",
+      "scoring_role": "sensitivity_reference"
+    }
+  ]
+}

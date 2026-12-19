@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "candidate_id": "departure_test",
+  "source_ifc": "CANDIDATE_SPACE_IDS",
+  "scenario_label": "CURRENT_CANDIDATE",
+  "assessments": [],
+  "counts": {
+    "PASS": 0,
+    "FAIL": 0,
+    "WARNING": 0
+  },
+  "notes": [
+    "Holdroom inputs use explicit net usable area, not IFC gross area.",
+    "Processing capacities and peak demands are project-supplied; no invented publication rates."
+  ]
+}

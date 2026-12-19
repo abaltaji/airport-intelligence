@@ -1,0 +1,1 @@
+"""Airport Intelligence local application."""

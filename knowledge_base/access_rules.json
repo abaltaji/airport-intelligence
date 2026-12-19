@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0",
+  "rule_status": "PROJECT_PROPOSAL",
+  "space_rules": [
+    {
+      "rule_id": "TECHNICAL_PUBLIC_CONNECTION",
+      "canonical_space_types": [
+        "mechanical_room",
+        "electrical_room",
+        "plant_room"
+      ],
+      "when_connected_to": [
+        "public",
+        "passenger_accessible"
+      ],
+      "expected_control": "AUTHORIZED_ACCESS_ONLY",
+      "unknown_control_result": "WARNING",
+      "declared_uncontrolled_public_access_result": "FAIL",
+      "verified_control_result": "PASS",
+      "source_type": "PROJECT_POLICY",
+      "regulatory_authority_review_required": true
+    }
+  ],
+  "user_declaration_requirements": [
+    "journey_type",
+    "mandatory_checkpoints",
+    "door_permission_overrides",
+    "security_zone_policy"
+  ],
+  "user_declarations_are_not_physical_verification": true,
+  "phase1_assumption_policy": {
+    "approved_user_declarations_accepted_for_design_stage": true,
+    "no_blanket_warning_for_normal_passenger_route_permissions": true,
+    "unknown_restricted_space_controls_flagged_individually": true,
+    "user_declaration_does_not_prove_installed_control": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "non_checkin": {
+    "maximum_distance_m": 150,
+    "maximum_walking_time_min": 3,
+    "source_id": "EXAMPLE_PROJECT_TARGET"
+  },
+  "checkin_required": {
+    "maximum_distance_m": 160,
+    "source_id": "EXAMPLE_PROJECT_TARGET"
+  }
+}
